@@ -23,6 +23,9 @@ Fast lookup for reusable parts admitted through the Module Library's Proven Valu
 | **“We've agreed on the goal; how do we choose the technical foundation and first useful piece?”** | [Project Foundation Base](planning/project-foundation-base.md) and [AI Project Planning Instructions](planning/ai-project-planning-instructions.md) |
 | **“We're building tiny technical steps that aren't meaningful to test,” or “the project keeps drifting away from the agreed plan.”** | [AI Project Planning Instructions](planning/ai-project-planning-instructions.md) |
 
+| **“I want attractive lightweight game graphics without drawing every asset,” or “I want clickable rooms, characters and animated vehicles.”** | [Sprite Factory AI graphics entry](https://github.com/ErikEhresman-ST1987/sprite-factory/blob/main/AI-START-HERE.md) — native modular SVG/CSS and integrated scenes, accepted feasibility; target verification required |
+| **“I want to add branching adventures that affect gameplay without breaking existing saves.”** | [Ink adventure integration](lessons/ink-adventure-package-integration.md) — accepted Farpoint Rift feasibility; bounded dispatcher and atomic effects |
+
 **For future contributions:** Add or refine a plain-language problem entry whenever a verified solution or lesson addresses a problem not already discoverable here. Multiple descriptions may point to the same item. Keep this table concise and link to the existing authoritative source; do not duplicate implementations or invent symptoms not supported by project experience.
 
 | Module | Function | Useful when | Proven source projects |
