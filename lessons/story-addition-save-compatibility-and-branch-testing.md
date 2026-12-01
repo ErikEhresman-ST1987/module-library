@@ -26,3 +26,6 @@
 
 ## Reuse guidance
 This is a **problem-aware pattern**, not a universal Ink module. In another project, inspect its actual save schema, compiler, hosting, and entry point before adapting. Preserve strict validation while allowing legitimate schema growth. Verify old and new progress together after reload. For source code and the exact implementation, inspect Little Field Farm PR #14 and its current `scene-rebuild/story-engine/`, `story-ink-entry.cjs`, and build workflow.
+
+## Related verified learning
+For independent compiled Ink packages, contextual eligibility, atomic narrative/gameplay effects and interrupted journeys, see [Ink adventure integration](ink-adventure-package-integration.md). Farpoint Rift is accepted feasibility, not a replacement for this production-tested farm workflow.
