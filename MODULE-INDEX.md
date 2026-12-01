@@ -26,6 +26,8 @@ Fast lookup for reusable parts admitted through the Module Library's Proven Valu
 | **“I want attractive lightweight game graphics without drawing every asset,” or “I want clickable rooms, characters and animated vehicles.”** | [Sprite Factory AI graphics entry](https://github.com/ErikEhresman-ST1987/sprite-factory/blob/main/AI-START-HERE.md) — native modular SVG/CSS and integrated scenes, accepted feasibility; target verification required |
 | **“I want to add branching adventures that affect gameplay without breaking existing saves.”** | [Ink adventure integration](lessons/ink-adventure-package-integration.md) — accepted Farpoint Rift feasibility; bounded dispatcher and atomic effects |
 
+| **“I want a world that develops without continuously simulating it.”** | [Controlled world development](lessons/event-driven-world-development.md) — optional, accepted feasibility; target integration pending |
+
 **For future contributions:** Add or refine a plain-language problem entry whenever a verified solution or lesson addresses a problem not already discoverable here. Multiple descriptions may point to the same item. Keep this table concise and link to the existing authoritative source; do not duplicate implementations or invent symptoms not supported by project experience.
 
 | Module | Function | Useful when | Proven source projects |
