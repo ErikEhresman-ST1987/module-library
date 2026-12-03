@@ -3,14 +3,15 @@ UPDATED: 2026-12-03
 REPOSITORY: ErikEhresman-ST1987/module-library
 BRANCH: main
 GOAL_AUTHORITY: GOAL-BOX.md
-STATUS: ML01_IN_PROGRESS
+FOUNDATION: PROJECT-FOUNDATION.md (proposed)
+STATUS: ML02_AWAITING_APPROVAL
 
 ## APPROVED_DIRECTION
-Centralize shared development methodology, templates, technology guides, graphics, narrative/Ink, reusable modules, testing and troubleshooting. Project-specific state remains in each project repository. Routine verified reusable contributions are part of development; governing changes require human approval.
+Centralize shared development methodology, templates, technology guides, graphics, narrative/Ink, reusable modules, testing and troubleshooting. Project-specific state remains local. Routine verified reusable contributions are part of development; governing changes require human approval.
 
 ## APPROVED_PLAN
-- ML01 Comprehensive source and repository audit
-- ML02 Foundation and authority architecture
+- ML01 Comprehensive source and repository audit — accepted 2026-12-03.
+- ML02 Foundation and authority architecture — proposed, awaiting approval.
 - ML03 Project documentation and templates
 - ML04 Development principles and standards
 - ML05 Technology guides and capability discovery
@@ -22,22 +23,23 @@ Centralize shared development methodology, templates, technology guides, graphic
 - ML11 Existing project migration
 
 ## CURRENT_STATE
-- Existing library remains operational; no existing files or modules changed.
-- Goal Box and plan explicitly approved 2026-12-03.
-- Inspected README.md, START-HERE.md, MODULE-INDEX.md and three planning bases.
-- Existing problem-first retrieval, evidence distinctions, verified contribution rules and improvement records are useful and must be preserved.
-- Conflict: planning/ai-project-planning-instructions.md requires approval for all canonical library modifications; root START-HERE.md permits routine verified non-destructive contributions. Resolve during ML02–ML04.
-- Overlap: planning/project-foundation-base.md includes current checkpoint, implementation status, next slice and handoff; transfer ongoing ownership to project continuity after foundation approval.
-- Existing index already references Sprite Factory, Ink integration, Little Field Farm story/save compatibility and event-driven world development. Inspect underlying sources before migration.
-- Current ChatGPT project exposes OmniQuest v0.3 and v0.3.1; other uploaded guides not yet located.
+- Goal Box and plan approved. Existing modules unchanged.
+- ML01 bounded audit accepted; source findings retained below for migration. Nine uploaded guides received; OmniQuest v0.3.1 centralized and exact retrieved text verified. START-HERE routes narrative assignments to it; practical verification pending.
+- ML02 proposed Foundation created and fetched for exact comparison. No existing operating instructions changed in ML02.
+- Known conflicts to resolve: planning instructions require separate approval for all canonical changes; approved routine contribution policy supersedes this. Foundation template overlaps operational continuity. README/index contain formatting defects. Resolve in relevant migration increments.
+- Residual evidence: Idle World numerical tests and exact constants, Little Field Farm compiler details, further production evidence, complete graphics research inventory. No additional user uploads currently required.
 
 ## REFERENCE_REGISTRY
-- GOAL-BOX.md: approved expansion purpose and constraints.
-- START-HERE.md: existing library operating instructions, not yet revised.
-- README.md: existing library purpose and admission rules.
-- MODULE-INDEX.md: existing retrieval index.
-- planning/: existing reusable planning guidance and bases.
+- GOAL-BOX.md: approved purpose.
+- PROJECT-FOUNDATION.md: proposed durable authority architecture.
+- START-HERE.md: current operating entry, pending integrated migration.
+- README.md and MODULE-INDEX.md: current orientation and lookup.
+- narrative/OMNIQUEST-GAME-STORY-FOUNDRY.md: canonical v0.3.1 creative specification.
+- planning/: existing reusable planning instructions/templates.
+- ML01 audit history: commit 8f4536f442706a3ca8367b99d4eea7f39029398b; retained source inventory below.
 
+## CONTINUATION_CHECKPOINT
+Await human acceptance of ML02 Foundation. After acceptance mark Foundation approved and proceed ML03 lifecycle and templates; compare exact uploaded sources and existing planning documents, resolve overlapping authority, preserve existing paths or explicit redirects. Do not retire originals before verification. No source project edits authorized by this increment.
 
 ## ML01 SOURCE AUDIT — 2026-12-03
 - Received nine shared source documents: App Development Principles v3.0, Goal Box Base v2.0, Foundation Base v3.0, Project continuity documentation, Module Library START-HERE v2.0, PixiJS v2.0, Phaser v1.0, Vite v1.0, Graphical Artwork v2.0. OmniQuest v0.3.1 also available. Preserve useful content; merge overlapping instructions, do not retain competing active copies. Uploaded older contribution approval restrictions superseded by approved routine verified contribution policy.
@@ -56,14 +58,3 @@ Centralize shared development methodology, templates, technology guides, graphic
 - Pop Squadron default src/main.js lines 118–158 and pointer-related excerpts: separate fire zone, pointer-ID steering ownership, relative drag deltas, bounds, release/outside/blur cleanup, shutdown listener removal, activePointers:3. Source-confirmed, not newly device-tested. Existing Phaser guide remains evidence source.
 - Farpoint Rift production-p01 continuity opening is stale relative to current Story Register and graphics records; do not use historical opening as current implementation status. Preserve this as documentation-drift example. No source project edits.
 - GitHub code search returned no results for targeted queries; direct known-path retrieval worked. Full repository enumeration and exact numerical verification records remain unavailable in this pass. No additional user uploads required for architecture design. Recommend ML01 bounded audit review, carry unresolved source checks into relevant migration increments rather than claim exhaustive inventory.
-
-## CONTINUATION_CHECKPOINT
-- ML01 targeted audit ready for review; residual source checks recorded above. After approval proceed to ML02 authority and architecture design.
-- Nine original shared guides received; assess remaining coverage and finish targeted repository inventory. Do not reconstruct missing requirements from memory.
-- Record source paths, versions/evidence, ownership, overlap and proposed migration disposition.
-- Do not retire original copies or change existing working modules during audit.
-- Stop for audit review before implementing ML02 architecture.
-
-
-## OmniQuest centralization — approved 2026-12-03
-Canonical creative execution specification: narrative/OMNIQUEST-GAME-STORY-FOUNDRY.md, v0.3.1, imported from the exact project source text and verified after retrieval. Root START-HERE routes narrative assignments to current canonical version. Project-local canon, scripts, story registers and implementation remain local. Reusable observed refinements feed the library; governing methodology changes require human approval. Existing project attachment references remain until ML11 migration; do not delete originals before verification. Practical verification of v0.3.1 remains pending. Placement in narrative/ chosen for current consolidation; preserve stable reference or redirect if ML02 changes layout.
