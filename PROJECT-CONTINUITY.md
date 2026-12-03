@@ -4,7 +4,7 @@ REPOSITORY: ErikEhresman-ST1987/module-library
 BRANCH: main
 GOAL_AUTHORITY: GOAL-BOX.md
 FOUNDATION: PROJECT-FOUNDATION.md (approved)
-STATUS: ML11_AWAITING_ACCEPTANCE
+STATUS: CONSTRUCTION_ACCEPTED_ONGOING_MAINTENANCE
 
 ## APPROVED_DIRECTION
 Centralize shared development methodology, templates, technology guides, graphics, narrative/Ink, reusable modules, testing and troubleshooting. Project-specific state remains local. Routine verified reusable contributions are part of development; governing changes require human approval.
@@ -20,7 +20,7 @@ Centralize shared development methodology, templates, technology guides, graphic
 - ML08 Testing, troubleshooting and lessons consolidation — accepted 2026-12-03.
 - ML09 Integrated navigation and reference verification (including ML09a centralization) — accepted 2026-12-03.
 - ML10 Practical project verification — bounded results accepted 2026-12-03.
-- ML11 Existing project migration — targeted migration implemented; awaiting acceptance.
+- ML11 Existing project migration — accepted 2026-12-03.
 
 ## CURRENT_STATE
 - Goal Box and plan approved. Existing modules unchanged.
@@ -46,7 +46,7 @@ Centralize shared development methodology, templates, technology guides, graphic
 - ML01 audit history: commit 8f4536f442706a3ca8367b99d4eea7f39029398b; retained source inventory below.
 
 ## CONTINUATION_CHECKPOINT
-ML11 targeted migration awaiting human acceptance. Five project documentation changes verified. Install short ChatGPT initialization instructions and retire superseded attachments only after confirming project-specific content is preserved. Remaining projects migrate on next use; independent fresh-chat verification pending.
+All eleven increments accepted. Transition to ongoing use and maintenance. User approved a single universal ChatGPT initialization file per development project; retrieve shared knowledge from current Module Library and project-specific knowledge from the owning repository. Remaining projects migrate on next use; independent fresh-chat verification pending. Preserve project-specific content before retiring superseded attachments.
 
 ## ML01 SOURCE AUDIT — 2026-12-03
 - Received nine shared source documents: App Development Principles v3.0, Goal Box Base v2.0, Foundation Base v3.0, Project continuity documentation, Module Library START-HERE v2.0, PixiJS v2.0, Phaser v1.0, Vite v1.0, Graphical Artwork v2.0. OmniQuest v0.3.1 also available. Preserve useful content; merge overlapping instructions, do not retain competing active copies. Uploaded older contribution approval restrictions superseded by approved routine verified contribution policy.
@@ -77,3 +77,6 @@ Verified exact saved contents: Farpoint Rift production-p01 STORY-REGISTER.md an
 
 ## Minimal ChatGPT initialization
 READ current https://github.com/ErikEhresman-ST1987/module-library/blob/main/START-HERE.md and follow its instructions. USE designated project repository and authoritative branch. INITIALIZE using canonical planning methodology; RESUME using local PROJECT-CONTINUITY.md. PRESERVE human approval and project constraints. STORE universal knowledge centrally and project-specific knowledge locally. REPORT unavailable references or material conflicts; do not silently substitute assumptions.
+
+## Final acceptance — 2026-12-03
+Human explicitly accepted ML11 and the single uploaded development initialization file approach. Construction phase complete. Routine verified reusable contributions continue under approved Foundation; no additional construction increment authorized. Existing migration and verification limitations remain disclosed.
