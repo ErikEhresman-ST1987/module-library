@@ -26,7 +26,7 @@ SCOPE: shared development knowledge architecture; not a runtime framework.
 | templates/ | Reusable implementation configurations (not project planning templates) |
 | verification/ | Reusable verification recipes |
 | lessons/ | Evidence-backed fixes, failures and troubleshooting |
-No empty placeholder directories required. Keep existing working paths; create new files only when useful. One canonical owner per knowledge item; cross-link rather than copy. Exact workshop export contracts stay with Sprite Factory; reusable methods belong here. Project-specific assets, source, worldbuilding and story registers remain local.
+No empty placeholder directories required. Keep existing working paths; create new files only when useful. One canonical owner per knowledge item; cross-link rather than copy. Universal workshop operating instructions and export contracts belong here; actual workshop implementation and project-specific state remain in Sprite Factory. Project-specific assets, source, worldbuilding and story registers remain local.
 
 ## RETRIEVAL CONTRACT
 1. Read current START-HERE on designated library branch (main). Resolve target project repository and branch.
@@ -54,3 +54,6 @@ ML03–ML08: consolidate source-backed content by approved ownership, preserving
 ML09: verify navigation, relative links, duplicate authority, source coverage and status consistency.
 ML10: exercise new project initialization, existing project resumption, plain-language capability discovery, troubleshooting, narrative retrieval and contribution using real or bounded representative assignments. Record actual outcomes; no claim of practical success before testing.
 ML11: migrate individual project references only after central routes verified; retain project-specific records and working behavior.
+
+## UNIVERSAL_KNOWLEDGE_OWNERSHIP
+APPROVED: 2026-12-03. MUST store universally useful instructions, templates, guidelines, directions, technical patterns, contracts and transferable evidence in the Module Library with sufficient detail for application. MUST NOT substitute external project references for established shared knowledge. MAY retain provenance and inspect actual target implementation for compatibility. MUST keep project-specific direction, state, canon, assets, implementation and verification records in the owning project. When shared contracts change, update the canonical library contract and verify against implementation; do not maintain competing authoritative copies.
