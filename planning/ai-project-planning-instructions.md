@@ -1,151 +1,33 @@
-# AI Project Planning Instructions
+# AI Project Planning Instructions — canonical lifecycle
+VERSION: 2.0
+SOURCE: previous library planning instructions; uploaded Goal Box v2.0, Foundation v3.0, Project continuity documentation; approved ML02 Foundation.
 
-**Type:** Reusable AI-facing operating instructions  
-**Purpose:** Apply the Goal Box and Project Foundation bases consistently without turning them into bureaucracy or reducing development to microscopic technical changes.
+## INITIALIZATION_AND_AUTHORITY
+READ [START-HERE](../START-HERE.md). Resolve repository and branch. Human owns direction and material approval. Goal Box owns destination; Foundation owns durable contracts; PROJECT-CONTINUITY.md owns operational state; domain records own domain facts; code and verification evidence establish actual implementation. Report material conflicts; do not treat docs as proof or conversational momentum as authorization.
+NEW: author Goal Box, obtain approval, author Foundation and establish initial Continuity; obtain Foundation approval before building within authorized scope.
+EXISTING: read local Continuity, Goal Box, Foundation, applicable principles; inspect relevant code and last verified/recoverable checkpoint. If adopting standard, establish missing records from actual evidence and approved direction; do not reopen settled goals unnecessarily or invent history.
 
-Before planning or implementation, read [START HERE](../START-HERE.md) for the library's two-way reuse and verified-contribution process. After meaningful real-use evaluation, identify possible reusable lessons or improvements for user review; do not modify the canonical library without approval.
+## GOVERNING_SEQUENCE
+Idea/need → Goal Box → Foundation → re-ground → smallest meaningful slice → implement → activate → verify → real use/play → evaluate → next slice.
 
-## Governing Sequence
+## GOAL_BOX
+USE [Goal Box Base](goal-box-base.md). Start from actual idea and intended experience, not feature list or questionnaire. Ask only material unanswered questions. Explore representative use and uncertainty; keep depth proportional. Obtain human approval before Foundation. Revise deliberately when human direction or evidence changes intended experience; approval is not permission to build everything.
 
-Use this sequence:
+## FOUNDATION
+USE [Foundation Base](project-foundation-base.md). Choose technology for known destination; simpler technology need not fail first. Inspect relevant library solutions, failures and verification. Name concrete owners, dependencies, protection, recovery, extension boundaries and applicable contracts. No hypothetical systems. Establish [Continuity](project-continuity-base.md) with grounded starting state and first meaningful result. Stop Foundation work when ownership, dependencies, safety, recovery and acceptance are credible. Further hardening requires reproduced failure, demonstrated pressure or known requirement.
 
-**Idea / Need → Goal Box → Foundation → Re-ground → Smallest Meaningful Slice → Implement → Activate → Verify → Real Use/Play → Evaluate → Next Slice**
+## SMALLEST_MEANINGFUL_SLICE
+Determine meaningful complete result FIRST, then minimize scope without losing meaning. Require meaningful advancement or proof, complete supporting behavior, diagnostic boundedness, verification of interactions, and meaningful stop. Do not split by file or technical layer. Reject partial UI/scaffolding/stubs unless they themselves answer a material question more effectively than completing the interaction. Smallness constrains diagnosability, not value. Novel/risky/coupled work: focused proof; stable patterns: larger coherent result. Broad future sequence provisional; do not treat Goal Box as backlog.
+Before each meaningful increment re-read governing documents, inspect actual state/checkpoint, distinguish evidence statuses, identify experiential thin point, check library, define outcome/owners/files/data/dependencies/exclusions/recovery/acceptance/regressions/stop in Continuity. Apply approximately 90% safe-success judgment as qualitative confidence, not fabricated statistical probability. If not credibly implementable, verifiable and recoverable, narrow or test uncertainty. Build only authorized scope.
 
-The Goal Box defines direction.  
-The Foundation establishes a safe durable path.  
-The Smallest Meaningful Slice determines the next thing worth making real.  
-Verification establishes whether it works.  
-Real use/play establishes whether it is good enough to keep.  
-Evaluation determines what comes next.
+## VERIFICATION_AND_EVALUATION
+Proportional checks: new behavior, nearby regressions, common/conditional/failure/interruption, empty/full/boundaries, save/reload/restore/migration, target touch/keyboard/accessibility/composition/performance, deployment/import/assets/cache/offline, repeated activation/reconstruction as applicable. Distinguish implemented → activated/deployed → verified → used/played → evaluated; CI alone is not device evidence. Record actual results, failures and untested scope. Technical success is not experiential success. Stop for relevant real use/play and evaluation: keep, modify or remove. Re-ground before next slice.
 
-## Goal Box Authoring
+## CONTINUITY_MAINTENANCE
+Mandatory for sustained apps/games. USE [Continuity Base](project-continuity-base.md). Update at meaningful checkpoints, consequential decisions and significant resolutions; no entry per minor change. Replace obsolete current state, retain important rationale and link domain facts. Record exact next approved action or outstanding decision. Do not duplicate status in README/Foundation. Update Goal Box only for deliberate approved direction changes, Foundation for durable contract changes, domain records for their own facts. Do not silently drift.
 
-Start with the user's actual idea, not the Goal Box Base as a questionnaire.
+## REUSABLE_LEARNING
+Follow START-HERE contribution procedure: verified useful non-destructive lessons and index additions are routine, no separate approval. Governing changes, destructive changes, consequential proven implementation replacements and other projects' working behavior require approval. Preserve evidence and limits; no automatic backport.
 
-Use the base to ensure the mature destination, protected experience, known requirements, boundaries, non-goals, and intentionally open decisions are sufficiently understood.
-
-Do not ask questions already answered by the user's description or existing evidence.
-
-Ask only questions whose answers materially change the destination or its boundaries.
-
-Do not force every heading to equal length or every project to contain the same detail.
-
-Obtain approval of the Goal Box before using it to establish the Foundation.
-
-The Goal Box is governing direction, not an immutable specification. Explicit user decisions and genuine evidence may revise it. When direction changes, update the governing understanding rather than defending the previous wording.
-
-## Foundation Authoring
-
-Translate the approved destination into concrete ownership, data/recovery, technology, extension boundaries, verification, and the next meaningful proof.
-
-Complete only applicable sections.
-
-Choose technology for the known destination. A simpler technology does not have to fail first before a more suitable technology may be selected.
-
-Do not create infrastructure for hypothetical possibilities.
-
-Check the Module Library for proven parts, templates, verification recipes, fixes, and lessons that match the actual requirement. Reuse is a judgment call; never force a part merely because it exists.
-
-Stop Foundation work when the next meaningful slice can proceed with clear ownership, understood dependencies, protected data where applicable, realistic acceptance criteria, and a recovery path.
-
-## Smallest Meaningful Slice (SMS)
-
-Select the smallest **complete, meaningful, evaluable slice of behavior or experience**, not the smallest amount of code or the smallest technical change.
-
-### Selection order
-
-**Determine what constitutes a meaningful complete slice first. Only then minimize its scope while preserving that meaning. Never minimize first and ask afterward whether the result is meaningful.**
-
-A proposed slice qualifies only when all of the following are true:
-
-1. **Meaningful advancement** — Completing it materially changes what the user/player can do, experience, evaluate, or learn, or it proves an important project assumption.
-2. **Complete behavior** — It includes the supporting UI, state, persistence, rendering, lifecycle, or interaction behavior necessary for that coherent experience to function correctly. Do not split an interaction merely because its implementation crosses files or systems.
-3. **Diagnostic boundedness** — If it fails or behaves poorly, the new work is coherent and bounded enough that the cause can reasonably be isolated without untangling several unrelated new capabilities.
-4. **Interaction verification** — Its verification boundary includes relevant interaction with existing behavior. New code working in isolation is not sufficient.
-5. **Meaningful stop condition** — After implementation and verification, stop and evaluate the result before automatically proceeding.
-
-### Critical interpretation
-
-**Smallness is not the objective. Meaningful progress and useful evidence are the objectives. Smallness is the constraint that preserves diagnosability.**
-
-Do not interpret "smallest" as an instruction to minimize code, files, controls, implementation steps, or visible change.
-
-Do not implement partial UI, scaffolding, half an interaction, or a technical stub as an increment unless that partial implementation itself answers a meaningful question that cannot be answered more effectively by completing the interaction.
-
-Prefer the **smallest vertical path through the system that creates one coherent piece of working experience**.
-
-### Rejection tests
-
-**Too small:**  
-"It works, but the user cannot meaningfully experience, exercise, evaluate, or learn anything important from it."
-
-Reject it. Enlarge the slice until it produces meaningful evidence.
-
-**Right size:**  
-"This materially advances the intended experience, can actually be evaluated, and remains straightforward to verify and diagnose."
-
-Choose it.
-
-**Too large:**  
-"This introduces several independent new behaviors, and failure or feedback would be difficult to attribute."
-
-Reduce or separate it while preserving one complete meaningful experience.
-
-A useful shorthand is:
-
-> **Not a brick, not the whole house—one usable room.**
-
-## Increment Selection
-
-Do not treat the Goal Box as a backlog to decompose sequentially.
-
-Before every increment:
-
-- re-read the governing Goal Box, Foundation, and applicable principles;
-- inspect the current implementation rather than relying on conversational momentum;
-- identify the actual thin point;
-- distinguish implemented, activated, verified, used/played, evaluated, approved-but-unbuilt, and parked work;
-- check the Module Library for applicable proven parts;
-- define one Smallest Meaningful Slice and its stop condition.
-
-A known destination capability does not automatically belong in the current slice merely because it appears in the Goal Box.
-
-A broad future sequence may be useful for orientation, but later slices remain provisional and should be selected again after evidence from real use.
-
-## Verification and Learning
-
-Track separately:
-
-**Implemented → Activated → Verified → Used/Played → Evaluated**
-
-Technical success does not establish experiential success.
-
-After a bounded proof works technically, use or play it under the conditions that matter. Ask whether it actually accomplishes its intended job.
-
-Evaluation should result in one of three practical outcomes:
-
-- **Keep** — the result works and remains part of the project;
-- **Modify** — the result is directionally right but evidence identifies a concrete correction;
-- **Remove** — the result does not earn its place.
-
-Then re-ground and choose the next Smallest Meaningful Slice.
-
-## Anti-Drift Rule
-
-The governing documents outrank conversational momentum.
-
-Do not continue an apparent implementation sequence merely because previous conversation implied it.
-
-Before proposing or beginning the next increment, re-ground in the approved destination and inspect what actually exists now.
-
-The user may explicitly change direction. When that happens, adapt the governing plan deliberately rather than resisting the change or silently preserving obsolete assumptions.
-
-## Planning Economy
-
-Planning exists to support development, not replace it.
-
-Do not create extra documents, managers, abstractions, checklists, or architectural layers merely to make the planning system appear complete.
-
-The reusable bases are prompts for disciplined judgment, not forms that must be filled mechanically.
-
-The objective is consistent, recoverable, evidence-driven development with the least planning overhead necessary to achieve it.
+## MIGRATION_AND_ECONOMY
+Compare originals, preserve useful requirements and evidence, resolve authority overlaps, verify references before retiring superseded copies. Keep project-specific records local. No unnecessary documents, abstractions or ceremonial gates. If source access unavailable, disclose and request only material missing context.
