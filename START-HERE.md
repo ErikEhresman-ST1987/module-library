@@ -12,6 +12,9 @@
 ## Problem-first discovery — required
 The user describes a problem, symptom, frustration, or desired outcome in ordinary language. **Do not require the user to know or supply technical terminology, module names, file paths, or implementation details.** Translate their description into possible technical causes and search terms internally; search the [Problems We've Solved](MODULE-INDEX.md#problems-weve-solved) section first, then scan the rest of the index and linked lessons/modules for related symptoms and goals. Check plausible matches, including alternatives and known failures, before recommending reuse. Explain the result in the user's language, with technical names only when they help implementation. If no match exists, say so; do not invent a prior solution.
 
+## Capability discovery
+For brainstorming, technology selection or an unfamiliar desired experience, consult [Capability Discovery](technology/CAPABILITY-DISCOVERY.md). Compare relevant candidates and evidence; read actual specialist guides only when applicable. Apply the canonical OFFLINE_SELECTION_RULE; connected and partial-offline models are permitted when justified.
+
 ## Retrieve and apply (library → project)
 - At project startup, before a relevant capability is built, and when debugging recurring friction, check the library for a proven starting point.
 - Match the project's actual needs, dependencies, constraints, maintenance cost and target devices; do not force adoption.
