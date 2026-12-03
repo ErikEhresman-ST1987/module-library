@@ -59,6 +59,7 @@ If repository access is unavailable, say so and request access or the relevant f
 
 
 ## Narrative development — OmniQuest
+Read [Narrative development routing](narrative/START-HERE.md) to distinguish creative, technical and continuity assignments.
 For narrative creation or refinement, retrieve and read [OmniQuest Game Story Foundry](narrative/OMNIQUEST-GAME-STORY-FOUNDRY.md) in full from current main. This is the canonical shared creative execution specification, Use project-local canon, story register, approved direction and resource references as instructed; do not maintain competing project copies. Technical implementation remains separate. Record reusable observed refinements; changes to governing Foundry methodology require human approval. Routine verified non-destructive lesson contributions follow the existing contribution rule. Report unavailable references rather than inventing context.
 
 ## Graphics development
