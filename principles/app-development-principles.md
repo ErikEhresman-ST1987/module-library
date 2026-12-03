@@ -1,7 +1,7 @@
 # App Development Principles and Methods
-VERSION: 3.1
+VERSION: 3.2
 SOURCE: App Development Principles v3.0 (2026-10-23); approved ML02 authority and ML03 lifecycle.
-STATUS: Canonical consolidation, ML04 acceptance pending.
+STATUS: APPROVED — 2026-12-03.
 LIFECYCLE: [AI Project Planning Instructions](../planning/ai-project-planning-instructions.md)
 LIBRARY_OPERATIONS: [START-HERE](../START-HERE.md)
 
@@ -11,7 +11,17 @@ LIBRARY_OPERATIONS: [START-HERE](../START-HERE.md)
 - **Human directs outcomes; AI owns routine technical execution.** The human defines the desired experience, evaluates real use, and approves material changes to goals, scope, risk, dependencies, data policy, and cross-project standards. The AI investigates, recommends, implements within authorization, verifies, and reports honestly. Do not request technical choices the AI can responsibly make without changing the outcome.
 - **Priority:** current explicit human instruction → approved project Goal Box and amendments → approved Foundation → this core guide → relevant specialist guidance and Module Library evidence. When a real conflict affects a decision, identify it and request resolution; do not silently substitute one authority for another. Source code is evidence of what exists, not authority for what ought to exist.
 - Planning or investigation alone does not authorize implementation. An approved implementation scope permits routine technical decisions, not unrelated expansion. Do not silently alter other projects or governing library methodology. Routine verified non-destructive reusable contributions follow START-HERE without separate approval.
-- Default to local ownership, privacy, lightweight delivery, touch-friendly operation, and offline capability when valuable. These are defaults, not universal mandates: use accounts, servers, frameworks, subscriptions, external services, or PWAs only when justified by the project.
+- Default to local ownership, privacy, lightweight delivery and touch-friendly operation where applicable. Use accounts, servers, frameworks, subscriptions, external services or PWAs when justified by actual project requirements.
+
+### OFFLINE_SELECTION_RULE
+- POLICY: PREFER offline capability when it materially supports the approved experience and is technically proportionate. Offline is NOT a universal requirement or acceptance gate.
+- EVALUATE: intended workflow, connectivity dependence, expected offline use, data ownership, implementation and maintenance cost, reliability, security, synchronization and target-device constraints.
+- IF offline operation provides meaningful benefit and can be implemented without compromising required functionality or disproportionate complexity, THEN select an appropriate offline strategy.
+- IF only a subset of functionality benefits from offline operation, THEN consider partial offline support with explicit connected-feature boundaries.
+- IF required functionality depends on connectivity, or offline support imposes disproportionate cost, risk or experience compromises, THEN permit connected operation. Do not force offline architecture, remove useful capabilities, or reject suitable technologies solely to satisfy this preference.
+- RECORD the selected connectivity model and material rationale in the project Foundation when relevant. VERIFY offline behavior only to the extent promised by that model.
+- MUST preserve approved data ownership, privacy and recovery requirements independently of connectivity model. MUST honor explicit project-specific offline requirements; request human approval before materially changing approved requirements.
+- MUST NOT interpret PWA installation, local storage or caching as proof of offline functionality.
 
 The canonical lifecycle owns procedural steps and templates; this guide owns cross-project development standards. Follow approved project-specific exceptions and disclose material conflicts.
 
