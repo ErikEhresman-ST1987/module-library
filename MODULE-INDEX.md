@@ -13,22 +13,30 @@ Fast lookup for reusable parts admitted through the Module Library's Proven Valu
 | **“My installed app is stuck on an old version,” “updates aren't showing up,” or “an older installed game won't refresh.”** | [Versioned Offline Build](modules/versioned-offline-build/) and [Stale-Asset Recovery](lessons/pwa-stale-asset-recovery.md); [Release Verification](verification/local-first-pwa-release.md) |
 | **“I want the app to open without internet,” or “it should load reliably after I add it to my phone.”** | [Offline App Shell](modules/offline-app-shell/), [PWA Manifest Template](templates/pwa-manifest/), and [Release Verification](verification/local-first-pwa-release.md) |
 | **“An app update broke the offline version,” or “the new version seems to be mixing old and new files.”** | [PWA Shell Release Order](lessons/pwa-release-order.md), [Versioned Offline Build](modules/versioned-offline-build/), and [Stale-Asset Recovery](lessons/pwa-stale-asset-recovery.md) |
-| **“I added another game story and don't want my old stories or saved game to disappear,” or “I want to test a story without setting up another website.”** | [Story Addition, Save Compatibility and Branch Testing](lessons/story-addition-save-compatibility-and-branch-testing.md) |\n| **“I need to back up my app's information to a file and restore it later.”** | [JSON Backup File](modules/json-backup-file/) |
+| **“I added another game story and don't want my old stories or saved game to disappear,” or “I want to test a story without setting up another website.”** | [Story Addition, Save Compatibility and Branch Testing](lessons/story-addition-save-compatibility-and-branch-testing.md) |
+| **“I need to back up my app's information to a file and restore it later.”** | [JSON Backup File](modules/json-backup-file/) |
 | **“My app forgets what I entered after I close or reopen it.”** | [Local JSON State](modules/local-json-state/) — assess whether persistence is the actual cause before applying |
 | **“An update should not erase my saved information,” or “I don't want app versions confused with saved-data versions.”** | [Storage Key Is Not the Release Version](lessons/storage-key-is-not-release-version.md) and [Local JSON State](modules/local-json-state/) |
 | **“A name or note containing special characters displays incorrectly in generated page content.”** | [HTML Escape](modules/html-escape/) — applies to text inserted into generated HTML strings |
 | **“The app shows the wrong day around midnight,” or “daily items reset on the wrong date.”** | [Local Date Key](modules/local-date-key/) |
 | **“GitHub says I pushed an update, but I don't know whether the website actually deployed.”** | [GitHub Actions Deployment Verification](verification/github-actions-deployment-verification.md) |
-| **“My generated sprite has a colored background,” “background removal erases white details,” or “colored outlines remain around leaves and stems.”** | [Selected-Color Sprite Background Removal](lessons/selected-color-sprite-background-removal.md) — sampled HEX color, enclosed-gap removal, tested edge cleanup, and limits |\n| **“I have an app idea but need to define what it should become and what it should not do.”** | [Goal Box Base](planning/goal-box-base.md) |
+| **“My generated sprite has a colored background,” “background removal erases white details,” or “colored outlines remain around leaves and stems.”** | [Selected-Color Sprite Background Removal](lessons/selected-color-sprite-background-removal.md) — sampled HEX color, enclosed-gap removal, tested edge cleanup, and limits |
+| **“I have an app idea but need to define what it should become and what it should not do.”** | [Goal Box Base](planning/goal-box-base.md) |
 | **“We've agreed on the goal; how do we choose the technical foundation and first useful piece?”** | [Project Foundation Base](planning/project-foundation-base.md) and [AI Project Planning Instructions](planning/ai-project-planning-instructions.md) |
 | **“We're building tiny technical steps that aren't meaningful to test,” or “the project keeps drifting away from the agreed plan.”** | [AI Project Planning Instructions](planning/ai-project-planning-instructions.md) |
-
-| **“I want attractive lightweight game graphics without drawing every asset,” or “I want clickable rooms, characters and animated vehicles.”** | [Sprite Factory AI graphics entry](https://github.com/ErikEhresman-ST1987/sprite-factory/blob/main/AI-START-HERE.md) — native modular SVG/CSS and integrated scenes, accepted feasibility; target verification required |
+| **“I want attractive lightweight game graphics without drawing every asset,” or “I want clickable rooms, characters and animated vehicles.”** | [Graphics selection](graphics/START-HERE.md) — native modular SVG/CSS and integrated scenes, accepted feasibility; target verification required |
 | **“I want to add branching adventures that affect gameplay without breaking existing saves.”** | [Ink adventure integration](lessons/ink-adventure-package-integration.md) — accepted Farpoint Rift feasibility; bounded dispatcher and atomic effects |
-
 | **“I want a world that develops without continuously simulating it.”** | [Controlled world development](lessons/event-driven-world-development.md) — optional, accepted feasibility; target integration pending |
+| “I want to write or refine an interactive story.” | [Narrative routing](narrative/START-HERE.md), [OmniQuest](narrative/OMNIQUEST-GAME-STORY-FOUNDRY.md) |
+| “I want to resume a project without losing previous decisions.” | [Continuity Base](planning/project-continuity-base.md) |
+| “A game won't reopen, or one broken game disables the menu.” | [Browser game lifecycle](lessons/browser-game-lifecycle.md) |
+| “Random puzzles are unsolvable or repetitive.” | [Verified procedural puzzle generation](lessons/verified-procedural-puzzle-generation.md) |
+| “Hard puzzles are too easy.” | [Puzzle difficulty calibration](lessons/puzzle-difficulty-calibration.md) |
+| “I want to verify a puzzle collection after an update.” | [Browser puzzle release](verification/browser-puzzle-game-release.md) |
 
 **For future contributions:** Add or refine a plain-language problem entry whenever a verified solution or lesson addresses a problem not already discoverable here. Multiple descriptions may point to the same item. Keep this table concise and link to the existing authoritative source; do not duplicate implementations or invent symptoms not supported by project experience.
+
+## Reusable modules
 
 | Module | Function | Useful when | Proven source projects |
 |---|---|---|---|
@@ -68,8 +76,10 @@ Project-specific validation, state shape, UI, naming, and policy stay with the p
 | [Installed PWA Stale-Asset Recovery](lessons/pwa-stale-asset-recovery.md) | Recovery procedures for stale installed-PWA releases: preserved hashed assets, visible-client refresh, and physical renaming only when needed. | Stranded Colony; Pop Squadron |
 | [PWA Shell Release Order](lessons/pwa-release-order.md) | Publish changed shell files before the new service worker so a new cache does not activate against unavailable files. | Personal Dashboard |
 | [Storage Key Is Not the Release Version](lessons/storage-key-is-not-release-version.md) | Keeps durable data namespace, schema version, application release, and service-worker cache version conceptually separate. | Personal Dashboard; reinforced across local-first projects |
+| [Selected-Color Sprite Background Removal](lessons/selected-color-sprite-background-removal.md) | Reusable solution and verification recipe for removing contrasting solid backgrounds from generated game artwork while preserving white details and fine edges. | Sprite Factory (Version 3 + color sampler; iPad user-tested) |
+| [Story Addition, Save Compatibility and Branch Testing](lessons/story-addition-save-compatibility-and-branch-testing.md) | Add a story without rejecting old saves; compile and verify old/new content; use simple GitHub Pages branch testing for a single-player game. | Little Field Farm (Andy + Juliette; iPad-tested) |
 
-| [Selected-Color Sprite Background Removal](lessons/selected-color-sprite-background-removal.md) | Reusable solution and verification recipe for removing contrasting solid backgrounds from generated game artwork while preserving white details and fine edges. | Sprite Factory (Version 3 + color sampler; iPad user-tested) |\n\n| [Story Addition, Save Compatibility and Branch Testing](lessons/story-addition-save-compatibility-and-branch-testing.md) | Add a story without rejecting old saves; compile and verify old/new content; use simple GitHub Pages branch testing for a single-player game. | Little Field Farm (Andy + Juliette; iPad-tested) |\n\n## Project Planning
+## Project Planning
 
 | Item | Function | Proven across |
 |---|---|---|
@@ -77,3 +87,19 @@ Project-specific validation, state shape, UI, naming, and policy stay with the p
 | [Project Foundation Base](planning/project-foundation-base.md) | Translates an approved Goal Box into durable ownership, technology, data/recovery, conditional project contracts, verification, and a bounded next meaningful slice. | Follow-Up Tracker; Fire Ambience; Haven's Reach; Stranded Colony |
 | [AI Project Planning Instructions](planning/ai-project-planning-instructions.md) | Governs how the AI authors and applies Goal Boxes and Foundations, including re-grounding and the corrected Smallest Meaningful Slice rule: determine meaning first, then minimize while preserving diagnosability. | Repeated cross-project planning and increment-sizing experience |
 
+
+## Shared standards and specialist routes
+
+| Assignment | Canonical reference |
+|---|---|
+| Development standards | [Principles](principles/app-development-principles.md) |
+| Resume and handoff | [Continuity Base](planning/project-continuity-base.md) |
+| Discover capabilities | [Capability Discovery](technology/CAPABILITY-DISCOVERY.md) |
+| Real-time game rendering | [Phaser](technology/phaser.md) |
+| Layered animation and audio | [PixiJS](technology/pixijs.md) |
+| Build and deployment | [Vite](technology/vite.md) |
+| Graphics production | [Graphics routing](graphics/START-HERE.md) |
+| Creative and technical narrative | [Narrative routing](narrative/START-HERE.md) |
+| Verification | [Verification routing](verification/START-HERE.md) |
+| Troubleshooting | [Troubleshooting routing](lessons/START-HERE.md) |
+| Puzzle generation, difficulty and lifecycle | [Generation](lessons/verified-procedural-puzzle-generation.md), [Difficulty](lessons/puzzle-difficulty-calibration.md), [Lifecycle](lessons/browser-game-lifecycle.md), [Release](verification/browser-puzzle-game-release.md) |
