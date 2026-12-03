@@ -1,10 +1,10 @@
 <!-- Source: Sprite Factory main AI-ASSET-INTEGRATION.md; blob 97d63f6ff8c1916a3c1bdf4ce88d0b89066fae1b. Canonical shared contract; implementation remains in Sprite Factory. -->
 # Game Integration — AI Reference for Sprite Factory Assets
 
-**Audience:** Development chats for Little Field Farm, Farpoint Rift, or other games. Begin with [AI-START-HERE.md](AI-START-HERE.md) and read the relevant tool reference. This is an integration contract, not a claim that any specific game already supports the outputs.
+**Audience:** Development chats for Little Field Farm, Farpoint Rift, or other games. Begin with [AI-START-HERE.md](../START-HERE.md) and read the relevant tool reference. This is an integration contract, not a claim that any specific game already supports the outputs.
 
 ## Native graphics alternative
-For suitable directly authored SVG/CSS/JS graphics, use the accepted modular spacecraft, character and [Native modular structures and interactive scenes](AI-NATIVE-SCENE-INTEGRATION.md) protocols linked from AI-START-HERE.md. No export or Workshop processing required. The following pipeline applies to raster/Workshop assets.
+For suitable directly authored SVG/CSS/JS graphics, use the accepted modular spacecraft, character and [Native modular structures and interactive scenes](../native-interactive-scenes.md) protocols linked from AI-START-HERE.md. No export or Workshop processing required. The following pipeline applies to raster/Workshop assets.
 
 ## Choose the minimal asset pipeline
 | Game need | Preparation | Files to retain / deliver |
@@ -31,6 +31,6 @@ For suitable directly authored SVG/CSS/JS graphics, use the accepted modular spa
 When a requested game feature exceeds documented capabilities, **do not pretend the tool supports it**. Propose a reusable enhancement to Sprite Factory or its Workshop tools, specifying: missing operation, expected use across projects, minimal viable implementation, risks to existing modes, and acceptance test. Ask for approval before coding. If enhancement is not justified, recommend the simplest alternative. After a tested change, update the affected AI reference and production status.
 
 ## Authoritative contracts
-- [Scene placement and animation metadata](workshop/EXPORT-CONTRACT-v1.md)
-- [Visual locations](workshop/VISUAL-LOCATIONS-CONTRACT-v1.md)
-- [Production status / known verification gaps](PROJECT-STATUS-AND-HISTORY.md)
+- [Scene placement and animation metadata](EXPORT-CONTRACT-v1.md)
+- [Visual locations](VISUAL-LOCATIONS-CONTRACT-v1.md)
+- [Production status / known verification gaps](https://github.com/ErikEhresman-ST1987/sprite-factory/blob/main/PROJECT-STATUS-AND-HISTORY.md)
