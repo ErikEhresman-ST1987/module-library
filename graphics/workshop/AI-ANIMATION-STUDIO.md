@@ -11,7 +11,7 @@
 5. Test playback in Engine Verification or the target game.
 
 ## Game-facing export
-See [export contract](workshop/EXPORT-CONTRACT-v1.md). JSON root `format: "game-graphics-animation"`, `version: 1`; includes `asset`, `frameWidth`, `frameHeight`, `frameCount`, `fps`, `layout: "horizontal"`, and `loop`.
+See [export contract](EXPORT-CONTRACT-v1.md). JSON root `format: "game-graphics-animation"`, `version: 1`; includes `asset`, `frameWidth`, `frameHeight`, `frameCount`, `fps`, `layout: "horizontal"`, and `loop`.
 
 - The WebP is a **static horizontal strip**, not a self-playing animated file.
 - Frame `i` occupies `[i * frameWidth, 0, frameWidth, frameHeight]`.
@@ -20,4 +20,4 @@ See [export contract](workshop/EXPORT-CONTRACT-v1.md). JSON root `format: "game-
 - The project JSON is for editing; the animation JSON is for game playback. Do not interchange them.
 
 ## Verification
-Animation Studio WebP/JSON export and playback in isolated PixiJS v8 and Phaser 3 tests were accepted on iPad. This does not imply a particular game has a built-in importer. Browser encoding fallback may need internet. See [AI entry point](AI-START-HERE.md).
+Animation Studio WebP/JSON export and playback in isolated PixiJS v8 and Phaser 3 tests were accepted on iPad. This does not imply a particular game has a built-in importer. Browser encoding fallback may need internet. See [AI entry point](../START-HERE.md).
