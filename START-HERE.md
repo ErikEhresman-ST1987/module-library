@@ -4,7 +4,7 @@
 **Purpose:** Use proven parts and contribute verified learning without imposing a framework on projects.
 
 ## First-read sequence
-1. Read this file and [README.md](README.md) for governing principles.
+1. Read this file for library operations. For development and project planning, read [App Development Principles and Methods](principles/app-development-principles.md), the canonical cross-project standards. [README.md](README.md) provides repository orientation and the Proven Value and Reuse Test.
 2. Consult [MODULE-INDEX.md](MODULE-INDEX.md) to find relevant code, templates, verification recipes, lessons, and planning guidance.
 3. Read the actual item's contract, source, verification and limits before deciding to use it.
 4. For new or continuing sustained projects, follow [AI Project Planning Instructions](planning/ai-project-planning-instructions.md), the canonical lifecycle. Retrieve [Goal Box Base](planning/goal-box-base.md), [Project Foundation Base](planning/project-foundation-base.md), and [Project Continuity Base](planning/project-continuity-base.md) as applicable. Existing projects resume from their local PROJECT-CONTINUITY.md and governing documents, checking actual code and verification evidence.
@@ -14,7 +14,7 @@ The user describes a problem, symptom, frustration, or desired outcome in ordina
 
 ## Retrieve and apply (library → project)
 - At project startup, before a relevant capability is built, and when debugging recurring friction, check the library for a proven starting point.
-- Match the project's actual needs, dependencies, constraints and target devices; do not force adoption.
+- Match the project's actual needs, dependencies, constraints, maintenance cost and target devices; do not force adoption.
 - Preserve project ownership of architecture, UI, state schema, and acceptance criteria.
 - Copy, import or adapt the smallest coherent part. Check its known limits and past failed approaches before changing it.
 - Verify integration in the target project, including interactions with existing behavior and real-device/offline checks when relevant.
@@ -27,7 +27,7 @@ At meaningful checkpoints after verification and real use, ask whether a reusabl
 3. Apply the README's Proven Value and Reuse Test. One demonstrated project is enough when future usefulness is plausible. Do not promote hypothetical or unverified code as proven; preserve evidenced failed attempts as lessons when useful.
 4. Extract the smallest coherent reusable part; keep project-specific assumptions in the project.
 5. Verify the extracted/adapted part and document the evidence and remaining limits. A real-project verification can establish value; independently verify adaptation when integrating into another project.
-6. **Document verified, useful reusable learning as part of the normal development workflow; no separate approval is required for a new evidence-backed lesson or a non-destructive index addition.** Do not silently replace proven code, rewrite existing project behavior, or change library-wide standards beyond the user's direction. Ask before a destructive or consequential change to a proven canonical implementation.
+6. **Document verified, useful reusable learning as part of the normal development workflow; no separate approval is required for a new evidence-backed lesson or a non-destructive index addition.** Do not silently replace proven code, rewrite existing project behavior, or change library-wide standards beyond the user's direction. Obtain human approval before governing methodology changes, destructive changes, consequential replacement of proven canonical implementations, or changes to another project's working behavior.
 7. Update the authoritative item, its Improvement Record, and the index's plain-language problem lookup (for new items **and** new problems solved by existing items). Record the symptom or goal and link to the actual solution rather than duplicating code. Existing projects are not automatically back-ported.
 
 ## Compact Improvement Record
@@ -42,6 +42,8 @@ For each reusable item, maintain a brief history in its own documentation (or li
 Keep the **current proven version authoritative**. A failed or promising experiment never replaces it. Preserve unsuccessful attempts concisely when they prevent rediscovery; do not archive full debugging transcripts. If no improvement attempts exist, say so rather than inventing a record. Existing incident histories may satisfy this requirement if the five fields are discoverable.
 
 ## Evidence and promotion
+Distinguish a project-specific proven example, reusable recipe or lesson, adaptable reference code, and general reusable module. A general module needs clear responsibility, interface, dependencies and sufficient compatibility/integration evidence; a second project is not a mandatory admission gate. Label proposed capabilities and research as such. Preserve source project/path/revision where available and distinguish source-confirmed behavior from actual tests. Never claim a test ran merely because it exists.
+
 Distinguish **implemented → activated/deployed → verified → used/played → evaluated**. Passing CI alone is not device validation. Do not claim a fix is proven until the relevant evidence supports it. Label partial confidence accurately. A failed experiment can be a valuable recorded lesson without being promoted as canonical code.
 
 ## Scope and economy
@@ -54,4 +56,4 @@ If repository access is unavailable, say so and request access or the relevant f
 
 
 ## Narrative development — OmniQuest
-For narrative creation or refinement, retrieve and read [OmniQuest Game Story Foundry](narrative/OMNIQUEST-GAME-STORY-FOUNDRY.md) in full from current main. This is the canonical shared creative execution specification, currently v0.3.1. Use project-local canon, story register, approved direction and resource references as instructed; do not maintain competing project copies. Technical implementation remains separate. Record reusable observed refinements; changes to governing Foundry methodology require human approval. Routine verified non-destructive lesson contributions follow the existing contribution rule. Report unavailable references rather than inventing context.
+For narrative creation or refinement, retrieve and read [OmniQuest Game Story Foundry](narrative/OMNIQUEST-GAME-STORY-FOUNDRY.md) in full from current main. This is the canonical shared creative execution specification, Use project-local canon, story register, approved direction and resource references as instructed; do not maintain competing project copies. Technical implementation remains separate. Record reusable observed refinements; changes to governing Foundry methodology require human approval. Routine verified non-destructive lesson contributions follow the existing contribution rule. Report unavailable references rather than inventing context.
