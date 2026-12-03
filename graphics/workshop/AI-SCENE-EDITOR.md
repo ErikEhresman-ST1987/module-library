@@ -11,7 +11,7 @@
 5. For reusable locations, define a permanent foundation, choices and appearances, interaction zone, move/duplicate assemblies, and **Export visual locations JSON** as a companion game-facing artifact.
 
 ## Export contract
-See [placement and animation contract](workshop/EXPORT-CONTRACT-v1.md) and [visual locations contract](workshop/VISUAL-LOCATIONS-CONTRACT-v1.md).
+See [placement and animation contract](EXPORT-CONTRACT-v1.md) and [visual locations contract](VISUAL-LOCATIONS-CONTRACT-v1.md).
 - Scene coordinates are logical pixels, origin upper left. Sprite `x/y` are **centers**; hotspot/touch-zone `x/y` are **top-left corners**.
 - Sprite rotation is clockwise degrees; `layer` controls draw order. Touch rectangles are axis-aligned and independent of rotation.
 - Exported image paths are placeholders; image bytes are **not** bundled into placement JSON. Game developers must copy assets and replace paths.
@@ -22,4 +22,4 @@ See [placement and animation contract](workshop/EXPORT-CONTRACT-v1.md) and [visu
 ## Verification status and cautions
 Earlier placement, hotspots and editor save/reopen workflows were user-tested on iPad with isolated PixiJS v8 and Phaser 3 verification. Later reusable-location assembly was promoted to production on 2026-10-31; full save/reopen/duplicate verification and complete asset-bundle integration were not reported as passed in the production handoff. Verify these separately before claiming full reliability. No autosave guarantee: explicitly download editable projects.
 
-**Critical:** Never tell the user to reimport `game-placement.json` to edit a scene. Use the editable project file. Consult [production status](PROJECT-STATUS-AND-HISTORY.md).
+**Critical:** Never tell the user to reimport `game-placement.json` to edit a scene. Use the editable project file. Consult [production status](https://github.com/ErikEhresman-ST1987/sprite-factory/blob/main/PROJECT-STATUS-AND-HISTORY.md).
