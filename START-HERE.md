@@ -4,6 +4,7 @@
 **Purpose:** Use proven parts and contribute verified learning without imposing a framework on projects.
 
 ## First-read sequence
+Resolve the designated target repository and branch. Retrieve only task-relevant specialist material; do not recursively load the entire library.
 1. Read this file for library operations. For development and project planning, read [App Development Principles and Methods](principles/app-development-principles.md), the canonical cross-project standards. [README.md](README.md) provides repository orientation and the Proven Value and Reuse Test.
 2. Consult [MODULE-INDEX.md](MODULE-INDEX.md) to find relevant code, templates, verification recipes, lessons, and planning guidance.
 3. Read the actual item's contract, source, verification and limits before deciding to use it.
@@ -53,14 +54,14 @@ Distinguish **implemented → activated/deployed → verified → used/played �
 This library is a **toolbox and development touchstone, not a framework**. The project remains authoritative. Avoid unnecessary documentation, speculative modules and forced reuse. Preserve the minimum history needed to make future decisions better.
 
 ## Quick invocation for another chat
-“Consult `ErikEhresman-ST1987/module-library/START-HERE.md`, search by the problem or goal in ordinary language, and use fitting proven parts. After verified real use, document useful reusable improvements and index them without waiting for separate approval. Ask before replacing proven canonical code or changing working projects.”
+“Consult `ErikEhresman-ST1987/module-library/START-HERE.md`, search by the problem or goal in ordinary language, and use fitting proven parts. After verified real use, document useful reusable improvements and index them without waiting for separate approval. Ask before governing methodology changes, destructive changes, consequential replacement of proven canonical code or changing another project's working behavior.”
 
 If repository access is unavailable, say so and request access or the relevant files rather than claiming the library was consulted.
 
 
 ## Narrative development — OmniQuest
 Read [Narrative development routing](narrative/START-HERE.md) to distinguish creative, technical and continuity assignments.
-For narrative creation or refinement, retrieve and read [OmniQuest Game Story Foundry](narrative/OMNIQUEST-GAME-STORY-FOUNDRY.md) in full from current main. This is the canonical shared creative execution specification, Use project-local canon, story register, approved direction and resource references as instructed; do not maintain competing project copies. Technical implementation remains separate. Record reusable observed refinements; changes to governing Foundry methodology require human approval. Routine verified non-destructive lesson contributions follow the existing contribution rule. Report unavailable references rather than inventing context.
+For narrative creation or refinement, retrieve and read [OmniQuest Game Story Foundry](narrative/OMNIQUEST-GAME-STORY-FOUNDRY.md) in full from current main. This is the canonical shared creative execution specification. Use project-local canon, story register, approved direction and resource references as instructed; do not maintain competing project copies. Technical implementation remains separate. Record reusable observed refinements; changes to governing Foundry methodology require human approval. Routine verified non-destructive lesson contributions follow the existing contribution rule. Report unavailable references rather than inventing context.
 
 ## Graphics development
 For graphics selection, construction, preparation or integration, read [Graphics selection and production](graphics/START-HERE.md) and relevant canonical protocols. Retrieve current Sprite Factory tool contracts only when using the workshop.
