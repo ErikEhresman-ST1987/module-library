@@ -103,3 +103,9 @@ Project-specific validation, state shape, UI, naming, and policy stay with the p
 | Verification | [Verification routing](verification/START-HERE.md) |
 | Troubleshooting | [Troubleshooting routing](lessons/START-HERE.md) |
 | Puzzle generation, difficulty and lifecycle | [Generation](lessons/verified-procedural-puzzle-generation.md), [Difficulty](lessons/puzzle-difficulty-calibration.md), [Lifecycle](lessons/browser-game-lifecycle.md), [Release](verification/browser-puzzle-game-release.md) |
+
+## Additional centralized technical knowledge
+
+- [Workshop operation and contracts](graphics/START-HERE.md): image preparation, scenes, animation, integration and verification.
+- [Graphics research roadmap](graphics/AI-GRAPHICS-RESEARCH-ROADMAP.md): proposed experiments and accepted methods.
+- [Fixed-point economies](technology/fixed-point-economies.md): large balances, fractional accrual, rounding and bulk purchases.
