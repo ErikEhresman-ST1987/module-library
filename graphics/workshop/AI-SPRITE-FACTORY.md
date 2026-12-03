@@ -1,7 +1,7 @@
 <!-- Source: Sprite Factory main AI-SPRITE-FACTORY.md; blob e5987fdf54aa6713c68b609e836f53a4b015f282. Canonical shared contract; implementation remains in Sprite Factory. -->
 # Sprite Factory — AI Capability Reference
 
-**Scope:** Root `index.html`, `app.js`, `style.css` on `main`. This is an image **processing** tool, not an image generator. Import PNG/JPEG/WebP; prepare and verify WebP output in the browser. See [AI entry point](AI-START-HERE.md).
+**Scope:** Root `index.html`, `app.js`, `style.css` on `main`. This is an image **processing** tool, not an image generator. Import PNG/JPEG/WebP; prepare and verify WebP output in the browser. See [AI entry point](../START-HERE.md).
 
 ## Current five graphic types
 | Mode | Input / controls | Output / behavior | Important boundaries |
@@ -20,5 +20,5 @@
 - Browser WebP encoding can require a network-loaded fallback; offline export is **not guaranteed**.
 - Scene graphics and transparent sprites may be consumed by Scene Editor, but Sprite Factory itself does not generate scene placement JSON.
 - Sprite Sheet is a static strip. For a WebP strip **plus** `game-graphics-animation` metadata, use Animation Studio.
-- For current implementation details, inspect `app.js`; for historical tested extraction behavior see [README](README.md) and [production history](PROJECT-STATUS-AND-HISTORY.md).
+- For current implementation details, inspect `app.js`; for historical tested extraction behavior see [README](WORKFLOW.md) and [production history](https://github.com/ErikEhresman-ST1987/sprite-factory/blob/main/PROJECT-STATUS-AND-HISTORY.md).
 - Treat the November Scene Graphics/Standard Image additions as present in source, not automatically proven by every previous October acceptance test.
