@@ -2,7 +2,7 @@
 
 **Start here for any new project or chat:** [START-HERE.md](START-HERE.md) explains how to retrieve proven parts, contribute verified improvements, and maintain compact Improvement Records. It is the universal AI-facing entry point.
 
-A practical library of proven reusable code, configurations, planning concepts, verification methods, and lessons for lightweight apps and games.
+The shared development knowledge base for human-directed AI applications and games: principles, lifecycle, technology, graphics, narrative, reusable implementations, verification and lessons. Evidence-backed parts and explicitly labeled research are distinct.
 
 ## Purpose
 
@@ -90,7 +90,11 @@ Clear responsibility, low coupling, adaptability, and repeated use are helpful q
 - A future project may copy, import, or adapt a module according to what produces the lowest-maintenance result.
 - When a module evolves, protect proven behavior and avoid adding options for imagined consumers.
 
-## Contribution approval rule\n\nAfter a useful, reusable item is verified in real project use, **document it and index it as part of the normal workflow without requesting separate approval**. Keep the record concise, problem-first, and clear about what was and was not verified. Separate approval is still appropriate before replacing proven canonical implementations, destructive changes, or changing another project's working behavior. The library is intended to preserve learning, not create an extra approval bottleneck.\n\n## Candidate Workflow
+## Contribution approval rule
+
+Follow the canonical contribution and approval procedure in [START-HERE](START-HERE.md). Routine verified non-destructive learning does not require separate approval.
+
+## Candidate Workflow
 
 **Project need → demonstrated value and evidence → Proven Value and Reuse Test → preserve/extract → document verification and limits → make available for future projects**
 
@@ -111,8 +115,6 @@ Each admitted module should record, compactly:
 
 Keep documentation proportional to the module. The library should reduce work, not create administrative work.
 
-## Initial Status
+## Navigation
 
-Repository foundation established. The library currently contains admitted reusable parts documented in `MODULE-INDEX.md`.
-
-Continue auditing existing and future projects for valuable reusable code, concepts, verification methods, and lessons. Apply the Proven Value and Reuse Test, then preserve the smallest useful proven part or clearly labeled lesson.
+Use [START-HERE](START-HERE.md) for operating instructions, [Module Index](MODULE-INDEX.md) for discovery, and [Project Continuity](PROJECT-CONTINUITY.md) for current library development status.
