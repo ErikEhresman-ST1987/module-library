@@ -6,7 +6,7 @@ RULE: Identify the desired outcome, constraints and evidence needs; compare fitt
 
 | Desired outcome | Candidate and evidence | Reference |
 |---|---|---|
-| Lightweight animated buildings, vehicles, rooms or characters | Native SVG/CSS; Idle World production accepted; Sprite Factory modular feasibility accepted | [Idle World guide](https://github.com/ErikEhresman-ST1987/idle-world/blob/main/NATIVE-GRAPHICS-GUIDE.md), [Sprite Factory entry](https://github.com/ErikEhresman-ST1987/sprite-factory/blob/main/AI-START-HERE.md); central graphics consolidation ML06 |
+| Lightweight animated buildings, vehicles, rooms or characters | Native SVG/CSS; Idle World production accepted; Sprite Factory modular feasibility accepted | [Graphics selection](../graphics/START-HERE.md), [Native SVG/CSS](../graphics/native-svg-css.md) |
 | Prepare raster art, compose scenes or export animation | Sprite Factory workshop; inspect specific contract and limitations | [Sprite Factory entry](https://github.com/ErikEhresman-ST1987/sprite-factory/blob/main/AI-START-HERE.md) |
 | Layered illustrated effects, continuous ambience and audio | PixiJS; Fire Ambience project lessons, not universal performance evidence | [PixiJS](pixijs.md) |
 | Real-time game with simultaneous steering and firing | Phaser; Pop Squadron source and recorded device experience | [Phaser](phaser.md) |
@@ -19,7 +19,7 @@ RULE: Identify the desired outcome, constraints and evidence needs; compare fitt
 | Very large idle-game numbers and progression | Fixed-point BigInt candidate; Idle World source-confirmed, exact numerical test records not recovered; Number-to-BigInt precision risk | [Idle World economy source](https://github.com/ErikEhresman-ST1987/idle-world/blob/main/games/space-enterprise/economy.js); inspect before reuse |
 
 ## MOBILE_INTERACTION_SELECTION
-For touch-first projects, identify actual device, orientation, interaction and layout requirements. Semantic HTML/CSS controls for ordinary UI; logical playfield and independent pointer ownership where real-time gameplay requires it. Use responsive composition and test legibility, touch targets, simultaneous input, interruption, orientation, accessibility and actual device performance as applicable. Source: shared principles, Phaser guide and ML01 Pop Squadron inspection. Not a replacement for a fully validated responsive design manual; graphics-specific composition consolidated ML06.
+For touch-first projects, identify actual device, orientation, interaction and layout requirements. Semantic HTML/CSS controls for ordinary UI; logical playfield and independent pointer ownership where real-time gameplay requires it. Use responsive composition and test legibility, touch targets, simultaneous input, interruption, orientation, accessibility and actual device performance as applicable. Source: shared principles, Phaser guide and ML01 Pop Squadron inspection. Not a replacement for a fully validated responsive design manual; graphics-specific composition: [interactive scenes](../graphics/native-interactive-scenes.md).
 
 ## MAINTENANCE
 Add discovery routes to existing canonical items, not duplicate technical instructions. Keep evidence and limits with the authoritative item. This map is a provisional capability route; ML09 integrates navigation and checks links. No claim of exhaustive technology coverage.
