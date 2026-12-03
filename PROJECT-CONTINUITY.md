@@ -48,8 +48,17 @@ Centralize shared development methodology, templates, technology guides, graphic
 - Pop Squadron default src/main.js lines 1–100 inspected: Phaser scene, rules imports, actual asset paths, mission equipment snapshot. README lookup returned 404. Touch-specific source and verification inventory pending. Fire Ambience audio scope limited to supplied PixiJS guide unless additional useful evidence located.
 - User directs focus on Idle World, Sprite Factory, Little Field Farm, Farpoint Rift and targeted Pop Squadron. Do not require missing standalone mobile/SVG guides; assess coverage from actual sources. No migration or canonical replacements yet.
 
+
+## ML01 TARGETED FOLLOW-UP — 2026-12-03
+- Sprite Factory main: inspected AI-ASSET-INTEGRATION.md, AI-SCENE-EDITOR.md, AI-ANIMATION-STUDIO.md, AI-SPRITE-FACTORY.md. Preserve five processing modes, editable versus runtime exports, coordinate/anchor conventions, static strip metadata, explicit asset transfer, experimental segmentation and network fallback limits. Keep exact tool contracts local; centralize selection and integration knowledge.
+- Little Field Farm main: inspected scene-rebuild/index.html, story-ink-entry.cjs, story-engine/shared-game-narrative.cjs. Active Ink bundle confirmed; restore creates fresh game and manager before replacement; new story records default empty, unknown IDs and malformed chapter progress rejected. Existing library lesson matches observed pattern. Compiler build details not independently inspected in this pass.
+- Idle World main: inspected games/space-enterprise/game.js and economy.js excerpts. Fixed-point SCALE=1000000n, BigInt arithmetic and industrial constants; some older large constants are Number literals converted to BigInt. Do not assume all input constants are exact; verify safe integer handling before generalizing. Offline credit cap UI 12 hours. Detailed numerical test records not recovered.
+- Pop Squadron default src/main.js lines 118–158 and pointer-related excerpts: separate fire zone, pointer-ID steering ownership, relative drag deltas, bounds, release/outside/blur cleanup, shutdown listener removal, activePointers:3. Source-confirmed, not newly device-tested. Existing Phaser guide remains evidence source.
+- Farpoint Rift production-p01 continuity opening is stale relative to current Story Register and graphics records; do not use historical opening as current implementation status. Preserve this as documentation-drift example. No source project edits.
+- GitHub code search returned no results for targeted queries; direct known-path retrieval worked. Full repository enumeration and exact numerical verification records remain unavailable in this pass. No additional user uploads required for architecture design. Recommend ML01 bounded audit review, carry unresolved source checks into relevant migration increments rather than claim exhaustive inventory.
+
 ## CONTINUATION_CHECKPOINT
-- ML01 incomplete. Continue source inventory across Sprite Factory, Little Field Farm, Farpoint Rift, Idle World and prior shared guides.
+- ML01 targeted audit ready for review; residual source checks recorded above. After approval proceed to ML02 authority and architecture design.
 - Nine original shared guides received; assess remaining coverage and finish targeted repository inventory. Do not reconstruct missing requirements from memory.
 - Record source paths, versions/evidence, ownership, overlap and proposed migration disposition.
 - Do not retire original copies or change existing working modules during audit.
