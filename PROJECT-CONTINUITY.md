@@ -38,9 +38,19 @@ Centralize shared development methodology, templates, technology guides, graphic
 - MODULE-INDEX.md: existing retrieval index.
 - planning/: existing reusable planning guidance and bases.
 
+
+## ML01 SOURCE AUDIT — 2026-12-03
+- Received nine shared source documents: App Development Principles v3.0, Goal Box Base v2.0, Foundation Base v3.0, Project continuity documentation, Module Library START-HERE v2.0, PixiJS v2.0, Phaser v1.0, Vite v1.0, Graphical Artwork v2.0. OmniQuest v0.3.1 also available. Preserve useful content; merge overlapping instructions, do not retain competing active copies. Uploaded older contribution approval restrictions superseded by approved routine verified contribution policy.
+- Idle World main/NATIVE-GRAPHICS-GUIDE.md inspected: production-accepted native SVG/CSS, localized motion, state separation, animation regression and limits. README minimal; root PROJECT-CONTINUITY.md not found. Numerical/economic documentation inventory pending.
+- Sprite Factory main/AI-START-HERE.md, AI-GRAPHICS-RESEARCH-ROADMAP.md, AI-MODULAR-SVG-CONSTRUCTION.md, AI-MODULAR-CHARACTER-CONSTRUCTION.md, AI-NATIVE-SCENE-INTEGRATION.md inspected (some long outputs partial). Centralize reusable methods/evidence; workshop-specific contracts remain with tool. Further tool references and complete research inventory pending.
+- Little Field Farm main/README.md and PROJECT-CONTINUITY.md inspected: active Ink restoration, stale-doc failure, two-story iPad verification, save compatibility and branch testing. Existing library lessons/story-addition-save-compatibility-and-branch-testing.md inspected; preserve and expand rather than duplicate. Compiler/source inventory pending.
+- Farpoint Rift production-p01/STORY-REGISTER.md and GRAPHICS-LIBRARY.md inspected; hybrid narrative resources, canon separation, graphical handoff. Existing library lessons/ink-adventure-package-integration.md inspected; bounded accepted F04 feasibility distinct from production. Further production evidence pending.
+- Pop Squadron default src/main.js lines 1–100 inspected: Phaser scene, rules imports, actual asset paths, mission equipment snapshot. README lookup returned 404. Touch-specific source and verification inventory pending. Fire Ambience audio scope limited to supplied PixiJS guide unless additional useful evidence located.
+- User directs focus on Idle World, Sprite Factory, Little Field Farm, Farpoint Rift and targeted Pop Squadron. Do not require missing standalone mobile/SVG guides; assess coverage from actual sources. No migration or canonical replacements yet.
+
 ## CONTINUATION_CHECKPOINT
 - ML01 incomplete. Continue source inventory across Sprite Factory, Little Field Farm, Farpoint Rift, Idle World and prior shared guides.
-- Locate original development principles, continuity instructions and technology guides; do not reconstruct missing requirements from memory.
+- Nine original shared guides received; assess remaining coverage and finish targeted repository inventory. Do not reconstruct missing requirements from memory.
 - Record source paths, versions/evidence, ownership, overlap and proposed migration disposition.
 - Do not retire original copies or change existing working modules during audit.
 - Stop for audit review before implementing ML02 architecture.
