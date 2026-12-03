@@ -63,3 +63,7 @@ Centralize shared development methodology, templates, technology guides, graphic
 - Record source paths, versions/evidence, ownership, overlap and proposed migration disposition.
 - Do not retire original copies or change existing working modules during audit.
 - Stop for audit review before implementing ML02 architecture.
+
+
+## OmniQuest centralization — approved 2026-12-03
+Canonical creative execution specification: narrative/OMNIQUEST-GAME-STORY-FOUNDRY.md, v0.3.1, imported from the exact project source text and verified after retrieval. Root START-HERE routes narrative assignments to current canonical version. Project-local canon, scripts, story registers and implementation remain local. Reusable observed refinements feed the library; governing methodology changes require human approval. Existing project attachment references remain until ML11 migration; do not delete originals before verification. Practical verification of v0.3.1 remains pending. Placement in narrative/ chosen for current consolidation; preserve stable reference or redirect if ML02 changes layout.
