@@ -4,7 +4,7 @@ REPOSITORY: ErikEhresman-ST1987/module-library
 BRANCH: main
 GOAL_AUTHORITY: GOAL-BOX.md
 FOUNDATION: PROJECT-FOUNDATION.md (approved)
-STATUS: ML09_AWAITING_ACCEPTANCE
+STATUS: ML09A_IN_PROGRESS
 
 ## APPROVED_DIRECTION
 Centralize shared development methodology, templates, technology guides, graphics, narrative/Ink, reusable modules, testing and troubleshooting. Project-specific state remains local. Routine verified reusable contributions are part of development; governing changes require human approval.
@@ -65,3 +65,6 @@ ML09 implemented and bounded reference audit verified; await acceptance, then ML
 - Pop Squadron default src/main.js lines 118–158 and pointer-related excerpts: separate fire zone, pointer-ID steering ownership, relative drag deltas, bounds, release/outside/blur cleanup, shutdown listener removal, activePointers:3. Source-confirmed, not newly device-tested. Existing Phaser guide remains evidence source.
 - Farpoint Rift production-p01 continuity opening is stale relative to current Story Register and graphics records; do not use historical opening as current implementation status. Preserve this as documentation-drift example. No source project edits.
 - GitHub code search returned no results for targeted queries; direct known-path retrieval worked. Full repository enumeration and exact numerical verification records remain unavailable in this pass. No additional user uploads required for architecture design. Recommend ML01 bounded audit review, carry unresolved source checks into relevant migration increments rather than claim exhaustive inventory.
+
+## ML09a corrective checkpoint
+Human approved universal knowledge ownership and corrective scope. Six workshop references copied and verified; Foundation and root ownership updated. ML09 not accepted as complete. Remaining: reconcile copied links, preserve reusable research and numerical patterns, audit external dependencies and verify centralized routes before acceptance. No original project files removed.
