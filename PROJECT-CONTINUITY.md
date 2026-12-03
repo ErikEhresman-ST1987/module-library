@@ -4,7 +4,7 @@ REPOSITORY: ErikEhresman-ST1987/module-library
 BRANCH: main
 GOAL_AUTHORITY: GOAL-BOX.md
 FOUNDATION: PROJECT-FOUNDATION.md (approved)
-STATUS: ML11_IN_PROGRESS
+STATUS: ML11_AWAITING_ACCEPTANCE
 
 ## APPROVED_DIRECTION
 Centralize shared development methodology, templates, technology guides, graphics, narrative/Ink, reusable modules, testing and troubleshooting. Project-specific state remains local. Routine verified reusable contributions are part of development; governing changes require human approval.
@@ -20,7 +20,7 @@ Centralize shared development methodology, templates, technology guides, graphic
 - ML08 Testing, troubleshooting and lessons consolidation — accepted 2026-12-03.
 - ML09 Integrated navigation and reference verification (including ML09a centralization) — accepted 2026-12-03.
 - ML10 Practical project verification — bounded results accepted 2026-12-03.
-- ML11 Existing project migration — in progress.
+- ML11 Existing project migration — targeted migration implemented; awaiting acceptance.
 
 ## CURRENT_STATE
 - Goal Box and plan approved. Existing modules unchanged.
@@ -38,7 +38,7 @@ Centralize shared development methodology, templates, technology guides, graphic
 ## REFERENCE_REGISTRY
 - GOAL-BOX.md: approved purpose.
 - PROJECT-FOUNDATION.md: approved durable authority architecture.
-- START-HERE.md: current operating entry, pending integrated migration.
+- START-HERE.md: canonical operating entry.
 - README.md and MODULE-INDEX.md: current orientation and lookup.
 - narrative/OMNIQUEST-GAME-STORY-FOUNDRY.md: canonical v0.3.1 creative specification.
 - planning/: canonical lifecycle and templates.
@@ -46,7 +46,7 @@ Centralize shared development methodology, templates, technology guides, graphic
 - ML01 audit history: commit 8f4536f442706a3ca8367b99d4eea7f39029398b; retained source inventory below.
 
 ## CONTINUATION_CHECKPOINT
-ML10 bounded results accepted; proceed with ML11 targeted documentation migration. Preserve project facts, code and assets; verify redirects before retiring copies.
+ML11 targeted migration awaiting human acceptance. Five project documentation changes verified. Install short ChatGPT initialization instructions and retire superseded attachments only after confirming project-specific content is preserved. Remaining projects migrate on next use; independent fresh-chat verification pending.
 
 ## ML01 SOURCE AUDIT — 2026-12-03
 - Received nine shared source documents: App Development Principles v3.0, Goal Box Base v2.0, Foundation Base v3.0, Project continuity documentation, Module Library START-HERE v2.0, PixiJS v2.0, Phaser v1.0, Vite v1.0, Graphical Artwork v2.0. OmniQuest v0.3.1 also available. Preserve useful content; merge overlapping instructions, do not retain competing active copies. Uploaded older contribution approval restrictions superseded by approved routine verified contribution policy.
@@ -71,3 +71,9 @@ Accepted 2026-12-03. Twelve additional shared references centralized, 59 Markdow
 
 ## ML10 verification result
 Eight bounded retrieval and decision exercises: initialization, resume, capability discovery, graphics contracts, narrative routing, stale-PWA troubleshooting, contribution and ownership. Current canonical references retrieved. Farm contribution rule and Farpoint old OmniQuest attachment and graphics routes identified for migration. No fresh-chat independent test, complete narrative cycle or runtime execution; these remain unverified. User accepted proceeding. Export contract formatting corrected separately.
+
+## ML11 migration result
+Verified exact saved contents: Farpoint Rift production-p01 STORY-REGISTER.md and GRAPHICS-LIBRARY.md, Little Field Farm main PROJECT-CONTINUITY.md, Sprite Factory main AI-START-HERE.md, Idle World main NATIVE-GRAPHICS-GUIDE.md. Canonical shared routes replace old attachment and project-guide requirements; original historical material retained. No application code, assets or story content changed. Older source-audit statements retaining workshop contracts locally are superseded by approved ML09a ownership. ChatGPT project settings and attachments not changed; no exhaustive migration of all repositories claimed.
+
+## Minimal ChatGPT initialization
+READ current https://github.com/ErikEhresman-ST1987/module-library/blob/main/START-HERE.md and follow its instructions. USE designated project repository and authoritative branch. INITIALIZE using canonical planning methodology; RESUME using local PROJECT-CONTINUITY.md. PRESERVE human approval and project constraints. STORE universal knowledge centrally and project-specific knowledge locally. REPORT unavailable references or material conflicts; do not silently substitute assumptions.
