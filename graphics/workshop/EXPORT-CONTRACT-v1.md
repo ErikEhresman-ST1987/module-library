@@ -7,7 +7,8 @@ Status: **Workshop-to-engine verification accepted on iPad** for sprite placemen
 
 - `canvas.width` and `canvas.height`: positive integer scene dimensions in logical pixels. These are not the editor's displayed CSS pixels.
 - `background`: asset path string or null. Current exporter emits `REPLACE_WITH_GAME_BACKGROUND_ASSET_PATH` until replaced by the game developer.
-- `hotspots`: zero or more background-only interactive rectangles with stable `id`, editable `name`, `action` (interaction key), `x`, `y`, `width`, `height`, and `type: "rectangle"`. Coordinates are scene pixels, top-left based. These areas are **invisible in gameplay**; Scene Editor and optional engine diagnostics can display outlines. The game must map `action` to behavior.\n- `objects`: ordered back-to-front. Each object has `id`, `name`, `asset`, `x`, `y`, `width`, `height`, `rotation`, `layer`, and `touchZone`.
+- `hotspots`: zero or more background-only interactive rectangles with stable `id`, editable `name`, `action` (interaction key), `x`, `y`, `width`, `height`, and `type: "rectangle"`. Coordinates are scene pixels, top-left based. These areas are **invisible in gameplay**; Scene Editor and optional engine diagnostics can display outlines. The game must map `action` to behavior.
+- `objects`: ordered back-to-front. Each object has `id`, `name`, `asset`, `x`, `y`, `width`, `height`, `rotation`, `layer`, and `touchZone`.
 - `x`, `y`: **center** of sprite in scene coordinates, origin at top left, x rightward, y downward.
 - `width`, `height`: displayed sprite size in scene pixels, prior to rotation.
 - `rotation`: **degrees clockwise** in canvas screen coordinates. Convert to radians for PixiJS: `rotation * Math.PI / 180`.
