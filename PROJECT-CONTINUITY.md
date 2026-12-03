@@ -4,7 +4,7 @@ REPOSITORY: ErikEhresman-ST1987/module-library
 BRANCH: main
 GOAL_AUTHORITY: GOAL-BOX.md
 FOUNDATION: PROJECT-FOUNDATION.md (approved)
-STATUS: ML09A_IN_PROGRESS
+STATUS: ML10_IN_PROGRESS
 
 ## APPROVED_DIRECTION
 Centralize shared development methodology, templates, technology guides, graphics, narrative/Ink, reusable modules, testing and troubleshooting. Project-specific state remains local. Routine verified reusable contributions are part of development; governing changes require human approval.
@@ -18,8 +18,8 @@ Centralize shared development methodology, templates, technology guides, graphic
 - ML06 Graphics knowledge consolidation — accepted 2026-12-03.
 - ML07 Narrative and Ink knowledge consolidation — accepted 2026-12-03.
 - ML08 Testing, troubleshooting and lessons consolidation — accepted 2026-12-03.
-- ML09 Integrated navigation and reference verification — implemented, bounded reference audit verified, awaiting acceptance.
-- ML10 Practical project verification
+- ML09 Integrated navigation and reference verification (including ML09a centralization) — accepted 2026-12-03.
+- ML10 Practical project verification — in progress.
 - ML11 Existing project migration
 
 ## CURRENT_STATE
@@ -46,7 +46,7 @@ Centralize shared development methodology, templates, technology guides, graphic
 - ML01 audit history: commit 8f4536f442706a3ca8367b99d4eea7f39029398b; retained source inventory below.
 
 ## CONTINUATION_CHECKPOINT
-ML09 implemented and bounded reference audit verified; await acceptance, then ML10 practical project verification. Exercise new initialization, existing resumption, capability discovery, troubleshooting, narrative retrieval and contribution with actual or bounded representative assignments; record evidence and limits. No migration until accepted. Practical workflow exercise pending ML10. Original attachments retained until verified migration. No source project edits.
+ML09 and ML09a accepted. Execute ML10 representative retrieval and application exercises; record actual evidence and limitations. No source project migration until ML10 acceptance.
 
 ## ML01 SOURCE AUDIT — 2026-12-03
 - Received nine shared source documents: App Development Principles v3.0, Goal Box Base v2.0, Foundation Base v3.0, Project continuity documentation, Module Library START-HERE v2.0, PixiJS v2.0, Phaser v1.0, Vite v1.0, Graphical Artwork v2.0. OmniQuest v0.3.1 also available. Preserve useful content; merge overlapping instructions, do not retain competing active copies. Uploaded older contribution approval restrictions superseded by approved routine verified contribution policy.
@@ -66,5 +66,5 @@ ML09 implemented and bounded reference audit verified; await acceptance, then ML
 - Farpoint Rift production-p01 continuity opening is stale relative to current Story Register and graphics records; do not use historical opening as current implementation status. Preserve this as documentation-drift example. No source project edits.
 - GitHub code search returned no results for targeted queries; direct known-path retrieval worked. Full repository enumeration and exact numerical verification records remain unavailable in this pass. No additional user uploads required for architecture design. Recommend ML01 bounded audit review, carry unresolved source checks into relevant migration increments rather than claim exhaustive inventory.
 
-## ML09a corrective checkpoint
-Human approved universal knowledge ownership and corrective scope. Six workshop references copied and verified; Foundation and root ownership updated. ML09 not accepted as complete. Remaining: reconcile copied links, preserve reusable research and numerical patterns, audit external dependencies and verify centralized routes before acceptance. No original project files removed.
+## ML09a corrective result
+Accepted 2026-12-03. Twelve additional shared references centralized, 59 Markdown documents total; 140 corrective relative path checks, zero missing. External provenance and research leads retained; exhaustive external dependency classification not completed. No source project changes. ML10 practical verification now active.
