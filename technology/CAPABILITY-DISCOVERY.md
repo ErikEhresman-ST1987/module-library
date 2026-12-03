@@ -7,7 +7,7 @@ RULE: Identify the desired outcome, constraints and evidence needs; compare fitt
 | Desired outcome | Candidate and evidence | Reference |
 |---|---|---|
 | Lightweight animated buildings, vehicles, rooms or characters | Native SVG/CSS; Idle World production accepted; Sprite Factory modular feasibility accepted | [Graphics selection](../graphics/START-HERE.md), [Native SVG/CSS](../graphics/native-svg-css.md) |
-| Prepare raster art, compose scenes or export animation | Sprite Factory workshop; inspect specific contract and limitations | [Sprite Factory entry](https://github.com/ErikEhresman-ST1987/sprite-factory/blob/main/AI-START-HERE.md) |
+| Prepare raster art, compose scenes or export animation | Sprite Factory workshop; inspect specific contract and limitations | [Central workshop instructions](../graphics/workshop/AI-SPRITE-FACTORY.md), [integration](../graphics/workshop/AI-ASSET-INTEGRATION.md) |
 | Layered illustrated effects, continuous ambience and audio | PixiJS; Fire Ambience project lessons, not universal performance evidence | [PixiJS](pixijs.md) |
 | Real-time game with simultaneous steering and firing | Phaser; Pop Squadron source and recorded device experience | [Phaser](phaser.md) |
 | Build and publish bundled browser app | Vite; Pop Squadron observed build pattern | [Vite](vite.md) |
