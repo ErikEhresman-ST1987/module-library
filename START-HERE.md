@@ -64,3 +64,6 @@ For narrative creation or refinement, retrieve and read [OmniQuest Game Story Fo
 
 ## Graphics development
 For graphics selection, construction, preparation or integration, read [Graphics selection and production](graphics/START-HERE.md) and relevant canonical protocols. Retrieve current Sprite Factory tool contracts only when using the workshop.
+
+## Verification and troubleshooting
+For implementation acceptance, retrieve [Verification](verification/START-HERE.md) and applicable recipes. For failures or recurring friction, follow [Troubleshooting](lessons/START-HERE.md) after problem-first discovery. Preserve actual evidence, protected data and recovery checkpoints; contribute useful lessons under the existing contribution procedure.
