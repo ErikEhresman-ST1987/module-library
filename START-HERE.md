@@ -51,3 +51,7 @@ This library is a **toolbox and development touchstone, not a framework**. The p
 “Consult `ErikEhresman-ST1987/module-library/START-HERE.md`, search by the problem or goal in ordinary language, and use fitting proven parts. After verified real use, document useful reusable improvements and index them without waiting for separate approval. Ask before replacing proven canonical code or changing working projects.”
 
 If repository access is unavailable, say so and request access or the relevant files rather than claiming the library was consulted.
+
+
+## Narrative development — OmniQuest
+For narrative creation or refinement, retrieve and read [OmniQuest Game Story Foundry](narrative/OMNIQUEST-GAME-STORY-FOUNDRY.md) in full from current main. This is the canonical shared creative execution specification, currently v0.3.1. Use project-local canon, story register, approved direction and resource references as instructed; do not maintain competing project copies. Technical implementation remains separate. Record reusable observed refinements; changes to governing Foundry methodology require human approval. Routine verified non-destructive lesson contributions follow the existing contribution rule. Report unavailable references rather than inventing context.
