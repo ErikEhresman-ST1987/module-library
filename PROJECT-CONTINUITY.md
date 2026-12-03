@@ -3,16 +3,16 @@ UPDATED: 2026-12-03
 REPOSITORY: ErikEhresman-ST1987/module-library
 BRANCH: main
 GOAL_AUTHORITY: GOAL-BOX.md
-FOUNDATION: PROJECT-FOUNDATION.md (proposed)
-STATUS: ML02_AWAITING_APPROVAL
+FOUNDATION: PROJECT-FOUNDATION.md (approved)
+STATUS: ML03_IN_PROGRESS
 
 ## APPROVED_DIRECTION
 Centralize shared development methodology, templates, technology guides, graphics, narrative/Ink, reusable modules, testing and troubleshooting. Project-specific state remains local. Routine verified reusable contributions are part of development; governing changes require human approval.
 
 ## APPROVED_PLAN
 - ML01 Comprehensive source and repository audit — accepted 2026-12-03.
-- ML02 Foundation and authority architecture — proposed, awaiting approval.
-- ML03 Project documentation and templates
+- ML02 Foundation and authority architecture — accepted 2026-12-03.
+- ML03 Project documentation and templates — in progress.
 - ML04 Development principles and standards
 - ML05 Technology guides and capability discovery
 - ML06 Graphics knowledge consolidation
@@ -25,13 +25,13 @@ Centralize shared development methodology, templates, technology guides, graphic
 ## CURRENT_STATE
 - Goal Box and plan approved. Existing modules unchanged.
 - ML01 bounded audit accepted; source findings retained below for migration. Nine uploaded guides received; OmniQuest v0.3.1 centralized and exact retrieved text verified. START-HERE routes narrative assignments to it; practical verification pending.
-- ML02 proposed Foundation created and fetched for exact comparison. No existing operating instructions changed in ML02.
+- ML02 Foundation approved; created and fetched for exact comparison. No existing operating instructions changed in ML02.
 - Known conflicts to resolve: planning instructions require separate approval for all canonical changes; approved routine contribution policy supersedes this. Foundation template overlaps operational continuity. README/index contain formatting defects. Resolve in relevant migration increments.
 - Residual evidence: Idle World numerical tests and exact constants, Little Field Farm compiler details, further production evidence, complete graphics research inventory. No additional user uploads currently required.
 
 ## REFERENCE_REGISTRY
 - GOAL-BOX.md: approved purpose.
-- PROJECT-FOUNDATION.md: proposed durable authority architecture.
+- PROJECT-FOUNDATION.md: approved durable authority architecture.
 - START-HERE.md: current operating entry, pending integrated migration.
 - README.md and MODULE-INDEX.md: current orientation and lookup.
 - narrative/OMNIQUEST-GAME-STORY-FOUNDRY.md: canonical v0.3.1 creative specification.
@@ -39,7 +39,7 @@ Centralize shared development methodology, templates, technology guides, graphic
 - ML01 audit history: commit 8f4536f442706a3ca8367b99d4eea7f39029398b; retained source inventory below.
 
 ## CONTINUATION_CHECKPOINT
-Await human acceptance of ML02 Foundation. After acceptance mark Foundation approved and proceed ML03 lifecycle and templates; compare exact uploaded sources and existing planning documents, resolve overlapping authority, preserve existing paths or explicit redirects. Do not retire originals before verification. No source project edits authorized by this increment.
+ML02 accepted. Proceed ML03 lifecycle and templates; compare exact uploaded sources and existing planning documents, resolve overlapping authority, preserve existing paths or explicit redirects. Do not retire originals before verification. No source project edits authorized by this increment.
 
 ## ML01 SOURCE AUDIT — 2026-12-03
 - Received nine shared source documents: App Development Principles v3.0, Goal Box Base v2.0, Foundation Base v3.0, Project continuity documentation, Module Library START-HERE v2.0, PixiJS v2.0, Phaser v1.0, Vite v1.0, Graphical Artwork v2.0. OmniQuest v0.3.1 also available. Preserve useful content; merge overlapping instructions, do not retain competing active copies. Uploaded older contribution approval restrictions superseded by approved routine verified contribution policy.
