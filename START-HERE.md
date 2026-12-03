@@ -64,7 +64,10 @@ Read [Narrative development routing](narrative/START-HERE.md) to distinguish cre
 For narrative creation or refinement, retrieve and read [OmniQuest Game Story Foundry](narrative/OMNIQUEST-GAME-STORY-FOUNDRY.md) in full from current main. This is the canonical shared creative execution specification. Use project-local canon, story register, approved direction and resource references as instructed; do not maintain competing project copies. Technical implementation remains separate. Record reusable observed refinements; changes to governing Foundry methodology require human approval. Routine verified non-destructive lesson contributions follow the existing contribution rule. Report unavailable references rather than inventing context.
 
 ## Graphics development
-For graphics selection, construction, preparation or integration, read [Graphics selection and production](graphics/START-HERE.md) and relevant canonical protocols. Retrieve current Sprite Factory tool contracts only when using the workshop.
+For graphics selection, construction, preparation or integration, read [Graphics selection and production](graphics/START-HERE.md) and relevant canonical protocols. Retrieve the centralized workshop contracts when using the workshop.
 
 ## Verification and troubleshooting
 For implementation acceptance, retrieve [Verification](verification/START-HERE.md) and applicable recipes. For failures or recurring friction, follow [Troubleshooting](lessons/START-HERE.md) after problem-first discovery. Preserve actual evidence, protected data and recovery checkpoints; contribute useful lessons under the existing contribution procedure.
+
+## Universal knowledge ownership
+Apply [UNIVERSAL_KNOWLEDGE_OWNERSHIP](PROJECT-FOUNDATION.md#universal_knowledge_ownership). Store reusable knowledge directly in this library; external project references are provenance or implementation evidence, not substitutes for shared instructions. Keep project-specific records and actual implementation local.
