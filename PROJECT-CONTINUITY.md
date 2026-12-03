@@ -4,7 +4,7 @@ REPOSITORY: ErikEhresman-ST1987/module-library
 BRANCH: main
 GOAL_AUTHORITY: GOAL-BOX.md
 FOUNDATION: PROJECT-FOUNDATION.md (approved)
-STATUS: ML06_AWAITING_ACCEPTANCE
+STATUS: ML07_AWAITING_ACCEPTANCE
 
 ## APPROVED_DIRECTION
 Centralize shared development methodology, templates, technology guides, graphics, narrative/Ink, reusable modules, testing and troubleshooting. Project-specific state remains local. Routine verified reusable contributions are part of development; governing changes require human approval.
@@ -15,8 +15,8 @@ Centralize shared development methodology, templates, technology guides, graphic
 - ML03 Project documentation and templates — accepted 2026-12-03.
 - ML04 Development principles and standards — accepted 2026-12-03 with offline preference refinement.
 - ML05 Technology guides and capability discovery — accepted 2026-12-03.
-- ML06 Graphics knowledge consolidation — implemented, retrieval verified, awaiting acceptance.
-- ML07 Narrative and Ink knowledge consolidation
+- ML06 Graphics knowledge consolidation — accepted 2026-12-03.
+- ML07 Narrative and Ink knowledge consolidation — implemented, retrieval verified, awaiting acceptance.
 - ML08 Testing, troubleshooting and lessons consolidation
 - ML09 Integrated navigation and reference verification
 - ML10 Practical project verification
@@ -30,6 +30,7 @@ Centralize shared development methodology, templates, technology guides, graphic
 - ML04: reopened exact App Development Principles v3.0 and START-HERE v2.0 sources; canonical principles v3.1 preserves original substantive standards with approved contribution, continuity and qualitative safe-success reconciliation. START-HERE routes principles and clarifies evidence classes, maintenance fit and approval boundaries. Both files fetched and exact contents verified. Accepted with v3.2 OFFLINE_SELECTION_RULE: conditional preference, partial/connected operation permitted when justified; explicit requirements protected. Practical workflow checks ML10.
 - ML05: exact uploaded Phaser v1.0, PixiJS v2.0 and Vite v1.0 guides reopened and consolidated under technology/ with conditional offline context and source-confirmed touch additions. Capability Discovery routes ordinary-language outcomes to evidence-labeled candidates; mobile coverage is bounded, numeric verification remains incomplete. START-HERE updated. All changed files retrieved and exact contents verified; no runtime tests rerun.
 - ML06: graphics/START-HERE.md, artwork-production.md, native-svg-css.md, modular-svg.md, modular-characters.md and native-interactive-scenes.md created from reopened sources. Preserve original detailed evidence and limitations; source workshop contracts remain local. Root and capability routes updated. No runtime tests or source project edits. Initial connector disconnect recovered by checking paths and retrying; exact retrieval verified.
+- ML07: reopened canonical OmniQuest, existing Ink lessons, farm continuity and two actual runtime source files, Farpoint production story register. Created narrative routing, Ink workflow and optional story register pattern. Existing lessons and OmniQuest unchanged; root and capability routes updated. Exact retrieval verified. Creative register writes retain explicit authorization; reusable verified lessons routine; methodology changes require approval. No runtime tests rerun; compiler details and v0.3.1 practical verification pending.
 - Residual evidence: Idle World numerical tests and exact constants, Little Field Farm compiler details, further production evidence, complete graphics research inventory. No additional user uploads currently required.
 
 ## REFERENCE_REGISTRY
@@ -43,7 +44,7 @@ Centralize shared development methodology, templates, technology guides, graphic
 - ML01 audit history: commit 8f4536f442706a3ca8367b99d4eea7f39029398b; retained source inventory below.
 
 ## CONTINUATION_CHECKPOINT
-ML06 implemented and retrieval verified; await acceptance, then ML07 narrative and Ink consolidation. Reopen exact narrative sources and existing lessons; preserve OmniQuest canonical specification and project-local canon. Practical workflow exercise pending ML10. Original attachments retained until verified migration. No source project edits.
+ML07 implemented and retrieval verified; await acceptance, then ML08 testing, troubleshooting and lessons consolidation. Preserve existing verified modules and actual evidence; address known failure patterns and verification gaps. Practical workflow exercise pending ML10. Original attachments retained until verified migration. No source project edits.
 
 ## ML01 SOURCE AUDIT — 2026-12-03
 - Received nine shared source documents: App Development Principles v3.0, Goal Box Base v2.0, Foundation Base v3.0, Project continuity documentation, Module Library START-HERE v2.0, PixiJS v2.0, Phaser v1.0, Vite v1.0, Graphical Artwork v2.0. OmniQuest v0.3.1 also available. Preserve useful content; merge overlapping instructions, do not retain competing active copies. Uploaded older contribution approval restrictions superseded by approved routine verified contribution policy.
