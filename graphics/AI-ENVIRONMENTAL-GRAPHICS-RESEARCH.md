@@ -43,3 +43,10 @@ Use isolated project fixtures and matched baseline dimensions, composition, devi
 - Next: G00a bounded comparison, then append concise evidence and decision here.
 
 For each meaningful experiment append original problem, change/variants, actual verification and source revision, result (Verified / Partially verified / Failed/regressive / Not yet verified), known limits and next action. Preserve useful failed approaches. After acceptance update the relevant canonical protocol and its Improvement Record, and add plain-language solved-problem index entries only when supported by evidence. Do not duplicate protocols across project repos or automatically back-port improvements. Update this research record at meaningful checkpoints, not every minor edit.
+
+### G00a fixture implementation — 2026-12-05
+- Friction: compare richer scenery without disturbing accepted facilities.
+- Change: isolated [comparison fixture](https://github.com/ErikEhresman-ST1987/idle-world/blob/fb99848025ecbd9c4516338a4922750faaa1ab0b/games/space-enterprise/g00a-test.html), with current CSS and ten original lunar facility SVGs, A/B toggle, static layered terrain, gradients, stars, shaded planet and craters. Enhanced SVG 4,414 ASCII bytes; no external dependencies. All facilities shown; fixture omits game state and traffic. No production changes.
+- Verification: commit succeeded; source size counted. Browser rendering, deployment, visual approval and device measurements pending. Fixture reports descendant counts, single insertion/layout timings and 120 frame intervals per variant. These are not GPU, heap or battery measurements.
+- Result: **Not yet verified** (implemented only).
+- Next: human compares actual game-size appearance and runs measurements on iPhone/iPad; refine before G00b. Do not promote to canonical proven protocol yet.
