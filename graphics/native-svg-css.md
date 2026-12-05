@@ -1,4 +1,4 @@
-# Native SVG/CSS Game Graphics — Production Guide v1.0
+# Native SVG/CSS Game Graphics — Production Guide v1.1
 
 SOURCE: https://github.com/ErikEhresman-ST1987/idle-world/blob/main/NATIVE-GRAPHICS-GUIDE.md; blob c7898ab0a6d8a66ec2b6a4eab9f36a67e326db0e. Shared reference; original evidence limits retained. No new runtime verification.
 
@@ -75,3 +75,69 @@ Acceptance checklist: recognizable at game size; distinct functional silhouettes
 
 ## Cross-project instruction
 Read this guide and inspect the accepted source snapshot before implementing native graphics. Apply the construction recipe to the project's actual subjects and visual style. Do not copy science-fiction architecture into unrelated settings. Keep existing gameplay and save logic intact. Ask for approval before adding libraries, a graphics editor, or a new asset pipeline. Use Sprite Factory research for further quality experiments, not as a prerequisite for using this proven approach.
+
+## Environmental graphics — production recipe (G01)
+
+Production appearance accepted 2026-12-05 in Space Enterprise. Isolated phone performance verified; full production regression, tablet and sustained resource measurements remain unverified.
+
+1. Preserve facility geometry, anchors, state binding, motion and controls. Construct a separate decorative SVG behind objects, with sky gradient, celestial body where appropriate, distant silhouettes, nearer terrain and foreground surface. Select material and lighting to suit the scene. Use unique document-wide IDs and matching references.
+2. Apply bounded static fractal noise to surfaces needing texture. Start with seed 731, three octaves, frequency .12 .22, desaturation and low opacity. Avoid per-frame regeneration. Fixed geometry remains useful for authored contours.
+3. Choose gradients first, diffuse lighting for rough sand/industrial surfaces, specular for lunar/ice highlights where appropriate. These are tested examples, not universal material rules. Limit filter bounds and opacity.
+4. For water, separate stationary displaced artwork from unfiltered moving geometry. Precomputed irregular paths alone are a simpler alternative when visually sufficient. Animate local transform/opacity; avoid moving geometry inside displacement filters without measurement.
+5. Keep decorative SVG aria-hidden and pointer-events:none; preserve semantic controls, labels and traffic. Respect reduced motion. Do not add a graphics engine or editor solely for these effects.
+
+### Adaptable code examples
+Abbreviated excerpts adapted from G01, not separately browser-tested. Retrieve the complete accepted source for exact reproduction.
+
+```html
+<svg class="environment" viewBox="0 0 480 245"
+     preserveAspectRatio="none" aria-hidden="true">
+  <defs>
+    <filter id="scene-texture" x="0%" y="0%" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency=".12 .22"
+                    numOctaves="3" seed="731"/>
+      <feColorMatrix type="saturate" values="0"/>
+    </filter>
+    <filter id="scene-light" x="0%" y="0%" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency=".12 .22"
+                    numOctaves="3" seed="731" result="height"/>
+      <feSpecularLighting in="height" surfaceScale="2"
+          specularConstant=".7" specularExponent="18" lighting-color="#e1edff">
+        <feDistantLight azimuth="225" elevation="45"/>
+      </feSpecularLighting>
+    </filter>
+  </defs>
+  <rect width="480" height="245" fill="#152a48"/>
+  <path d="M0 150 90 95 180 140 260 80 480 150V245H0Z" fill="#d4edf5"/>
+  <rect y="150" width="480" height="95" fill="#9bbccc"/>
+  <rect y="150" width="480" height="95" filter="url(#scene-texture)" opacity=".19"/>
+  <rect y="150" width="480" height="95" filter="url(#scene-light)"
+        opacity=".35" style="mix-blend-mode:screen"/>
+</svg>
+```
+For rough terrain use feDiffuseLighting in="height", surfaceScale="2", lighting-color="#e8d9c6", the same distant light, soft-light blend and .22 opacity. For hybrid water keep the stationary filtered layer and animated unfiltered wave group separate; copy the actual G01 ocean template for the complete geometry and displacement filter.
+
+```css
+/* Parent scene: position:relative; overflow:hidden */
+.environment{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.wave-animate{animation:research-wave 4s ease-in-out infinite alternate;
+  transform-box:fill-box;transform-origin:center}
+@keyframes research-wave{
+  from{transform:translateX(-7px);opacity:.65}
+  to{transform:translateX(7px);opacity:1}
+}
+@media(prefers-reduced-motion:reduce){
+  .environment .wave-animate{animation:none!important}
+}
+```
+
+### Verification recipe
+Compare matched original/enhanced scenes at actual game size with representative concurrent objects and motion. Keep foregrounded; sample complete motion cycles twice per variant in A/B/B/A order (G00e: eight seconds each). Record median/p95/max requestAnimationFrame intervals, UTF-8 source bytes and DOM counts separately. Verify visual clarity, motion, clipping and human approval. Check actual production state, save, animation, responsive and offline/update behavior as applicable. Short frame sampling is not GPU profiling or battery measurement. The provisional 25 KB/template research budget is not a universal requirement.
+
+### Improvement Record
+- Friction: flat backgrounds; moving waves inside displacement filter slowed phone frame intervals.
+- Change: layered terrain, static noise, material lighting, precomputed wave geometry or stationary displacement plus separate moving waves. Human preferred hybrid.
+- Evidence: original displaced motion medians 25/23 ms; both optimized alternatives 17 ms median/p95/max in both runs. G00e five worlds, 20 runs, all median/p95 17 ms. Six templates total 23,524 UTF-8 bytes before namespacing, excluding facilities and CSS. G01 preserved 30 facility markup blocks; human confirmed production appearance a substantial upgrade.
+- Result: **Verified** visual production value and isolated phone benchmark; **Partially verified** production integration overall.
+- Limits: no separate iPad, battery, GPU or sustained production benchmark; production persistence/offline and full motion checklist not separately confirmed. Exact rendering mechanism not profiled. Verify adaptation locally.
+- Sources: [G01 production snapshot](https://github.com/ErikEhresman-ST1987/idle-world/tree/054f6c34d1e1b6b803b3569727491697fd013e92/games/space-enterprise), [research evidence](AI-ENVIRONMENTAL-GRAPHICS-RESEARCH.md). Research history is evidence, not competing operational instructions.
