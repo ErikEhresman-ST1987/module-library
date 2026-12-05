@@ -1,5 +1,5 @@
 <!-- Source: Sprite Factory main AI-GRAPHICS-RESEARCH-ROADMAP.md, blob d8c9584139d5192dcaa6db42530ad4729bd2999f. Historical status is provenance. -->
-# Graphics Production — Research Roadmap v1.0
+# Graphics Production — Research Roadmap v1.1
 
 Date: 2026-11-29
 Audience: AI development agents
@@ -74,3 +74,24 @@ Maintain a short results record per experiment with baseline, variants, evidence
 
 ## Completed extension — G00 environmental graphics
 Human-approved 2026-12-05: [Advanced native environmental graphics research](AI-ENVIRONMENTAL-GRAPHICS-RESEARCH.md) is the canonical investigation and results record for richer lightweight environments, extending NG-A/NG-C. G00–G01 completed with production visual acceptance and isolated phone benchmarks; reusable instructions consolidated in [Native SVG/CSS](native-svg-css.md). Production regression checklist and sustained/tablet measurements remain unverified. Existing research directions remain intact.
+
+## 2026-12-05 — approved research expansion and component library
+The high-level review supports continuing native graphics: Idle World production acceptance, Farpoint modular spacecraft/characters/scenes feasibility, and G01 environmental evidence. Keep raster and hybrid options; defer full 3D, custom shaders, WebGL-specific pipelines and new editors unless a concrete need changes the tradeoff. Priorities below are qualitative hypotheses, not measured results.
+
+Research order (new execution priority supersedes earlier proposed A/B/C order; earlier protocols remain):
+| Priority | Investigation | Expected value / effort |
+|---|---|---|
+| R01 | Materials: wood, stone, metal, glass, brick, vegetation, technological surfaces | Very high / low |
+| R02 | Lighting and atmosphere: daylight, dusk, night, artificial light, fog/storm | Very high / low |
+| R03 | Native effects: steam, smoke, dust, rain/snow, exhaust, energy, flowing liquids | Very high / low |
+| R04 | Integrated materials, lighting and effects verification | High / moderate |
+| R05 | Articulated 2D motion: joints, limbs, doors, wheels, robotic arms | Very high / moderate |
+| NG-B | Programmatic pixel art and consistent sprite animation | High / moderate |
+| R06 | Modular terrain: roads, rivers, corridors, floor/wall and connecting tiles | High / moderate |
+| NG-A | Reference-driven SVG refinement (remaining controlled comparison) | Potentially high / moderate |
+
+R01–R04 form one bounded research program. R01 compare six to eight material recipes on common geometry, same scale and lighting, with a plain gradient baseline. R02 reuse one scene and geometry; vary lighting independently and inspect readability. R03 compare simple local CSS/SVG motion against richer effects, keep particle counts bounded and expensive filters static; test reduced motion. R04 combine accepted variants in a representative scene, compare baseline and enhanced appearance, bytes, DOM and frame intervals, test mobile and regression scope. R05 compare pivot-based motion to frame-based alternatives; verify anchors, occlusion, identity and loops. R06 test authored terrain pieces with matching edges, consistent projection and deterministic placement; inspect seams and touch interaction. Apply the existing shared experiment protocol to each. Do not claim results before execution.
+
+Construction hypothesis: separate geometry, materials, lighting, motion and state when this reduces repeated work; do not impose a universal abstraction. Human describes intent and approves appearance; AI constructs and integrates. Preserve project-specific visual identity.
+
+Deliverables: accepted AI construction protocols plus small source-backed components where reusable value is evidenced. [Component library operating contract](components/README.md) governs admission, evidence, integration and maintenance. Initial catalog contains adaptable references extracted from existing G01/X03c-1 guidance, not newly verified standalone modules. No production game changes or new dependency authorized. Next: define and execute bounded R01 comparison under existing experiment approval rules; research expansion and library establishment approved, experiment results pending.
