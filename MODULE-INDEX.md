@@ -37,6 +37,9 @@ Fast lookup for reusable parts admitted through the Module Library's Proven Valu
 
 **For future contributions:** Add or refine a plain-language problem entry whenever a verified solution or lesson addresses a problem not already discoverable here. Multiple descriptions may point to the same item. Keep this table concise and link to the existing authoritative source; do not duplicate implementations or invent symptoms not supported by project experience.
 
+## Reusable graphics components
+For “I need a surface texture, material lighting, or local animation without rebuilding the artwork,” consult the [graphics component catalog](graphics/components/README.md). Initial source-backed references are adaptable examples, not independently tested standalone modules.
+
 ## Reusable modules
 
 | Module | Function | Useful when | Proven source projects |
