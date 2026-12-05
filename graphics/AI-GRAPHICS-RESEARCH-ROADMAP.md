@@ -72,5 +72,5 @@ Subjects: several related buildings and civilian spacecraft. Compare individuall
 
 Maintain a short results record per experiment with baseline, variants, evidence, limitations, user decision and next action. Update this roadmap only when direction or status changes. Original roadmap creation did not execute experiments; subsequent spacecraft evidence is linked above.
 
-## Active extension — G00 environmental graphics
-Human-approved 2026-12-05: [Advanced native environmental graphics research](AI-ENVIRONMENTAL-GRAPHICS-RESEARCH.md) is the canonical investigation and results record for richer lightweight environments, extending NG-A/NG-C. G00a next; no new technique verified yet. Existing research directions remain intact.
+## Completed extension — G00 environmental graphics
+Human-approved 2026-12-05: [Advanced native environmental graphics research](AI-ENVIRONMENTAL-GRAPHICS-RESEARCH.md) is the canonical investigation and results record for richer lightweight environments, extending NG-A/NG-C. G00–G01 completed with production visual acceptance and isolated phone benchmarks; reusable instructions consolidated in [Native SVG/CSS](native-svg-css.md). Production regression checklist and sustained/tablet measurements remain unverified. Existing research directions remain intact.

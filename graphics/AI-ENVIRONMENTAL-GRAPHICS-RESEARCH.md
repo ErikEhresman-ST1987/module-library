@@ -132,3 +132,6 @@ Measured median/p95 performance criterion passed for all five worlds in isolated
 
 ### G00e acceptance and G01 production integration
 Human approved G00e and G01. Production commits idle-world c0280379fbec01b61db8c4785ee9f23d30490077 and 054f6c34d1e1b6b803b3569727491697fd013e92. Six tested environment templates inserted with namespaced SVG identifiers; original background divs replaced, existing district label and traffic retained. All 30 facility markup blocks identical, 148 unique HTML/SVG IDs, existing CSS retained with appended environmental rules and reduced-motion override. JS changes version references only; service worker and release marker published last. No economic or save logic changes. Device verification pending, including installed app update, animation, offline and progress preservation. Live Pages deployment not verified. G02 production guidance pending acceptance.
+
+### G01 visual acceptance and G02 consolidation — 2026-12-05
+Human reports all production graphics showing, beautiful and a substantial upgrade; explicitly approves consolidation. Production visual acceptance established, full device regression checklist not separately confirmed. Canonical operational instructions now in [Native SVG/CSS v1.1](native-svg-css.md); this file retains research history and evidence. No production code changes in G02.

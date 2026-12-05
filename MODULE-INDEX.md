@@ -25,6 +25,7 @@ Fast lookup for reusable parts admitted through the Module Library's Proven Valu
 | **“We've agreed on the goal; how do we choose the technical foundation and first useful piece?”** | [Project Foundation Base](planning/project-foundation-base.md) and [AI Project Planning Instructions](planning/ai-project-planning-instructions.md) |
 | **“We're building tiny technical steps that aren't meaningful to test,” or “the project keeps drifting away from the agreed plan.”** | [AI Project Planning Instructions](planning/ai-project-planning-instructions.md) |
 | **“I want attractive lightweight game graphics without drawing every asset,” or “I want clickable rooms, characters and animated vehicles.”** | [Graphics selection](graphics/START-HERE.md) — native modular SVG/CSS and integrated scenes, accepted feasibility; target verification required |
+| **“I want richer backgrounds without large images,” or “animated water slows the game.”** | [Native SVG/CSS environmental production recipe](graphics/native-svg-css.md#environmental-graphics--production-recipe-g01) — layered terrain, static textures, material lighting and separated filtered/moving layers; G01 visual acceptance and isolated phone evidence |
 | **“I want to add branching adventures that affect gameplay without breaking existing saves.”** | [Ink adventure integration](lessons/ink-adventure-package-integration.md) — accepted Farpoint Rift feasibility; bounded dispatcher and atomic effects |
 | **“I want a world that develops without continuously simulating it.”** | [Controlled world development](lessons/event-driven-world-development.md) — optional, accepted feasibility; target integration pending |
 | “I want to write or refine an interactive story.” | [Narrative routing](narrative/START-HERE.md), [OmniQuest](narrative/OMNIQUEST-GAME-STORY-FOUNDRY.md) |
@@ -110,5 +111,5 @@ Project-specific validation, state shape, UI, naming, and policy stay with the p
 - [Graphics research roadmap](graphics/AI-GRAPHICS-RESEARCH-ROADMAP.md): proposed experiments and accepted methods.
 - [Fixed-point economies](technology/fixed-point-economies.md): large balances, fractional accrual, rounding and bulk purchases.
 
-## Active research (not admitted proven parts)
-- [Advanced native environmental graphics](graphics/AI-ENVIRONMENTAL-GRAPHICS-RESEARCH.md): richer lightweight terrain, textures, lighting and water; G00 investigation approved, results pending. For existing proven graphics techniques use [Graphics selection](graphics/START-HERE.md).
+## Environmental graphics research evidence
+- [Advanced native environmental graphics research record](graphics/AI-ENVIRONMENTAL-GRAPHICS-RESEARCH.md): completed G00/G01 evidence; operational guidance in [Native SVG/CSS](graphics/native-svg-css.md).
