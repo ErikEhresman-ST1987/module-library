@@ -1,5 +1,5 @@
 # MODULE LIBRARY — PROJECT CONTINUITY
-UPDATED: 2026-12-03
+UPDATED: 2026-12-05
 REPOSITORY: ErikEhresman-ST1987/module-library
 BRANCH: main
 GOAL_AUTHORITY: GOAL-BOX.md
@@ -83,3 +83,6 @@ Human explicitly accepted ML11 and the single uploaded development initializatio
 
 ## G02 routine graphics contribution — 2026-12-05
 Human approved consolidation after Space Enterprise G01 production visual acceptance. Native SVG/CSS v1.1 owns environmental construction, optimization, verification and Improvement Record; graphics routing, research roadmap, research evidence and problem-first index updated. No new module, governing methodology or game code. Production regression checklist, iPad and sustained resource measurements remain unverified. Other projects adopt only as needed and verify locally.
+
+## Graphics research and component library extension — 2026-12-05
+Human directed implementation of the high-level review findings. Roadmap v1.1 adds prioritized R01–R06 and retains NG-A/NG-B/NG-C evidence. Established graphics/components/README.md as subordinate operating contract, with environmental surface and motion source-backed references. Root index and graphics routing updated. No new framework, dependency, game changes or standalone runtime tests. Next graphics research: bounded R01 materials comparison under existing approval protocol; routine evidenced component contributions continue. General library remains in ongoing maintenance.
