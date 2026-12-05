@@ -1,0 +1,45 @@
+# Advanced native environmental graphics — research record
+
+2026-12-05 | Direction approved by human | **Not yet verified** | G00 research; G01 production enhancement pending experiment acceptance.
+
+## Purpose and ownership
+Improve visual depth, natural materials and atmosphere without increasing human artwork effort or introducing unnecessary rendering complexity. Module Library is the canonical cross-project research and reusable knowledge authority; actual assets, experiment fixtures, gameplay and production acceptance remain in their respective projects. Follow [library contribution instructions](../START-HERE.md), [graphics entry](START-HERE.md) and [shared experiment protocol](AI-GRAPHICS-RESEARCH-ROADMAP.md). This is an extension of NG-A and NG-C, not a replacement of proven protocols.
+
+## Starting evidence
+- [Native SVG/CSS](native-svg-css.md): Space Enterprise X03c-1 user-accepted facilities and localized motion. [Source snapshot](https://github.com/ErikEhresman-ST1987/idle-world/tree/bd424d64a6e58d04319095d7e434988a5f417a7e/games/space-enterprise). Existing backgrounds are largely CSS gradients, clipped silhouettes and simple surface effects. Preserve facility artwork, placement, ownership and generation outlines.
+- [Modular SVG](modular-svg.md), [characters](modular-characters.md), [interactive scenes](native-interactive-scenes.md): Farpoint Rift F03 accepted feasibility established reusable geometry, explicit anchors, unique paint IDs, layered views, selective updates and local motion. Integrated iPad fixture reported 58,189 UTF-8 markup bytes for 13 mixed assets and 17 ms median/p95/max across 30 frame intervals; not a full-game, GPU, heap or iPhone benchmark.
+- Human reports Space Enterprise is played daily on both phone and tablet. Preserve its casual one-handed experience, economics, saves, offline behavior and existing production graphics. Initial test subject: Lunar Colony; other worlds follow only after visual and technical acceptance.
+
+## External research leads
+- [MDN SVG filters](https://developer.mozilla.org/en-US/docs/Web/SVG/Guides/Filters), [feTurbulence](https://developer.mozilla.org/en-US/docs/Web/SVG/Reference/Element/feTurbulence), [feDisplacementMap](https://developer.mozilla.org/en-US/docs/Web/SVG/Reference/Element/feDisplacementMap), [feDiffuseLighting](https://developer.mozilla.org/en-US/docs/Web/SVG/Reference/Element/feDiffuseLighting), [feSpecularLighting](https://developer.mozilla.org/en-US/docs/Web/SVG/Reference/Element/feSpecularLighting), [patterns](https://developer.mozilla.org/en-US/docs/Web/SVG/Tutorials/SVG_from_scratch/Patterns): native texture, lighting, distortion and repetition capabilities.
+- [Shan Shui Inf](https://github.com/LingDong-/shan-shui-inf), [demo](https://lingdong-.github.io/shan-shui-inf/): programmatic SVG landscapes; study controlled geometry and noise, not wholesale adoption or style copying.
+- [Using SVG: turbulence examples](https://oreillymedia.github.io/Using_SVG/extras/ch16-feTurbulence.html): controlled noise/distortion examples.
+- [High-performance CSS animations](https://web.dev/articles/animations-guide): prefer transform/opacity where practical; measure actual paint/layout behavior.
+These are research leads, not admitted modules. No external implementation executed or device performance verified in this record. Verify source, license and dependencies before copying code.
+
+## Candidate construction method
+Deterministic environmental construction: authored composition and geometry + fixed-seed mathematical detail or precomputed paths + controlled palette, lighting and atmospheric perspective. Retain approved output; no random world generation or continuous procedural processing required. Establish common viewBox, horizon, light direction, depth ordering and clear facility footprints. Separate sky/celestial objects, distant terrain, surface, existing facilities and localized environmental motion. Use unique paint/clip IDs, bounded filter regions, reusable patterns/symbols and static effects first. Avoid visual clutter and misleading decorative structures. Compare static geometry against live filters; prefer simpler equivalent appearance. No new engine, editor, dependency or mandatory raster pipeline.
+
+## Approved investigation sequence
+| Increment | Controlled comparison | Status |
+|---|---|---|
+| G00a | Current Lunar Colony vs layered authored terrain, atmospheric perspective and coherent shading at identical game size | Next; not yet verified |
+| G00b | Static seeded geometry/patterns vs bounded turbulence textures; compare visual quality and cost | Not yet verified |
+| G00c | Gradients and geometric shading vs diffuse/specular filter lighting | Not yet verified |
+| G00d | Static reflections and transform/opacity motion vs bounded displacement effects for water/heat/atmosphere | Not yet verified |
+| G00e | Combine accepted techniques; compare against current game and simplest alternatives; verify resource use and regressions | Not yet verified |
+| G01 | Integrate accepted methods into existing five worlds; evaluate optional exploration/personnel/megaproject refinements separately | Pending G00 acceptance |
+
+## Verification and decision gates
+Use isolated project fixtures and matched baseline dimensions, composition, devices and motion conditions. AI authors source; human evaluates actual game-size appearance, not manual asset assembly. Preserve source revisions, variants, screenshots or device observations and human effort/iterations where measurable. Measure UTF-8 source bytes (initial provisional target <25 KB additional per world), DOM descendants, build/insertion/layout time, repeated frame intervals and inactive-scene cleanup separately; report compressed transfer, heap/GPU/battery only if actually measured. Compare iPhone and iPad Safari, reduced motion, responsive clipping, contrast, facility visibility, existing animations and offline launch/reopen. No new network requirement or decorative background processing for inactive scenes. Preserve saves, credits, economic formulas and gameplay; verify state invariance and release compatibility before production acceptance. Source size alone is not runtime performance. No invented pass thresholds or results. Human approval required before production changes.
+
+## Improvement record
+### G00 initiation — 2026-12-05
+- Friction: existing environments are visually simpler than accepted facility artwork; desire richer graphics without extra manual work or heavy technology.
+- Change: approved research direction and centralized this record; no implementation.
+- Verification: previous project evidence and external documentation identified; new experiments not executed.
+- Result: **Not yet verified**.
+- Limits: filter cost, device performance, visual acceptance and integration unknown.
+- Next: G00a bounded comparison, then append concise evidence and decision here.
+
+For each meaningful experiment append original problem, change/variants, actual verification and source revision, result (Verified / Partially verified / Failed/regressive / Not yet verified), known limits and next action. Preserve useful failed approaches. After acceptance update the relevant canonical protocol and its Improvement Record, and add plain-language solved-problem index entries only when supported by evidence. Do not duplicate protocols across project repos or automatically back-port improvements. Update this research record at meaningful checkpoints, not every minor edit.

@@ -71,3 +71,6 @@ Subjects: several related buildings and civilian spacecraft. Compare individuall
 | NG-C | Spacecraft, characters, structures and interactive scenes accepted in isolated Farpoint Rift tests | [Spacecraft](modular-svg.md), [characters](modular-characters.md), [Native modular structures and interactive scenes](native-interactive-scenes.md); integrated feasibility accepted; target-game verification required |
 
 Maintain a short results record per experiment with baseline, variants, evidence, limitations, user decision and next action. Update this roadmap only when direction or status changes. Original roadmap creation did not execute experiments; subsequent spacecraft evidence is linked above.
+
+## Active extension — G00 environmental graphics
+Human-approved 2026-12-05: [Advanced native environmental graphics research](AI-ENVIRONMENTAL-GRAPHICS-RESEARCH.md) is the canonical investigation and results record for richer lightweight environments, extending NG-A/NG-C. G00a next; no new technique verified yet. Existing research directions remain intact.

@@ -109,3 +109,6 @@ Project-specific validation, state shape, UI, naming, and policy stay with the p
 - [Workshop operation and contracts](graphics/START-HERE.md): image preparation, scenes, animation, integration and verification.
 - [Graphics research roadmap](graphics/AI-GRAPHICS-RESEARCH-ROADMAP.md): proposed experiments and accepted methods.
 - [Fixed-point economies](technology/fixed-point-economies.md): large balances, fractional accrual, rounding and bulk purchases.
+
+## Active research (not admitted proven parts)
+- [Advanced native environmental graphics](graphics/AI-ENVIRONMENTAL-GRAPHICS-RESEARCH.md): richer lightweight terrain, textures, lighting and water; G00 investigation approved, results pending. For existing proven graphics techniques use [Graphics selection](graphics/START-HERE.md).
