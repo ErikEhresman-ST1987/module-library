@@ -50,3 +50,9 @@ For each meaningful experiment append original problem, change/variants, actual 
 - Verification: commit succeeded; source size counted. Browser rendering, deployment, visual approval and device measurements pending. Fixture reports descendant counts, single insertion/layout timings and 120 frame intervals per variant. These are not GPU, heap or battery measurements.
 - Result: **Not yet verified** (implemented only).
 - Next: human compares actual game-size appearance and runs measurements on iPhone/iPad; refine before G00b. Do not promote to canonical proven protocol yet.
+
+### G00a phone evidence — 2026-12-05
+- Human screenshots confirm fixture deployment, enhanced rendering and completed measurement; checklist 7/7 marked passed. Original game screenshot shows two separate five-facility sectors; fixture incorrectly overlaps ten facilities in one scene. Visual integration acceptance therefore remains pending.
+- A/B: descendants 207/279; insertion 0/0 ms (timer resolution, not zero cost); layout 1/2 ms; 120 frame intervals median 17/17 ms, p95 17/17 ms, max 17/29 ms; enhanced SVG 4,414 UTF-8 bytes. Screenshots show identical readings, not independent repeat runs. Phone in-chat browser; tablet and standalone Safari unverified.
+- Result: **Partially verified**. Typical frame intervals unchanged in this short fixture measurement; no GPU, battery, sustained performance or production-layout claim. Human reported copied link in Chrome opened existing game; service-worker navigation fallback is a possible cause, not verified.
+- Next: correct fixture to match two five-facility sectors, preferably host outside game service-worker scope; repeat comparison before G00b. No production changes.
