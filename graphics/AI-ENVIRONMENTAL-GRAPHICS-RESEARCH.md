@@ -56,3 +56,8 @@ For each meaningful experiment append original problem, change/variants, actual 
 - A/B: descendants 207/279; insertion 0/0 ms (timer resolution, not zero cost); layout 1/2 ms; 120 frame intervals median 17/17 ms, p95 17/17 ms, max 17/29 ms; enhanced SVG 4,414 UTF-8 bytes. Screenshots show identical readings, not independent repeat runs. Phone in-chat browser; tablet and standalone Safari unverified.
 - Result: **Partially verified**. Typical frame intervals unchanged in this short fixture measurement; no GPU, battery, sustained performance or production-layout claim. Human reported copied link in Chrome opened existing game; service-worker navigation fallback is a possible cause, not verified.
 - Next: correct fixture to match two five-facility sectors, preferably host outside game service-worker scope; repeat comparison before G00b. No production changes.
+
+### G00a-1 corrected fixture
+- Human approved correction. [Source revision](https://github.com/ErikEhresman-ST1987/idle-world/blob/57422a5bd0800b558509be401ec8ef74064dc95b/research/space-enterprise/g00a-1.html). Two five-facility sectors, simulated purple quantum outlines, unique environment paint IDs, both-sector measurement, outside game worker scope. Same 4,414-byte environment template reused twice; no production changes.
+- Verification: ten facility matches and script syntax checked; commit succeeded. Browser deployment, visual quality, navigation recovery and device measurements pending. Traffic remains omitted; outline color is a fixture approximation, not read from save. New counts/timings are not directly comparable to single-sector fixture.
+- Result: **Not yet verified** for corrected fixture. Next: repeat A/B on phone/tablet before G00b.
