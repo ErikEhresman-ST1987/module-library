@@ -11,3 +11,6 @@ VERIFY actual game-size appearance, state binding, local motion, reduced motion,
 OWNERSHIP: central shared protocols here; Sprite Factory owns implementation and project-specific research records; individual games own assets, canon, gameplay and production acceptance. Shared protocols here supersede competing shared copies after verified migration; source references retained until ML11. Follow [Development Principles](../principles/app-development-principles.md) including conditional offline selection.
 
 Additional shared workshop references: [workflow](workshop/WORKFLOW.md), [regression checks](workshop/RELIABILITY-REGRESSION-4B.md), [visual locations integration](workshop/visual-locations-integration.md). Project status links are evidence only.
+
+## Reusable graphics parts
+Before reconstructing a material, motion or other graphical component, consult the [graphics component library](components/README.md). Use fitting source-backed references or verified components, adapt to target style and verify locally. The [research roadmap](AI-GRAPHICS-RESEARCH-ROADMAP.md) owns pending experiments; do not treat candidates as proven.
