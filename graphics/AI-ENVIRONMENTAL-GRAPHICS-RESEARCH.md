@@ -116,3 +116,16 @@ For each meaningful experiment append original problem, change/variants, actual 
 
 ### G00e implementation — 2026-12-05
 Human approved combined verification and extraction correction. [Fixture](https://github.com/ErikEhresman-ST1987/idle-world/blob/main/research/space-enterprise/g00e.html). Six scenes, five facilities each; original production markup and CSS, simulated quantum outlines. Lunar and ocean reuse selected research SVGs; desert, ice and industrial use new palette-specific layered terrain and static lighting/texture filters. Four eight-second runs per selected world in original/enhanced/enhanced/original order. SVG template bytes: 5281, 5281, 1390, 8750, 1432, 1390. Source count and script syntax checked; device rendering and performance pending. New terrain compositions experimental; no production changes. Initial post-commit byte reporting failed because tool runtime lacks TextEncoder; verified via UTF-8 encoding separately. No save access. 
+
+### G00e device results — 2026-12-05
+User supplied screenshots for all five worlds, four eight-second runs each in original/enhanced/enhanced/original order. All 20 runs report median and p95 17 ms. Max frame intervals in run order (ms), original/enhanced element counts:
+
+| World | Max intervals | Elements original/enhanced |
+|---|---|---|
+| Lunar | 22/22/22/21 | 216/374 |
+| Desert | 17/17/17/24 | 99/119 |
+| Ocean | 17/21/17/23 | 116/196 |
+| Ice | 19/17/17/31 | 102/119 |
+| Industrial | 18/17/22/23 | 68/89 |
+
+Measured median/p95 performance criterion passed for all five worlds in isolated fixture. Screenshots show all 30 facilities and outlines, with no obvious clipping; motion cannot be verified from still images. User visual acceptance pending. No sustained battery/GPU measurements or separate tablet verification. Recommend G01 production integration after human approval, preserving economics, save and facility behavior; then G02 reusable production standards. No production files changed.
