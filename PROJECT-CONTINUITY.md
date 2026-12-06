@@ -86,3 +86,5 @@ Human approved consolidation after Space Enterprise G01 production visual accept
 
 ## Graphics research and component library extension — 2026-12-05
 Human directed implementation of the high-level review findings. Roadmap v1.1 adds prioritized R01–R06 and retains NG-A/NG-B/NG-C evidence. Established graphics/components/README.md as subordinate operating contract, with environmental surface and motion source-backed references. Root index and graphics routing updated. No new framework, dependency, game changes or standalone runtime tests. Next graphics research: bounded R01 materials comparison under existing approval protocol; routine evidenced component contributions continue. General library remains in ongoing maintenance.
+
+R01 execution approved 2026-12-05. Isolated eight-material comparison implemented at graphics/research/r01/index.html (repository-relative); [test record](graphics/research/r01/README.md). Source readback verified; browser rendering, deployment, device acceptance and performance pending. Next: visual comparison at both sizes and refine/verify selected recipes before admission.
