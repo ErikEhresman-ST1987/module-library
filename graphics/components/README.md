@@ -23,3 +23,6 @@ Future categories: materials, lighting, effects, articulated motion, geometry, t
 
 ## R01 material recipes
 [Eight native material recipes and usage contract](materials.md) — isolated iPad Safari visual and concurrent-asset evidence; [source data](materials.js). Extracted module import and target integration not independently tested.
+
+## R02 environmental lighting
+[Lighting recipes and adapter contract](lighting.md) — accepted isolated visual and frame-interval evidence; [source](lighting.js). Extracted adapter not independently browser-tested.
