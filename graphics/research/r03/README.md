@@ -12,3 +12,6 @@ User confirmed smooth perceived performance and pause worked perfectly on iPad S
 
 ## R03b acceptance and R03c approval — 2026-12-06
 User screenshots demonstrate live iPad Safari rendering at both sizes and effects on/off; user accepted appearance. R03c approved. [Benchmark](benchmark.html) preserves applied scenes and repeats them six times with unique IDs. Five-second paused versus animated frame intervals at game size, effects visible, reduced-motion status reported. Offscreen optimization may apply. Browser verification pending; no production or GPU/battery claims.
+
+## R03c performance evidence — 2026-12-06
+User supplied iPad Safari screenshot at game size: 48 mounted scenes, paused 300 intervals median/p95 17.0/17.0 ms; animated 300 intervals median/p95 17.0/17.0 ms; reduced motion off. Performance target met in this isolated run. No measured median or p95 increase. Offscreen optimization may apply. Separate manual pause/resume and hide/show checks on this benchmark not explicitly reported; R03a pause and R03b visibility previously demonstrated. No production, GPU, battery or sustained performance claims. R04 integrated scene proposed next, pending approval.
