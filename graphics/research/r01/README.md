@@ -9,3 +9,6 @@ User screenshot confirms live GitHub Pages deployment at https://erikehresman-st
 
 ## R01b — small-size evidence, 2026-12-06
 Second user screenshot shows 48 px SVG viewport mode, button now offers 112 px inspection mode, all 16 samples visible in four columns. Actual material occupies about 41 CSS px (48 × 48/56). AI visual assessment: all enhanced cues remain visible; glass, brick and technology particularly clear; wood grain visible; stone resembles cracked pavement, metal lines regular, foliage sparse, sand grains visible. Forward size toggle and small-size rendering demonstrated; reverse toggle not tested. No user aesthetic acceptance or runtime measurements inferred. Preserve baseline experiment. Proposed R01c: compare original and refined treatments on representative farm building, industrial equipment, spacecraft and terrain geometry, matched size and lighting; verify repeated instances and record resource measurements before promotion. No production changes.
+
+## Human decision
+R01b accepted; R01c approved for implementation. Preserve original swatches. Compare A basic gradients, B original surface cues, C refined cues on matched farm building, industrial equipment, spacecraft and terrain geometry. No production integration or permanent promotion yet.
