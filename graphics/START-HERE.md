@@ -14,3 +14,5 @@ Additional shared workshop references: [workflow](workshop/WORKFLOW.md), [regres
 
 ## Reusable graphics parts
 Before reconstructing a material, motion or other graphical component, consult the [graphics component library](components/README.md). Use fitting source-backed references or verified components, adapt to target style and verify locally. The [research roadmap](AI-GRAPHICS-RESEARCH-ROADMAP.md) owns pending experiments; do not treat candidates as proven.
+
+For reusable materials, lighting, weather and operational animation together, use [native composition](components/native-composition.md), accepted R01–R04 isolated research. Verify target integration.
