@@ -100,3 +100,5 @@ R01–R04 accepted by human; R02/R03 isolated benchmarks 48 mounted scenes, 300 
 R05a articulated motion: operator reported 8/8 checks passed on 2026-12-06. Isolated feasibility accepted; R05b nested articulation and action clips proposed, pending approval. No production integration or quantitative benchmark yet.
 
 R05b advanced articulation operator verification: 8/8 passed 2026-12-06. No explicit variant preference; isolated qualitative acceptance only. Proposed R05c concurrency benchmark pending approval.
+
+R05b supplemental feedback: user preferred advanced articulation for smoother perceived motion and visual interest; noted advanced door manual operation. Preserve command-driven and automatic options. R05c remains pending approval.
