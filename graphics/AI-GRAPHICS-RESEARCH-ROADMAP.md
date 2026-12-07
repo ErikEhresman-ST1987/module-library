@@ -103,3 +103,6 @@ R01 final experiment completed 2026-12-06: C preferred by user, refined foliage/
 Human accepted R01 closure and approved R02. R02a implemented at [lighting comparison](research/r02/index.html); browser verification pending.
 
 R02 closed at accepted isolated-reference level 2026-12-06: [lighting protocol and adapter](components/lighting.md), [evidence](research/r02/README.md). Extracted adapter not independently browser-tested. R03 native effects next, subject to approval.
+
+## R01–R04 program closure — 2026-12-06
+Human accepted R01–R04 isolated results and approved documentation consolidation (conversation R05; roadmap R05 remains articulated motion). [Unified construction protocol](components/native-composition.md) links working sources and evidence. R03 layered effects preferred except simple exhaust; R03c 48 mounted scenes, 300 intervals each paused/animated, median/p95 17/17ms. R04 six presets, both sizes, vacuum fallback and operator-confirmed controls/smoothness accepted. No combined quantitative benchmark or production regression claim. Next: roadmap R05 articulated motion, separate approval required.
