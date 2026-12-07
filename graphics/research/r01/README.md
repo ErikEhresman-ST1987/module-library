@@ -18,3 +18,5 @@ Implemented [applied.html](applied.html), source readback matched. Two user scre
 
 ## R01d final evidence — 2026-12-06
 User preferred C and approved final refinement. [Final experiment](final.html) removes spacecraft hull brushing and uses fixed-seed irregular foliage. User screenshot shows final game-size comparison and 48 concurrent refined assets, 295 intervals, median 17.0ms, p95 17.0ms, reduced motion off, five-second test. AI visual review confirms improved foliage and cleaner hull. One isolated run; no sustained or full-game performance claim. Eight recipes extracted to [component contract](../../components/materials.md) and [source](../../components/materials.js); source readback verified, independent import untested. R01 research execution complete; final closure subject to user acceptance. Next R02 lighting and atmosphere.
+
+Human final acceptance: R01 closed; R02 approved.
