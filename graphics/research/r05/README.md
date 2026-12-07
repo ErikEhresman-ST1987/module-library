@@ -1,2 +1,5 @@
 # R05a — Articulated 2D motion
 Approved 2026-12-06. [Initial comparison](index.html): five subjects, identical static and pivot-animated geometry, game/inspection sizes, pause and reduced-motion CSS. Nested robot joints, opposing limb phases, wheel spin, suspension and simulated hinged door via horizontal scaling. Human and chicken use rigid limb groups initially; no knee articulation, foot contact or independent named clips demonstrated. Static baseline isolates motion appearance, not a frame-based animation comparison; later experiment required for that roadmap objective. No dependencies or production changes. Source readback verified; deployment, browser rendering, operator acceptance and performance pending.
+
+## Operator verification — 2026-12-06
+All eight checks passed: human walking, chicken walking/pecking, robot joints, vehicle wheels/suspension, mechanical door, game-size appearance, pause/resume and observed smoothness. Live feasibility accepted; no quantitative benchmark or frame-based comparison yet. Proposed R05b: compare rigid limb motion with nested joint articulation and named action clips, pending approval.
