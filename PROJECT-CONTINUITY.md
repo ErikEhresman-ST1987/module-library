@@ -93,3 +93,6 @@ R01 execution approved 2026-12-05. Isolated eight-material comparison implemente
 R01a–d implemented; R01b accepted, R01c C selected, R01d approved and final screenshot shows successful isolated test (48 assets, 295 intervals, median/p95 17.0ms). Eight material recipes extracted and documented in graphics/components/materials.md and materials.js. Target integration and sustained performance unverified. R01 final acceptance pending; next R02 lighting and atmosphere. No production game changes.
 
 R01 final acceptance received; R02 approved. R02a isolated six-preset lighting comparison implemented at graphics/research/r02/index.html, importing extracted R01 materials. Browser and import verification pending.
+
+## Native graphics research closure — 2026-12-06
+R01–R04 accepted by human; R02/R03 isolated benchmarks 48 mounted scenes, 300 intervals per condition, median/p95 17/17ms. R04 visual and functional operator verification accepted. Human approved consolidation (conversation R05, not roadmap R05). Unified protocol graphics/components/native-composition.md and navigation updated; existing source fixtures retained. No production changes, combined quantitative benchmark or sustained resource claims. Next research candidate roadmap R05 articulated motion, pending approval.
