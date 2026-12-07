@@ -3,3 +3,6 @@ Approved 2026-12-06. [Initial comparison](index.html): five subjects, identical 
 
 ## Operator verification — 2026-12-06
 All eight checks passed: human walking, chicken walking/pecking, robot joints, vehicle wheels/suspension, mechanical door, game-size appearance, pause/resume and observed smoothness. Live feasibility accepted; no quantitative benchmark or frame-based comparison yet. Proposed R05b: compare rigid limb motion with nested joint articulation and named action clips, pending approval.
+
+## R05b approved
+[Advanced comparison](advanced.html) preserves R05a animated baseline and adds nested human/chicken limbs, robot gripper, selectable vehicle modes and door open/close/stop. Chicken neck retains original pivot; run is faster gait, not physically modeled. Door uses scale transition; global pause covers CSS animations, not door transition (use Stop). Browser and preference verification pending. No frame-based comparison or production changes.
