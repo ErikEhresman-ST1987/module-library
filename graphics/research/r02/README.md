@@ -15,3 +15,6 @@ Six additional user screenshots in iPad Safari show game-size daylight, sunset, 
 
 ## R02d — approved 2026-12-06
 User accepted R02c.1 and approved R02d. [Benchmark](benchmark.html) repeats four accepted scene types across 48 uniquely identified SVGs; compares five-second static daylight baseline with five-second preset switching every 500 ms at game size. Frame intervals only; not GPU, battery, or production performance. Browser results and permanent extraction pending.
+
+## R02d observed results — 2026-12-06
+User screenshot of deployed benchmark in iPad Safari: 48 mounted scenes, game size, reduced motion off. Static: 300 intervals, median 17.0 ms, p95 17.0 ms. Switching: 300 intervals, median 17.0 ms, p95 17.0 ms. AI assessment: bounded frame-interval verification passes; no observed median/p95 degradation. Not all 48 scenes were simultaneously visible in viewport; offscreen rendering optimization may apply. No GPU, battery, sustained or production performance claim. Permanent extraction pending.
