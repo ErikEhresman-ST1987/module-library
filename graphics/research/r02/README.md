@@ -9,3 +9,6 @@ R02c screenshot evidence: all six presets render across four scenes at inspectio
 
 ## R02c.1 corrective verification — 2026-12-06
 Two user screenshots show R02c.1 deployed in iPad Safari at inspection size, with moonlight and artificial lighting. Local glow and lamp centers now align with farm window, industrial equipment and spacecraft panel; natural terrain has no local lamp. AI visual review passes coordinate correction. No geometry-aware directional lighting claim. Game-size verification of applied scenes, dynamic performance and final user acceptance pending. Proposed R02d: bounded concurrent-scene benchmark with static baseline and repeated preset changes, then extract verified lighting recipes and document limitations.
+
+## R02c.1 game-size visual verification — 2026-12-06
+Six additional user screenshots in iPad Safari show game-size daylight, sunset, moonlight, fog, storm and artificial lighting across all four scene categories. AI visual review passes all six presets, local light alignment, material legibility and vacuum fallback for fog/storm. This closes the outstanding game-size visual check, not performance verification or explicit user acceptance. R02d remains proposed.
