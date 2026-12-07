@@ -101,3 +101,5 @@ R01 execution approved 2026-12-05. Isolated eight-material comparison implemente
 R01 final experiment completed 2026-12-06: C preferred by user, refined foliage/hull verified visually on iPad Safari; 48 concurrent assets, 295 intervals, median/p95 17.0ms, reduced motion off. [Eight admitted recipes](components/materials.md) are isolated-experiment-backed references, not independently integration-tested modules. R01 closure pending final acceptance; next R02 lighting and atmosphere.
 
 Human accepted R01 closure and approved R02. R02a implemented at [lighting comparison](research/r02/index.html); browser verification pending.
+
+R02 closed at accepted isolated-reference level 2026-12-06: [lighting protocol and adapter](components/lighting.md), [evidence](research/r02/README.md). Extracted adapter not independently browser-tested. R03 native effects next, subject to approval.
