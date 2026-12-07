@@ -99,3 +99,5 @@ Deliverables: accepted AI construction protocols plus small source-backed compon
 R01 execution approved 2026-12-05. Isolated eight-material comparison implemented at graphics/research/r01/index.html (repository-relative); [test record](research/r01/README.md). Source readback verified; browser rendering, deployment, device acceptance and performance pending. Next: visual comparison at both sizes and refine/verify selected recipes before admission.
 
 R01 final experiment completed 2026-12-06: C preferred by user, refined foliage/hull verified visually on iPad Safari; 48 concurrent assets, 295 intervals, median/p95 17.0ms, reduced motion off. [Eight admitted recipes](components/materials.md) are isolated-experiment-backed references, not independently integration-tested modules. R01 closure pending final acceptance; next R02 lighting and atmosphere.
+
+Human accepted R01 closure and approved R02. R02a implemented at [lighting comparison](research/r02/index.html); browser verification pending.
