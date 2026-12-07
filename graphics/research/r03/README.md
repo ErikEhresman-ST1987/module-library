@@ -6,3 +6,6 @@ User supplied iPad Safari screenshots at both size settings and preferred B laye
 
 ### Supplemental user verification
 User confirmed smooth perceived performance and pause worked perfectly on iPad Safari. R03a functional and qualitative motion verification passed; quantitative frame intervals, sustained resource use and production integration remain unmeasured.
+
+## R03b — approved applied demonstration
+[Applied test](applied.html): eight contextual hosts, seven layered effects and single anchored exhaust; size, pause and effects visibility controls. Uses illustrative material gradients/patterns and ambient palette, not direct imports of R01/R02 adapters. Dust vehicle stationary with suspension bob and trailing dust (not actual travel). Bounded CSS motion, unique paint IDs, reduced motion. Browser and visual verification pending; no production changes.
