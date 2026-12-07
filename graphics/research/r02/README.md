@@ -18,3 +18,6 @@ User accepted R02c.1 and approved R02d. [Benchmark](benchmark.html) repeats four
 
 ## R02d observed results — 2026-12-06
 User screenshot of deployed benchmark in iPad Safari: 48 mounted scenes, game size, reduced motion off. Static: 300 intervals, median 17.0 ms, p95 17.0 ms. Switching: 300 intervals, median 17.0 ms, p95 17.0 ms. AI assessment: bounded frame-interval verification passes; no observed median/p95 degradation. Not all 48 scenes were simultaneously visible in viewport; offscreen rendering optimization may apply. No GPU, battery, sustained or production performance claim. Permanent extraction pending.
+
+## R02e consolidation — user approved 2026-12-06
+Accepted lighting reference and extracted adapter admitted to [component catalog](../../components/lighting.md). Original benchmark preserved. Standalone adapter browser verification and target integration pending. R02 research closed at bounded reference level; R03 native effects next, subject to approval.
