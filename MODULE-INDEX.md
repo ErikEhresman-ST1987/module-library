@@ -116,3 +116,6 @@ Project-specific validation, state shape, UI, naming, and policy stay with the p
 
 ## Environmental graphics research evidence
 - [Advanced native environmental graphics research record](graphics/AI-ENVIRONMENTAL-GRAPHICS-RESEARCH.md): completed G00/G01 evidence; operational guidance in [Native SVG/CSS](graphics/native-svg-css.md).
+
+## Native graphics composition
+For changing weather, lighting, material surfaces or machinery effects without redrawing geometry, consult [native composition](graphics/components/native-composition.md). Accepted isolated R01–R04 research, target verification required.
