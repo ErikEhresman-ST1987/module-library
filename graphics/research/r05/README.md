@@ -6,3 +6,6 @@ All eight checks passed: human walking, chicken walking/pecking, robot joints, v
 
 ## R05b approved
 [Advanced comparison](advanced.html) preserves R05a animated baseline and adds nested human/chicken limbs, robot gripper, selectable vehicle modes and door open/close/stop. Chicken neck retains original pivot; run is faster gait, not physically modeled. Door uses scale transition; global pause covers CSS animations, not door transition (use Stop). Browser and preference verification pending. No frame-based comparison or production changes.
+
+## R05b operator verification — 2026-12-06
+User reported 8/8 pass: human and chicken action selection/joints, robot gripper, independent vehicle movement, door open/close/stop, game-size appearance, pause/resume and smoothness. No explicit simple-versus-advanced preference reported. Existing door transition pause exception remains. Quantitative performance and frame-based comparison pending. Proposed R05c representative concurrency benchmark, pending approval.
