@@ -26,3 +26,6 @@ Future categories: materials, lighting, effects, articulated motion, geometry, t
 
 ## R02 environmental lighting
 [Lighting recipes and adapter contract](lighting.md) — accepted isolated visual and frame-interval evidence; [source](lighting.js). Extracted adapter not independently browser-tested.
+
+## R03 effects and R04 integrated composition
+[Native composition and eight effect recipes](native-composition.md) — accepted isolated iPad Safari references; links to working source, operator preferences and benchmark evidence. Target integration required.
