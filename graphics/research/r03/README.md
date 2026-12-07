@@ -9,3 +9,6 @@ User confirmed smooth perceived performance and pause worked perfectly on iPad S
 
 ## R03b — approved applied demonstration
 [Applied test](applied.html): eight contextual hosts, seven layered effects and single anchored exhaust; size, pause and effects visibility controls. Uses illustrative material gradients/patterns and ambient palette, not direct imports of R01/R02 adapters. Dust vehicle stationary with suspension bob and trailing dust (not actual travel). Bounded CSS motion, unique paint IDs, reduced motion. Browser and visual verification pending; no production changes.
+
+## R03b acceptance and R03c approval — 2026-12-06
+User screenshots demonstrate live iPad Safari rendering at both sizes and effects on/off; user accepted appearance. R03c approved. [Benchmark](benchmark.html) preserves applied scenes and repeats them six times with unique IDs. Five-second paused versus animated frame intervals at game size, effects visible, reduced-motion status reported. Offscreen optimization may apply. Browser verification pending; no production or GPU/battery claims.
