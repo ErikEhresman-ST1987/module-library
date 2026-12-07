@@ -1,0 +1,4 @@
+# R02 — Lighting and atmosphere
+R01 closed and R02 approved by user. R02a [comparison](index.html) imports R01 materials.js and renders six presets on shared farm geometry.
+## R02b evidence — 2026-12-06
+Two user screenshots show all six presets on live GitHub Pages in iPad Safari, at inspection and 160px game-size modes. Size control and imported wood material rendering demonstrated. AI assessment: daylight and sunset strong; moonlight could use cool edge highlights; fog bands too distinct; storm resembles fog; artificial lighting promising but align light pool with source. These are AI recommendations, not user aesthetic acceptance. No performance measurement or production integration. Proposed R02c: refine these treatments and compare across farm, industrial, spacecraft and terrain scenes; preserve R02a. Keep precipitation animation for R03. R01 import verified in this experiment only.
