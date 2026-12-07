@@ -9,3 +9,6 @@ All eight checks passed: human walking, chicken walking/pecking, robot joints, v
 
 ## R05b operator verification — 2026-12-06
 User reported 8/8 pass: human and chicken action selection/joints, robot gripper, independent vehicle movement, door open/close/stop, game-size appearance, pause/resume and smoothness. No explicit simple-versus-advanced preference reported. Existing door transition pause exception remains. Quantitative performance and frame-based comparison pending. Proposed R05c representative concurrency benchmark, pending approval.
+
+### Supplemental operator preference
+User explicitly preferred advanced graphics: smoother perceived motion and more interesting appearance. Advanced door opened and closed manually; this matches the intended command-driven demonstration, not an automatic loop. Preserve both automatic and event-driven motion as useful options; advanced preferred visually, simple retained when sufficient. No measured performance superiority established.
