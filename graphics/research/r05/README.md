@@ -12,3 +12,6 @@ User reported 8/8 pass: human and chicken action selection/joints, robot gripper
 
 ### Supplemental operator preference
 User explicitly preferred advanced graphics: smoother perceived motion and more interesting appearance. Advanced door opened and closed manually; this matches the intended command-driven demonstration, not an automatic loop. Preserve both automatic and event-driven motion as useful options; advanced preferred visually, simple retained when sufficient. No measured performance superiority established.
+
+## R05c approved — benchmark
+[Four-condition benchmark](benchmark.html): 50 mounted assets per condition (ten per subject), five-second requestAnimationFrame interval samples for simple paused/active and advanced paused/active. Advanced uses default walk/walk/reach/drive plus automatic door cycle adapted from baseline; not every named action benchmarked. Door cycle uses CSS animation so pause applies. System reduced-motion state reported; simulated reduced-motion toggle for visual inspection outside timed runs. Hidden-tab runs flagged invalid. Offscreen optimization may apply. Source readback verified; browser results pending. No GPU, heap, battery or production performance claim.
