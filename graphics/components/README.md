@@ -20,3 +20,6 @@ Follow root contribution procedure and compact Improvement Record. Update this i
 | Local mechanical or environmental movement | [Motion primitives](motion-primitives.md) | Production-backed adaptable reference; standalone extraction not tested |
 
 Future categories: materials, lighting, effects, articulated motion, geometry, terrain and visual state. Add only when evidenced; no empty folders required. Research order and experiments live in [research roadmap](../AI-GRAPHICS-RESEARCH-ROADMAP.md).
+
+## R01 material recipes
+[Eight native material recipes and usage contract](materials.md) — isolated iPad Safari visual and concurrent-asset evidence; [source data](materials.js). Extracted module import and target integration not independently tested.
