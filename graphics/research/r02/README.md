@@ -12,3 +12,6 @@ Two user screenshots show R02c.1 deployed in iPad Safari at inspection size, wit
 
 ## R02c.1 game-size visual verification — 2026-12-06
 Six additional user screenshots in iPad Safari show game-size daylight, sunset, moonlight, fog, storm and artificial lighting across all four scene categories. AI visual review passes all six presets, local light alignment, material legibility and vacuum fallback for fog/storm. This closes the outstanding game-size visual check, not performance verification or explicit user acceptance. R02d remains proposed.
+
+## R02d — approved 2026-12-06
+User accepted R02c.1 and approved R02d. [Benchmark](benchmark.html) repeats four accepted scene types across 48 uniquely identified SVGs; compares five-second static daylight baseline with five-second preset switching every 500 ms at game size. Frame intervals only; not GPU, battery, or production performance. Browser results and permanent extraction pending.
