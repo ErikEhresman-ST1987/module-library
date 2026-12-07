@@ -3,3 +3,6 @@ User approved 2026-12-06. [Comparison](index.html): eight effects, A single anim
 
 ## R03a visual review — 2026-12-06
 User supplied iPad Safari screenshots at both size settings and preferred B layered for steam, smoke, dust, rain, snow, energy and flowing liquids; A simple for exhaust. Dust was initially visually ambiguous but made sense after interpretation. Pause/resume and size control label changes visible; actual pause behavior and performance not independently verified. Preserve simple exhaust as preferred baseline. Proposed R03b: improve effect anchoring and contextual readability, especially dust, then compare at actual game size. No production acceptance or performance claim.
+
+### Supplemental user verification
+User confirmed smooth perceived performance and pause worked perfectly on iPad Safari. R03a functional and qualitative motion verification passed; quantitative frame intervals, sustained resource use and production integration remain unmeasured.
