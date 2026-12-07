@@ -12,3 +12,6 @@ Second user screenshot shows 48 px SVG viewport mode, button now offers 112 px i
 
 ## Human decision
 R01b accepted; R01c approved for implementation. Preserve original swatches. Compare A basic gradients, B original surface cues, C refined cues on matched farm building, industrial equipment, spacecraft and terrain geometry. No production integration or permanent promotion yet.
+
+## R01c — applied comparison evidence, 2026-12-06
+Implemented [applied.html](applied.html), source readback matched. Two user screenshots demonstrate live iPad Safari rendering of all 12 variants at inspection and 96px game-size widths. Size control demonstrated across both modes; no timing or stress measurements. Matched geometry and base palette within rows. AI assessment favors C for farm, machinery and spacecraft (selective hull texture recommended); C terrain sand and rock promising but vegetation shows conspicuous diagonal repetition. B remains useful lower-detail option; A remains suitable where detail is unnecessary. Pattern application across different shapes demonstrated visually, not general compatibility. Recommend deterministic irregular vegetation placement and selective metal texture; then bounded repeated-instance test and admission of evidenced recipes. No user aesthetic selection inferred; no production changes or runtime performance claim.
