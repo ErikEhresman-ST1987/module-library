@@ -12,3 +12,6 @@ Operator supplied game-size and inspection-size Chrome screenshots showing A0/A1
 
 ## NG-A01c implementation — 2026-12-08
 Approved. Added graphics/research/ng-a/refined.html with unchanged A0/A1/A2 and new A3. A3 narrows cabinet and separates tank silhouettes (cabinet right edge 157, first tank left edge 172), uses explicit pedestal supports, contact shadows, revised manifold and pump routing, and corrected platform faces. Retains reference palette and viewBox. Source readback verified; rendered appearance and deployment pending operator test. No engineering, performance or production validation claimed.
+
+## NG-A01c operator acceptance — 2026-12-08
+Operator supplied iPad Chrome screenshots at game and inspection sizes showing all four variants and stated: “A3 is perfect, my preference”. A3 accepted visually; earlier tank overlap resolved in the displayed comparison. Size switching evidenced by both views. This is visual acceptance, not engineering or performance validation. A1 title wraps, vertically offsetting its illustration in the comparison; no asset defect inferred. No further operator tests required for this visual comparison.
