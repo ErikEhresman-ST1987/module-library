@@ -6,3 +6,6 @@ Preferences: farmer A matrix; chicken, spacecraft and farm building C hybrid. Op
 
 ## NG-B02 approved
 [Resolution and layer comparison](layers.html): four subjects, 24/32/48/64 native pixels, shared normalized geometry with resolution-specific detail, same CSS display size within each row, 48px game-size cap. Three configurations per subject, parameterized palettes and selected geometry/equipment changes. New 24px baseline is not identical to NG-B01. Layers are ordered drawing operations, not independent exported images or arbitrary interchangeable part system. No animation, performance or browser verification yet. Source readback verified; no production changes.
+
+## NG-B02 operator verification — 2026-12-07
+Two Chrome screenshots confirm deployment, rendering all four subjects at four resolutions, inspection/game-size switching, and nondefault farmer, spacecraft and building configurations. Chicken shown at default; exhaustive configuration checks not established. Operator reports biggest visual improvement from 32 to 48, 64 best but smaller gain than expected. Recommend 48px default candidate, 64 for detail, 24/32 for intentional low-resolution style. Resolution-specific details confound pure resolution comparison; no performance inference. NG-B02 visual comparison accepted; NG-B03 animation proposed pending approval.
