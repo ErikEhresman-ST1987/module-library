@@ -6,3 +6,6 @@ Three Chrome screenshots confirm deployment, all three styles, connected road an
 
 ## R06a final operator verification — 2026-12-08
 Operator confirmed layout switching and grid visibility both pass; preferred variant C (hybrid terrain). Combined with prior screenshots, all requested operator checks accepted. Hybrid is the visual foundation for R06b; organic boundaries, continuous rivers, bridges and deterministic map generation remain proposed, not implemented. R06b pending approval.
+
+## R06b approved — 2026-12-08
+[Seeded landscapes](landscapes.html): three palettes/presets, seeded cluster and decoration placement, irregular polygon biome patches, continuous piecewise-linear river, connected road and branch, one automatically positioned bridge, grid and size controls, center-sampled logical cell inspection. Same seed and preset regenerate deterministically by construction; operator verification pending. Presets share topology for same seed; mountainous preset uses rock/woodland cues, not elevation simulation. Visual biome polygons approximate logical circular clusters; cell center sampling is not collision/navigation data. Bridge fixed horizontal span, not general crossing solver. No arbitrary intersections, pathfinding or performance benchmark. No dependencies or production changes.
