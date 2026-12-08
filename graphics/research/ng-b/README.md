@@ -12,3 +12,6 @@ Two Chrome screenshots confirm deployment, rendering all four subjects at four r
 
 ## NG-B03 approved
 [Independent frame animation](animation.html): 48/64 pixels, nominal 8/12/24 poses per second, four subjects, selectable actions, cached independent canvas frames generated on action selection, no live SVG sources. Run plays same gait 1.6× faster (actual cadence higher than label); idle static; maneuver uses side thruster indication, not ship rotation; door cycles rather than command-driven state. Pause, size toggle, initial system reduced-motion pause. Fixed configurations; no export or benchmark. Source readback verified, browser and operator verification pending. No production changes.
+
+## NG-B03 operator verification — 2026-12-07
+All seven checks passed: farmer, chicken, spacecraft and building actions, game-size appearance, pause/resume, animation consistency/smoothness. Operator undecided on resolution, reports 48/64 very similar; prefers 12 fps, reports 12/24 similar and 8 noticeably inferior. Recommend 48px/12fps candidate default, not measured performance superiority. Run cadence exception and simplified actions remain as documented. NG-B03 accepted; NG-B04 integrated scene and benchmark proposed pending approval.
