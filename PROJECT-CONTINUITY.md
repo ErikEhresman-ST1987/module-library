@@ -141,3 +141,6 @@ Integrated benchmark at graphics/research/r06/benchmark.html mounts original R06
 
 ## R06d measured results — 2026-12-08
 Operator screenshot (iPad Chrome, 10:33 AM): all five conditions completed, 300 intervals each (1500 total), median/p95 17.0/17.0 ms throughout. SVG counts landscape 1054, interior 461, combined 1515 in all three modes. Five samples each of landscape next seed, interior next seed and lighting change: median 33.0 ms, p95 34.0 ms for each. Reduced motion off. Both fixtures visible, seed 12350 and emergency lighting shown after updates. Benchmark accepted; manual pause/resume and hide/show not separately confirmed by screenshot. Parent cadence proxy only, two-rAF update latency, partially clipped iframe views, no GPU/heap/battery or production claims. R06e consolidation recommended for approval.
+
+## R06d final operator confirmation — 2026-12-08
+Operator explicitly confirmed pause/resume and effects visibility worked. All five benchmark conditions and three update operations completed as previously recorded. R06d accepted; no further operator tests required for consolidation. Partial clipping refers to the benchmark's fixed-height iframe preview, not missing screenshot data. GPU, memory, battery, full-scene paint and production integration remain outside measured scope, not outstanding operator assignments. R06e awaits approval.
