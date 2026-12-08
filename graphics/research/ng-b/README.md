@@ -21,3 +21,6 @@ All seven checks passed: farmer, chicken, spacecraft and building actions, game-
 
 ## NG-B04 operator verification — 2026-12-07
 Chrome screenshot confirms both scenes rendered, 48 instances, 18 unique clips, system reduced motion off, all four conditions completed. A/B/C/D each 301 intervals, median/p95 17.0 ms, total 1204. Cached frames 216/432/216/432; theoretical raw RGBA KiB 1944/3888/3456/6912 respectively. Operator confirmed switching and pause/resume worked. Game-size toggle not explicitly confirmed for this increment; earlier NG-B03 game-size passed. No new integrated visual preference reported. Recommend 48px/12fps default based on prior visual feedback and lower theoretical storage, not measured memory or speed superiority. Cache generation, sustained resource use and production integration unverified. NG-B04 benchmark accepted; NG-B05 consolidation proposed pending approval.
+
+## NG-B05 closure — 2026-12-07
+Human approved consolidation. [Canonical programmatic pixel art protocol](../../components/programmatic-pixel-art.md) admitted as source-backed reference. NG-B01–04 accepted within documented isolated scope; earlier pending statements superseded. No production changes or sprite sheet export.
