@@ -25,7 +25,7 @@ Each protocol should specify method selection, inputs, construction steps, refer
 |---|---|---|
 | Native SVG + CSS + JS | Buildings, machinery, equipment, vehicles, local motion | User-accepted in Idle World |
 | Reference-driven advanced SVG | More complex silhouettes, material detail, important objects | Proposed comparison |
-| Programmatic pixel art (Canvas or compact SVG) | Retro characters, animals, small sprites, animation | New research candidate |
+| Programmatic pixel art (Canvas or compact SVG) | Retro characters, animals, small sprites, animation | Accepted isolated Canvas research; SVG pixel implementation not tested |
 | Modular 2D construction | Related buildings, vehicles, reusable parts | User-accepted isolated Farpoint Rift feasibility |
 | AI-generated raster + existing Sprite Factory | Detailed backgrounds, portraits, interiors, story art, complex sprites | Established workflow |
 | Hybrid layered scenes | Raster scenery plus native objects, sprites, hotspots and UI | Existing components; evaluate integration as needed |
@@ -67,7 +67,7 @@ Subjects: several related buildings and civilian spacecraft. Compare individuall
 | Project | Status | Next |
 |---|---|---|
 | NG-A | Direction approved; execution pending | Propose first controlled water processor comparison |
-| NG-B | Direction approved; execution pending | Define first sprite comparison after NG-A or when user reprioritizes |
+| NG-B | Accepted isolated NG-B01–05 research | [Construction protocol](components/programmatic-pixel-art.md); verify target integration |
 | NG-C | Spacecraft, characters, structures and interactive scenes accepted in isolated Farpoint Rift tests | [Spacecraft](modular-svg.md), [characters](modular-characters.md), [Native modular structures and interactive scenes](native-interactive-scenes.md); integrated feasibility accepted; target-game verification required |
 
 Maintain a short results record per experiment with baseline, variants, evidence, limitations, user decision and next action. Update this roadmap only when direction or status changes. Original roadmap creation did not execute experiments; subsequent spacecraft evidence is linked above.
@@ -111,3 +111,6 @@ Human accepted R01–R04 isolated results and approved documentation consolidati
 Human accepted R05a–d and approved R05e consolidation. [Articulated motion protocol](components/articulated-motion.md) and [research evidence](research/r05/README.md). R05c 50 mounted assets, four conditions median/p95 17 ms; R05d 50 visible assets, six conditions median/p95 17 ms at C nominal 12/24 fps. B and C visually equivalent to operator; B default for construction simplicity. Runtime sampled poses only, independent sprite playback and production integration unverified. Next candidate NG-B programmatic pixel art, subject to separate approval.
 
 NG-B01 accepted exploratory visual feasibility: [pixel construction comparison](research/ng-b/index.html), [record](research/ng-b/README.md). Farmer matrix preferred; other three subjects hybrid preferred. Pixel art optional aesthetic, not SVG replacement. NG-B02 layered variations and resolution comparison pending approval.
+
+## NG-B closure — 2026-12-07
+Human accepted NG-B01–04 and approved NG-B05 consolidation. [Programmatic pixel art protocol](components/programmatic-pixel-art.md), [research evidence](research/ng-b/README.md). 48px/12fps default based on visual feedback and theoretical storage; 48 instances, 18 clips, four conditions each 301 intervals median/p95 17ms. No actual memory, cache generation, sprite export or production verification. Next candidate R06 modular terrain, subject to separate approval.
