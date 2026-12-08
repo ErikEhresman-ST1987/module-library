@@ -32,3 +32,6 @@ Future categories: materials, lighting, effects, articulated motion, geometry, t
 
 ## R05 articulated motion
 [Native articulated motion construction protocol](articulated-motion.md) — accepted isolated source-backed references for nested joints, named actions, automatic and command-driven motion, and discrete poses. No independently tested runtime extraction.
+
+## NG-B programmatic pixel art
+[Programmatic pixel art construction protocol](programmatic-pixel-art.md) — accepted isolated matrices, layered variations, independent cached frames and integrated scene benchmark. Optional retro aesthetic; target verification required.
