@@ -24,3 +24,6 @@ Screenshot in Chrome: 50 mounted assets per condition, system reduced motion off
 
 ## R05d operator benchmark verification — 2026-12-07
 Two Chrome screenshots show completed 50-visible-asset runs at C nominal 12 and 24 fps. Each A/B/C condition sampled 300 intervals, median and p95 17.0 ms, total 1,800 intervals. System reduced motion off. Game-size rendering visible; operator confirmed pause/resume. Visual preference for this three-way comparison pending; earlier R05b preference for advanced remains recorded. 8 fps not benchmarked. C uses hidden live pose sources; no standalone precomputed frame performance, memory or asset-size claim. A chicken also pecks while B/C walk, so action equivalence is imperfect. R05e consolidation pending preference/approval.
+
+### R05d final visual preference
+Operator liked both B advanced continuous and C discrete poses and perceived no visual difference between them. No specific C rate preference established. Recommend B as default because the tested C implementation adds live sampling machinery without a perceived visual benefit; retain C for intentionally stepped motion. R05d accepted; R05e consolidation proposed pending approval.
