@@ -130,3 +130,5 @@ R06a accepted 2026-12-08: remaining layout switching and grid visibility passed;
 R06b accepted 2026-12-08: 10/10 operator checks passed, all three environmental presets and visual appearance accepted, seed variation/reproduction and controls verified. Fixture limitations remain; R06c modular interiors pending approval. No production changes.
 
 R06c operator feedback 2026-12-08: all four presets worked; screenshots show connectivity overlay, game size and 8/8 graph reachability. Operator found seeds virtually identical and graphics very plain. Functional foundation accepted in tested scope, visual acceptance pending. Proposed R06c-2 topology and visual refinement before R06d, pending approval.
+
+R06c-2 feedback 2026-12-08: operator praised gradients and lighting, building/mine variation substantially improved; spacecraft/station basic shapes remain similar. Five screenshots confirm four presets and full graph reachability, not physical navigation. Doorway alignment defects visible. Proposed R06c-3 lighting reuse, topology diversity and geometry correction pending approval; no production changes.
