@@ -102,3 +102,5 @@ R05a articulated motion: operator reported 8/8 checks passed on 2026-12-06. Isol
 R05b advanced articulation operator verification: 8/8 passed 2026-12-06. No explicit variant preference; isolated qualitative acceptance only. Proposed R05c concurrency benchmark pending approval.
 
 R05b supplemental feedback: user preferred advanced articulation for smoother perceived motion and visual interest; noted advanced door manual operation. Preserve command-driven and automatic options. R05c remains pending approval.
+
+R05c accepted 2026-12-07: Chrome screenshot, 50 assets per condition, all four median/p95 17 ms, 1,201 intervals total; operator confirmed stop/resume. Advanced preferred visually with no measured frame-interval penalty in isolated workload. R05d frame-based comparison pending approval.
