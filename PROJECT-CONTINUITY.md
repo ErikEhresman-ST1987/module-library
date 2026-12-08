@@ -147,3 +147,6 @@ Operator explicitly confirmed pause/resume and effects visibility worked. All fi
 
 ## R06e closure — 2026-12-08
 Human approved consolidation. Canonical [modular environment construction](graphics/components/modular-environments.md) admits accepted source-backed R06 methods; routing updated in graphics START-HERE, component index, roadmap and root module index. R06 research closed at bounded reference level; no further operator tests required. Preserve earlier fixtures. No new runtime extraction, dependency or production changes. Reference-driven SVG remains a proposed candidate, not approved execution.
+
+## NG-A01 approved — 2026-12-08
+Human approved NG-A research. First bounded slice NG-A01a implements matched ordinary and structured water processor baselines at graphics/research/ng-a/index.html; [record](graphics/research/ng-a/README.md). Source readback verified; operator appearance pending. A2/A3 reference-driven variants not yet implemented. No production changes.
