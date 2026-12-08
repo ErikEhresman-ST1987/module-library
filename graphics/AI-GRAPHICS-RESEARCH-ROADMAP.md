@@ -106,3 +106,6 @@ R02 closed at accepted isolated-reference level 2026-12-06: [lighting protocol a
 
 ## R01–R04 program closure — 2026-12-06
 Human accepted R01–R04 isolated results and approved documentation consolidation (conversation R05; roadmap R05 remains articulated motion). [Unified construction protocol](components/native-composition.md) links working sources and evidence. R03 layered effects preferred except simple exhaust; R03c 48 mounted scenes, 300 intervals each paused/animated, median/p95 17/17ms. R04 six presets, both sizes, vacuum fallback and operator-confirmed controls/smoothness accepted. No combined quantitative benchmark or production regression claim. Next: roadmap R05 articulated motion, separate approval required.
+
+## R05 closure — 2026-12-07
+Human accepted R05a–d and approved R05e consolidation. [Articulated motion protocol](components/articulated-motion.md) and [research evidence](research/r05/README.md). R05c 50 mounted assets, four conditions median/p95 17 ms; R05d 50 visible assets, six conditions median/p95 17 ms at C nominal 12/24 fps. B and C visually equivalent to operator; B default for construction simplicity. Runtime sampled poses only, independent sprite playback and production integration unverified. Next candidate NG-B programmatic pixel art, subject to separate approval.
