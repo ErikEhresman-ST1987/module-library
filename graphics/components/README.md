@@ -29,3 +29,6 @@ Future categories: materials, lighting, effects, articulated motion, geometry, t
 
 ## R03 effects and R04 integrated composition
 [Native composition and eight effect recipes](native-composition.md) — accepted isolated iPad Safari references; links to working source, operator preferences and benchmark evidence. Target integration required.
+
+## R05 articulated motion
+[Native articulated motion construction protocol](articulated-motion.md) — accepted isolated source-backed references for nested joints, named actions, automatic and command-driven motion, and discrete poses. No independently tested runtime extraction.
