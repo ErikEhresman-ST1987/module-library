@@ -119,3 +119,6 @@ NG-B02 visual comparison accepted 2026-12-07: Chrome screenshots confirm live re
 NG-B03 accepted 2026-12-07: 7/7 operator checks passed; 48/64 visually similar, 12 fps preferred, 12/24 similar, 8 noticeably inferior. Recommend 48px/12fps candidate default; NG-B04 integrated scene and benchmark pending approval. No performance or production claim.
 
 NG-B04 benchmark accepted 2026-12-07: 48 instances, 18 clips, four conditions each 301 intervals median/p95 17 ms; raw RGBA KiB A/B/C/D 1944/3888/3456/6912. Operator confirmed configuration switching and pause/resume. Integrated game-size toggle not explicitly confirmed; no actual memory or production claim. Recommend 48px/12fps default; NG-B05 consolidation pending approval.
+
+## NG-B05 closure — 2026-12-07
+Human approved consolidation. Canonical graphics/components/programmatic-pixel-art.md created; graphics routing, component index, roadmap, root index and research record updated. NG-B complete at accepted isolated-reference scope. 48px/12fps default, optional retro aesthetic; no actual memory, export or production verification. Next candidate R06 modular terrain, pending separate approval. No game code changes.
