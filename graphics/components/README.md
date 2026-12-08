@@ -38,3 +38,6 @@ Future categories: materials, lighting, effects, articulated motion, geometry, t
 
 ## R06 modular environments
 [Modular environment construction protocol](modular-environments.md) — accepted hybrid terrain, seeded landscapes and atmospheric interiors, bounded integrated benchmark. Adaptable sources, not standalone engine; target verification required.
+
+## NG-A reference-informed SVG
+[Reference-informed native SVG construction](reference-informed-svg.md) — accepted water processor A3 and cross-category C visual evidence; adaptable drawing sources, target verification required.
