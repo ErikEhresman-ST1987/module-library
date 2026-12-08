@@ -12,3 +12,6 @@ Operator confirmed layout switching and grid visibility both pass; preferred var
 
 ## R06b operator verification — 2026-12-08
 All ten operator checks passed: three preset appearances, seed variation and reproducibility, road/river connections, automatic bridge placement, organic appearance, grid/cell selection and game-size appearance. Operator reported all worked and looked very good. R06b accepted within fixture scope; center sampling, approximate biome boundaries, fixed crossing geometry, no navigation/elevation simulation or performance measurements remain limitations. R06c modular interiors pending approval.
+
+## R06c approved — 2026-12-08
+[Modular interiors](interiors.html): four themed presets, eight rooms with seeded dimensions in fixed slots, shared central corridor and automatic door openings, functional labels and modular equipment cues, room selection, size and connectivity overlay. Breadth-first graph check verifies eight rooms reachable from entrance via corridor node; not collision or geometric pathfinding verification. Same seed shares topology and dimensions across themes; no radial station or organic mine topology, door animation, dynamic lighting, or arbitrary room count. Source readback verified; deployment/operator checks pending. No dependencies or production changes.
