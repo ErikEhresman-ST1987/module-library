@@ -122,3 +122,6 @@ For changing weather, lighting, material surfaces or machinery effects without r
 
 ## Articulated animation
 For walking characters, animals, jointed machinery, wheels and state-driven doors, use [native articulated motion](graphics/components/articulated-motion.md). Accepted isolated R05 research; verify target integration.
+
+## Programmatic pixel art
+For intentional retro sprites, configurable pixel assets and independent cached animation frames, use [programmatic pixel art](graphics/components/programmatic-pixel-art.md). Accepted isolated NG-B research; target verification required.
