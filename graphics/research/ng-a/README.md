@@ -24,3 +24,6 @@ Human approved. Added graphics/research/ng-a/categories-refined.html with unchan
 
 ## NG-A01e operator verification — 2026-12-08
 Operator supplied iPad Chrome screenshots at game and inspection sizes and explicitly preferred C across all three categories, confirmed size switching and good spatial consistency, and described C as substantially better. All six visual verification items accepted. No further visual correction requested. Text-informed reference adaptation remains distinct from directly inspected photographic references; no performance or production integration verification claimed. Recommend consolidation of NG-A01 findings into AI-facing construction guidance, subject to approval.
+
+## NG-A01f closure — 2026-12-08
+Human approved consolidation. [Canonical protocol](../../components/reference-informed-svg.md) admits accepted A3/C construction and actual render inspection. Preserve all fixtures. No further isolated operator tests required; target integration and performance unverified.
