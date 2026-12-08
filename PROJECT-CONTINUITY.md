@@ -150,3 +150,6 @@ Human approved consolidation. Canonical [modular environment construction](graph
 
 ## NG-A01 approved — 2026-12-08
 Human approved NG-A research. First bounded slice NG-A01a implements matched ordinary and structured water processor baselines at graphics/research/ng-a/index.html; [record](graphics/research/ng-a/README.md). Source readback verified; operator appearance pending. A2/A3 reference-driven variants not yet implemented. No production changes.
+
+## NG-A01a operator acceptance — 2026-12-08
+Operator supplied iPad Chrome screenshots at game and inspection sizes, confirmed switching works, and stated: “The lighting is better. Everything is better on the A1. It's impressive.” Both variants visibly render; A1 preferred, improvement visible at both sizes. Baseline accepted. No performance measurements or independent prompting comparison. NG-A01b reference-driven comparison awaits approval.
