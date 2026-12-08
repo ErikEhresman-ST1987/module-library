@@ -111,3 +111,5 @@ R05d final preference: operator liked B and C equally and perceived no visual di
 
 ## R05e closure — 2026-12-07
 Human approved consolidation. Canonical graphics/components/articulated-motion.md created; graphics routing, component index, roadmap, root index and research record updated. R05 complete at accepted isolated-reference scope. B default, A/C alternatives; no independent sprite-sheet or production verification. Next candidate NG-B programmatic pixel art, pending separate approval. No game code changes.
+
+NG-B01 programmatic pixel art: operator preferred farmer A, chicken/spacecraft/building C; lower definition than SVG but useful in certain applications. Exploratory visual feasibility accepted. NG-B02 layered variations and resolution comparison proposed, pending approval.
