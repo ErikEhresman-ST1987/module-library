@@ -119,3 +119,6 @@ Project-specific validation, state shape, UI, naming, and policy stay with the p
 
 ## Native graphics composition
 For changing weather, lighting, material surfaces or machinery effects without redrawing geometry, consult [native composition](graphics/components/native-composition.md). Accepted isolated R01–R04 research, target verification required.
+
+## Articulated animation
+For walking characters, animals, jointed machinery, wheels and state-driven doors, use [native articulated motion](graphics/components/articulated-motion.md). Accepted isolated R05 research; verify target integration.
