@@ -124,3 +124,5 @@ NG-B04 benchmark accepted 2026-12-07: 48 instances, 18 clips, four conditions ea
 Human approved consolidation. Canonical graphics/components/programmatic-pixel-art.md created; graphics routing, component index, roadmap, root index and research record updated. NG-B complete at accepted isolated-reference scope. 48px/12fps default, optional retro aesthetic; no actual memory, export or production verification. Next candidate R06 modular terrain, pending separate approval. No game code changes.
 
 R06a partial verification 2026-12-08: screenshots confirm deployment, three styles, road/water rendering, synchronized cell selection and both sizes. Layout/grid controls and operator preference pending. Assistant recommends C; no production changes.
+
+R06a accepted 2026-12-08: remaining layout switching and grid visibility passed; operator selected C hybrid terrain. All requested operator checks accepted. R06b deterministic landscape generation pending approval. No production changes.
