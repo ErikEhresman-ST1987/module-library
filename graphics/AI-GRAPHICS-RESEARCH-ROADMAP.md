@@ -117,3 +117,6 @@ Human accepted NG-B01–04 and approved NG-B05 consolidation. [Programmatic pixe
 
 ## R06 closure — 2026-12-08
 Human accepted R06a–d and approved R06e consolidation. [Modular environment protocol](components/modular-environments.md) and [evidence](research/r06/README.md). Hybrid C preferred; R06b 10/10; atmospheric interiors accepted for game development; R06d five conditions 300 intervals each median/p95 17ms, combined 1515 SVG elements; three update operations median/p95 33/34ms (two parent rAF callbacks). No further isolated operator tests required. No physical navigation, full-scene paint, GPU/heap/battery or production integration claim. Reference-driven advanced SVG comparison remains proposed; separate approval required.
+
+## NG-A01 approved — 2026-12-08
+Human approved NG-A research. First bounded slice NG-A01a implements matched ordinary and structured water processor baselines at graphics/research/ng-a/index.html; [record](research/ng-a/README.md). Source readback verified; operator appearance pending. A2/A3 reference-driven variants not yet implemented. No production changes.
