@@ -27,3 +27,6 @@ Two Chrome screenshots show completed 50-visible-asset runs at C nominal 12 and 
 
 ### R05d final visual preference
 Operator liked both B advanced continuous and C discrete poses and perceived no visual difference between them. No specific C rate preference established. Recommend B as default because the tested C implementation adds live sampling machinery without a perceived visual benefit; retain C for intentionally stepped motion. R05d accepted; R05e consolidation proposed pending approval.
+
+## R05e closure — 2026-12-07
+Human approved consolidation. [Canonical articulated motion protocol](../../components/articulated-motion.md) admitted as source-backed reference. R05a–d accepted within isolated scope; all historical pending statements superseded by later records. No production changes or independent sprite-sheet benchmark.
