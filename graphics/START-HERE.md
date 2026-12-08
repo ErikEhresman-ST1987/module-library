@@ -20,3 +20,5 @@ For reusable materials, lighting, weather and operational animation together, us
 For characters, animals, robotic joints, wheels and event-driven doors, consult [native articulated motion](components/articulated-motion.md). Advanced continuous default; simple and discrete alternatives; accepted isolated R05 evidence, target verification required.
 
 For intentional retro sprites and independent cached pixel animation, consult [programmatic pixel art](components/programmatic-pixel-art.md). Accepted isolated NG-B research; 48px/12fps default candidate, target verification required.
+
+For connected terrain, seeded outdoor maps, buildings, spacecraft/station interiors and mines, consult [modular environment construction](components/modular-environments.md). Accepted isolated R06 research; use existing materials, lighting and effects selectively. Logical connectivity is not physical navigation verification.
