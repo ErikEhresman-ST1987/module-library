@@ -3,3 +3,6 @@ Approved 2026-12-07. [Comparison](index.html): three native SVG styles on identi
 
 ## R06a partial operator evidence — 2026-12-08
 Three Chrome screenshots confirm deployment, all three styles, connected road and same-terrain water rendering, synchronized selection of road cell (6,5), north/south mask 5, inspection and game-size display. Layout switching and grid toggle not established by screenshots. No operator visual preference explicitly stated. Assistant recommends C for further research, with organic biome boundaries, continuous rivers and bridge support as future improvements. Disconnected water segments and square biome boundaries visible; no full seam or connectivity guarantee. Final operator preference and remaining checks pending.
+
+## R06a final operator verification — 2026-12-08
+Operator confirmed layout switching and grid visibility both pass; preferred variant C (hybrid terrain). Combined with prior screenshots, all requested operator checks accepted. Hybrid is the visual foundation for R06b; organic boundaries, continuous rivers, bridges and deterministic map generation remain proposed, not implemented. R06b pending approval.
