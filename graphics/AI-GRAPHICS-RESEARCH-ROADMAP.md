@@ -109,3 +109,5 @@ Human accepted R01–R04 isolated results and approved documentation consolidati
 
 ## R05 closure — 2026-12-07
 Human accepted R05a–d and approved R05e consolidation. [Articulated motion protocol](components/articulated-motion.md) and [research evidence](research/r05/README.md). R05c 50 mounted assets, four conditions median/p95 17 ms; R05d 50 visible assets, six conditions median/p95 17 ms at C nominal 12/24 fps. B and C visually equivalent to operator; B default for construction simplicity. Runtime sampled poses only, independent sprite playback and production integration unverified. Next candidate NG-B programmatic pixel art, subject to separate approval.
+
+NG-B01 accepted exploratory visual feasibility: [pixel construction comparison](research/ng-b/index.html), [record](research/ng-b/README.md). Farmer matrix preferred; other three subjects hybrid preferred. Pixel art optional aesthetic, not SVG replacement. NG-B02 layered variations and resolution comparison pending approval.
