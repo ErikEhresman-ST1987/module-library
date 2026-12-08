@@ -125,3 +125,6 @@ For walking characters, animals, jointed machinery, wheels and state-driven door
 
 ## Programmatic pixel art
 For intentional retro sprites, configurable pixel assets and independent cached animation frames, use [programmatic pixel art](graphics/components/programmatic-pixel-art.md). Accepted isolated NG-B research; target verification required.
+
+## Modular environments
+For connected terrain, deterministic landscapes, buildings, spacecraft, stations and mines with atmospheric lighting and effects, use [modular environment construction](graphics/components/modular-environments.md). Accepted isolated R06 research; target integration required.
