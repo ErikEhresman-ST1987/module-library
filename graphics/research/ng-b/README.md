@@ -3,3 +3,6 @@ Approved research direction 2026-12-07. [Visual comparison](index.html): four su
 
 ## NG-B01 operator acceptance
 Preferences: farmer A matrix; chicken, spacecraft and farm building C hybrid. Operator noted lower definition than SVG but usefulness in certain applications. Accept exploratory visual feasibility; hybrid candidate default within pixel art, matrix useful for characters, SVG remains primary where appropriate. No controlled method superiority, animation or performance established. Proposed NG-B02 layered variations and resolution comparison pending approval.
+
+## NG-B02 approved
+[Resolution and layer comparison](layers.html): four subjects, 24/32/48/64 native pixels, shared normalized geometry with resolution-specific detail, same CSS display size within each row, 48px game-size cap. Three configurations per subject, parameterized palettes and selected geometry/equipment changes. New 24px baseline is not identical to NG-B01. Layers are ordered drawing operations, not independent exported images or arbitrary interchangeable part system. No animation, performance or browser verification yet. Source readback verified; no production changes.
