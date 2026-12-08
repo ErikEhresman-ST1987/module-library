@@ -120,3 +120,6 @@ Human accepted R06a–d and approved R06e consolidation. [Modular environment pr
 
 ## NG-A01 approved — 2026-12-08
 Human approved NG-A research. First bounded slice NG-A01a implements matched ordinary and structured water processor baselines at graphics/research/ng-a/index.html; [record](research/ng-a/README.md). Source readback verified; operator appearance pending. A2/A3 reference-driven variants not yet implemented. No production changes.
+
+## NG-A01f closure — 2026-12-08
+Human accepted NG-A01a–e and approved consolidation. [Reference-informed SVG protocol](components/reference-informed-svg.md), [evidence](research/ng-a/README.md). A3 preferred after tank overlap correction; C preferred across three categories. Direct photograph inspection demonstrated for water processor; cross-category references text-informed. No measured performance, effort or production integration claim. All listed bounded research programs R01–R06, NG-A and NG-B now closed at accepted reference level; future research requires a new justified scope.
