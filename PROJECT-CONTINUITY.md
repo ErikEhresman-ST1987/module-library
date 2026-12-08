@@ -115,3 +115,5 @@ Human approved consolidation. Canonical graphics/components/articulated-motion.m
 NG-B01 programmatic pixel art: operator preferred farmer A, chicken/spacecraft/building C; lower definition than SVG but useful in certain applications. Exploratory visual feasibility accepted. NG-B02 layered variations and resolution comparison proposed, pending approval.
 
 NG-B02 visual comparison accepted 2026-12-07: Chrome screenshots confirm live rendering, size switching and selected nondefault configurations. Operator reports largest gain 32→48, 64 best with modest additional gain. Recommend 48px candidate default, 64 optional. Exhaustive configurations and performance unverified. NG-B03 animation pending approval.
+
+NG-B03 accepted 2026-12-07: 7/7 operator checks passed; 48/64 visually similar, 12 fps preferred, 12/24 similar, 8 noticeably inferior. Recommend 48px/12fps candidate default; NG-B04 integrated scene and benchmark pending approval. No performance or production claim.
