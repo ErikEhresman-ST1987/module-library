@@ -108,3 +108,6 @@ R05c accepted 2026-12-07: Chrome screenshot, 50 assets per condition, all four m
 R05d benchmark verified 2026-12-07: six conditions at C nominal 12/24 fps, 300 intervals each, median/p95 17 ms throughout; pause/resume passed. Three-way visual preference pending. Runtime sampled poses only, not standalone sprite playback. R05e pending approval.
 
 R05d final preference: operator liked B and C equally and perceived no visual difference. Recommend B default for simpler construction, C optional. R05d accepted; R05e consolidation pending approval.
+
+## R05e closure — 2026-12-07
+Human approved consolidation. Canonical graphics/components/articulated-motion.md created; graphics routing, component index, roadmap, root index and research record updated. R05 complete at accepted isolated-reference scope. B default, A/C alternatives; no independent sprite-sheet or production verification. Next candidate NG-B programmatic pixel art, pending separate approval. No game code changes.
