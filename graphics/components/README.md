@@ -35,3 +35,6 @@ Future categories: materials, lighting, effects, articulated motion, geometry, t
 
 ## NG-B programmatic pixel art
 [Programmatic pixel art construction protocol](programmatic-pixel-art.md) — accepted isolated matrices, layered variations, independent cached frames and integrated scene benchmark. Optional retro aesthetic; target verification required.
+
+## R06 modular environments
+[Modular environment construction protocol](modular-environments.md) — accepted hybrid terrain, seeded landscapes and atmospheric interiors, bounded integrated benchmark. Adaptable sources, not standalone engine; target verification required.
