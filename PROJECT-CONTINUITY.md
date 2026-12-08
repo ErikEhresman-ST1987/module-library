@@ -104,3 +104,5 @@ R05b advanced articulation operator verification: 8/8 passed 2026-12-06. No expl
 R05b supplemental feedback: user preferred advanced articulation for smoother perceived motion and visual interest; noted advanced door manual operation. Preserve command-driven and automatic options. R05c remains pending approval.
 
 R05c accepted 2026-12-07: Chrome screenshot, 50 assets per condition, all four median/p95 17 ms, 1,201 intervals total; operator confirmed stop/resume. Advanced preferred visually with no measured frame-interval penalty in isolated workload. R05d frame-based comparison pending approval.
+
+R05d benchmark verified 2026-12-07: six conditions at C nominal 12/24 fps, 300 intervals each, median/p95 17 ms throughout; pause/resume passed. Three-way visual preference pending. Runtime sampled poses only, not standalone sprite playback. R05e pending approval.
