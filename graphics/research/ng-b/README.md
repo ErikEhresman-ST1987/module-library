@@ -9,3 +9,6 @@ Preferences: farmer A matrix; chicken, spacecraft and farm building C hybrid. Op
 
 ## NG-B02 operator verification — 2026-12-07
 Two Chrome screenshots confirm deployment, rendering all four subjects at four resolutions, inspection/game-size switching, and nondefault farmer, spacecraft and building configurations. Chicken shown at default; exhaustive configuration checks not established. Operator reports biggest visual improvement from 32 to 48, 64 best but smaller gain than expected. Recommend 48px default candidate, 64 for detail, 24/32 for intentional low-resolution style. Resolution-specific details confound pure resolution comparison; no performance inference. NG-B02 visual comparison accepted; NG-B03 animation proposed pending approval.
+
+## NG-B03 approved
+[Independent frame animation](animation.html): 48/64 pixels, nominal 8/12/24 poses per second, four subjects, selectable actions, cached independent canvas frames generated on action selection, no live SVG sources. Run plays same gait 1.6× faster (actual cadence higher than label); idle static; maneuver uses side thruster indication, not ship rotation; door cycles rather than command-driven state. Pause, size toggle, initial system reduced-motion pause. Fixed configurations; no export or benchmark. Source readback verified, browser and operator verification pending. No production changes.
