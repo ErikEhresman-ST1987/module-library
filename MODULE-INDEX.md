@@ -128,3 +128,6 @@ For intentional retro sprites, configurable pixel assets and independent cached 
 
 ## Modular environments
 For connected terrain, deterministic landscapes, buildings, spacecraft, stations and mines with atmospheric lighting and effects, use [modular environment construction](graphics/components/modular-environments.md). Accepted isolated R06 research; target integration required.
+
+## Reference-informed native SVG
+For detailed native machinery, vehicles, buildings and spacecraft, use [reference-informed SVG construction](graphics/components/reference-informed-svg.md). Accepted isolated NG-A01 research; target verification required.
