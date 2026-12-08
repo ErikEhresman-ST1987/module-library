@@ -126,3 +126,5 @@ Human approved consolidation. Canonical graphics/components/programmatic-pixel-a
 R06a partial verification 2026-12-08: screenshots confirm deployment, three styles, road/water rendering, synchronized cell selection and both sizes. Layout/grid controls and operator preference pending. Assistant recommends C; no production changes.
 
 R06a accepted 2026-12-08: remaining layout switching and grid visibility passed; operator selected C hybrid terrain. All requested operator checks accepted. R06b deterministic landscape generation pending approval. No production changes.
+
+R06b accepted 2026-12-08: 10/10 operator checks passed, all three environmental presets and visual appearance accepted, seed variation/reproduction and controls verified. Fixture limitations remain; R06c modular interiors pending approval. No production changes.
