@@ -50,3 +50,27 @@ Frame intervals are requestAnimationFrame samples, not direct GPU cost or guaran
 
 ## Improvement Record
 2026-12-07 R05e: admitted accepted isolated research and working source references; advanced continuous default, simple and discrete alternatives. No runtime extraction promoted as independently verified. Future refinements require bounded evidence and target verification.
+
+## Production extension — object-constrained independent arms (Gold & Fortune G02d)
+Use when two hands must follow a moving tool or crate and nested free rotations produce fused arms. This complements, not replaces, R05 continuous nested joints. Source: [accepted scenes.js](https://github.com/ErikEhresman-ST1987/idle-world/blob/e4e4ee7f7b9054555b45a8683705b437a1fce7bf/games/gold-and-fortune/scenes.js), blob 694c9549a1306185465b5433c2d495fda0ce0b9d. Operator accepted G02d on 2026-12-08 after device play.
+
+### Adaptable source excerpt
+The following is the actual pose/grip/chain excerpt, scoped inside employmentScene(kind). Coordinates are worker-local SVG units, positive y downward, facing right. kind is wood, fence, deliver or unload. Returns shoulder/elbow/hand arrays; far length 25 each, near 29 each. These dimensions and grips are project-specific, not universal anatomy.
+```js
+const frames=48,duration=kind==='wood'?1.3:kind==='fence'?.75:kind==='deliver'?3:1.6;
+const poses=Array.from({length:frames+1},(_,i)=>{
+ const t=i/frames,w=(1-Math.cos(t*Math.PI*2))/2;
+ if(kind==='wood'){const a=-1.8+2.0*w;return {x:24+13*w,y:7+17*w,a}}
+ if(kind==='fence')return {x:27+8*w,y:8+13*w,a:-1.3+1.2*w};
+ return {x:25+8*w,y:23-14*w,a:0};
+});
+const grip=(p,far)=>{if(kind==='wood'||kind==='fence'){if(kind==='fence'&&far)return [29,29];const d=far?15:3;return [p.x+Math.cos(p.a)*d,p.y+Math.sin(p.a)*d]}return [p.x+(far?15:-3),p.y+(far?-8:12)]};
+const chain=(p,far)=>{const s=far?[10,7]:[-10,9],h=grip(p,far),dx=h[0]-s[0],dy=h[1]-s[1],d=Math.hypot(dx,dy),l=far?25:29,m=far?25:29;if(d>l+m||d<.01)throw Error('Unreachable grip');const q=(l*l-m*m+d*d)/(2*d),z=Math.sqrt(Math.max(0,l*l-q*q)),sign=1;return [s,[s[0]+dx*q/d-dy*z/d*sign,s[1]+dy*q/d+dx*z/d*sign],h]};
+```
+Render each segment as its own stroked path; sample d values at the same 49 phases as tool translate/rotate and hand cx/cy. Use SVG animate and animateTransform with matching duration and repeatCount. Paint far arm, torso, tool, near arm in that order. Source uses rounded endpoints and contrasting sleeve colors. Fence far hand has a fixed target; carrying targets are authored offsets, not collision-derived contacts. Keep gameplay timer independent of animation. For new rigs check both triangle bounds (including unequal lengths), zero distance, continuity, elbow branch and mirrored facing; the source assumes equal segment lengths and right-facing targets. Do not blindly use sign=1 for mirrored or different actions. SMIL reduced-motion and pause behavior need explicit target handling; CSS pause alone does not stop SMIL.
+
+### Improvement record
+- G02/G02b: generic shared arm pivot, then detailed grouped two-arm assembly. Operator found arms fused in unloading/chopping; failed articulation despite improved scenery.
+- G02c: independent two-bone chains and shared grip/tool phase, far arm behind torso. Nine scene checks passed; operator accepted right arm but far elbow appeared upside down in delivery. Opposite bend signs were anatomically inappropriate for this pose.
+- G02d: both branches use +1 in this right-facing coordinate system. Nine scene comparisons passed, five non-job scenes identical and only far-arm paths changed in four job scenes. Operator reported all looks good and approved. Verified in source project, not standalone browser module.
+- Consolidation: 392 sampled chain length checks passed on the extracted source (four actions × 49 phases × two arms). No new browser render, continuous interpolation accuracy, exact surface contact, mirrored rig, performance, pause or reduced-motion verification. Inspect extreme and intermediate poses on target device; mathematical reachability alone is insufficient. Do not promote this excerpt as a universal animation engine.
