@@ -24,3 +24,5 @@ For intentional retro sprites and independent cached pixel animation, consult [p
 For connected terrain, seeded outdoor maps, buildings, spacecraft/station interiors and mines, consult [modular environment construction](components/modular-environments.md). Accepted isolated R06 research; use existing materials, lighting and effects selectively. Logical connectivity is not physical navigation verification.
 
 For detailed native machinery, vehicles, buildings and spacecraft, consult [reference-informed SVG construction](components/reference-informed-svg.md). Accepted NG-A01 research; use actual render inspection and verify target integration.
+
+For arms that look fused, elbows that bend backward, or hands that must follow tools, see the Gold & Fortune production extension in [articulated motion](components/articulated-motion.md). For NPCs blending into rooms and flat side-view scenes, see [characters](modular-characters.md) and [modular environments](components/modular-environments.md). Accepted project evidence; adapt and verify target.
