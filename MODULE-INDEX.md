@@ -35,6 +35,9 @@ Fast lookup for reusable parts admitted through the Module Library's Proven Valu
 | “Hard puzzles are too easy.” | [Puzzle difficulty calibration](lessons/puzzle-difficulty-calibration.md) |
 | “I want to verify a puzzle collection after an update.” | [Browser puzzle release](verification/browser-puzzle-game-release.md) |
 
+| “The character's arms look glued together, elbows bend backward, or hands don't follow the tool.” | [Independent object-constrained arms](graphics/components/articulated-motion.md) — Gold & Fortune G02d operator accepted |
+| “NPCs blend into the room, or work scenes look flat and unfinished.” | [Readable NPCs](graphics/modular-characters.md) and [side-view scene recipes](graphics/components/modular-environments.md) — Gold & Fortune production evidence |
+
 **For future contributions:** Add or refine a plain-language problem entry whenever a verified solution or lesson addresses a problem not already discoverable here. Multiple descriptions may point to the same item. Keep this table concise and link to the existing authoritative source; do not duplicate implementations or invent symptoms not supported by project experience.
 
 ## Reusable graphics components
