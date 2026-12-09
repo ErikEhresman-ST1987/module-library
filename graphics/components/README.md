@@ -41,3 +41,6 @@ Future categories: materials, lighting, effects, articulated motion, geometry, t
 
 ## NG-A reference-informed SVG
 [Reference-informed native SVG construction](reference-informed-svg.md) — accepted water processor A3 and cross-category C visual evidence; adaptable drawing sources, target verification required.
+
+## Gold & Fortune production evidence (2026-12-08)
+[Independent object-constrained arms](articulated-motion.md), [readable NPCs](../modular-characters.md), and [side-view interiors/work scenes](modular-environments.md) extend existing protocols with operator-accepted G02a–d evidence and failed-approach lessons. 392 sampled chain checks passed during consolidation; no standalone browser verification or replacement of R05/R06.
