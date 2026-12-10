@@ -180,3 +180,6 @@ Human approved consolidation. Canonical [reference-informed SVG construction](gr
 
 ## Graphics research pass 2 — 2026-12-09
 Human approved source analysis and directed low-hanging fruit first, lightweight throughout. [Pass 2 research roadmap](graphics/AI-GRAPHICS-RESEARCH-PASS-2.md) records revised order and resource gates. P2-02a materials first, separate implementation approval required. Existing accepted protocols remain authoritative; no production changes or new dependencies authorized.
+
+## P2-02a implementation — 2026-12-09
+Human approved. Static material comparison at graphics/research/p2-02/index.html; [scope and gates](graphics/research/p2-02/README.md). Source verified, visual and benchmark results pending. No production changes.
