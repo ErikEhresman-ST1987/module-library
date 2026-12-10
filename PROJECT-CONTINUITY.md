@@ -177,3 +177,6 @@ Operator supplied iPad Chrome screenshots at game and inspection sizes and expli
 
 ## NG-A01f closure — 2026-12-08
 Human approved consolidation. Canonical [reference-informed SVG construction](graphics/components/reference-informed-svg.md) admits accepted NG-A01 methods; routing updated in graphics START-HERE, component index, roadmap and root module index. No further isolated operator tests required. All listed bounded graphics research programs closed at accepted reference level. Preserve fixtures; no new runtime extraction, dependency or production changes. Future research requires justified scope and approval.
+
+## Graphics research pass 2 — 2026-12-09
+Human approved source analysis and directed low-hanging fruit first, lightweight throughout. [Pass 2 research roadmap](graphics/AI-GRAPHICS-RESEARCH-PASS-2.md) records revised order and resource gates. P2-02a materials first, separate implementation approval required. Existing accepted protocols remain authoritative; no production changes or new dependencies authorized.
