@@ -1,12 +1,13 @@
 # Troubleshooting and reusable lessons
-VERSION: 1.0
+VERSION: 1.1
+APPROVED: 2026-12-16
 AUTHORITY: [root START-HERE](../START-HERE.md), approved project Foundation and [Development Principles](../principles/app-development-principles.md).
 ## DIAGNOSE
 1. Translate user's symptom into candidate causes internally. Search [Problems We've Solved](../MODULE-INDEX.md#problems-weve-solved) and relevant specialist references before repeating attempts.
 2. Establish actual repository/branch, intended revision, last verified checkpoint, observed symptom, environment and protected data. Distinguish source, build, publication, device activation, runtime state and presentation.
 3. Inspect actual relevant source/configuration/evidence. Separate confirmed cause from hypothesis; a plausible prior fix is not proof of current cause.
 4. Choose smallest coherent correction that can be verified and recovered. Avoid unrelated refactors, data clearing, reinstalling or replacing proven architecture as first response. If confidence is inadequate, isolate uncertainty under the approved safe-success rule.
-5. Verify original symptom, relevant regressions and protected state. If failure persists, retain evidence, reassess cause rather than repeating the same attempt. Report blockers and untested paths.
+5. Verify original symptom, relevant regressions and protected state. If a correction fails, retain evidence and reassess the cause. Do not make another speculative correction without new diagnostic evidence. If the cause cannot be established, isolate the failure, introduce appropriate diagnostics, or disclose the blocker. Report blockers and untested paths.
 ## KNOWN_ROUTES
 | Symptom | Retrieve |
 |---|---|
