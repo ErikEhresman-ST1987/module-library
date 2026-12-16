@@ -1,7 +1,7 @@
 # App Development Principles and Methods
-VERSION: 3.2
-SOURCE: App Development Principles v3.0 (2026-10-23); approved ML02 authority and ML03 lifecycle.
-STATUS: APPROVED — 2026-12-03.
+VERSION: 3.3
+SOURCE: App Development Principles v3.0 (2026-10-23); approved ML02 authority and ML03 lifecycle; [Space Enterprise development lesson](../lessons/purpose-driven-development.md) and operator-approved refinements.
+STATUS: APPROVED — 2026-12-16 (purpose-driven development refinements).
 LIFECYCLE: [AI Project Planning Instructions](../planning/ai-project-planning-instructions.md)
 LIBRARY_OPERATIONS: [START-HERE](../START-HERE.md)
 
@@ -30,13 +30,15 @@ Begin **inside the Goal Box** with the experience: what someone actually does, h
 
 Then state the purpose, intended mature experience, core workflow/gameplay loop, known destination capabilities, relevant scale and environments, boundaries/non-goals, and intentionally open questions. Depth follows uncertainty: a simple utility may need a paragraph; an unfamiliar game may require substantial exploration. Do not make the Goal Box a feature backlog or pretend all experiential questions can be answered before play/use. The human approves the direction before the Foundation; later evidence can justify an explicit update. For a new project, ask only consequential experience questions; for an existing project, use its approved Goal Box rather than reopening discovery without cause.
 
+**Research-informed direction:** When the intended experience is unfamiliar or evidence warrants a significant direction change, investigate relevant proven design approaches and comparable products. Prioritize concepts by their contribution to the approved experience and constraints. Use research as inspiration and evidence for hypotheses, not permission to copy content or add features indiscriminately. Skip separate research when the needed knowledge is established.
+
 ## 3. Foundation: design for the known destination, not hypothetical futures
 Choose technology for the intended mature experience, target devices, likely scale, and development needs; do not force an inadequate tool to fail first. Identify the actual owners of state, transitions, persistence, lifecycle, rendering, interaction, assets, and delivery **only where applicable**. Keep one authoritative source of truth for consequential state. Typical flow: user intent → owner validates → state changes → persistence as needed → presentation.
 
 Use separate concerns where that makes the system easier to understand and change; avoid giant mixed-purpose files, needless tiny wrappers, speculative managers, and framework-by-default thinking. Define seams for **known** future pressure. Inspect current code and recovery points before modifying an existing project. Stop architecture planning when a meaningful next result can be built, checked, and recovered safely.
 
 ## 4. Choose meaningful increments, sized by uncertainty
-Select the **smallest complete, useful, evaluable result** that advances the intended experience or proves an important assumption. First define what makes the result meaningful; then bound it enough to diagnose and verify. Do not split a complete interaction into technical fragments simply because it crosses files or systems.
+Select the **smallest complete, useful, evaluable result** that advances the intended experience or proves an important assumption. First define what makes the result meaningful; then bound it enough to diagnose and verify. Do not split a complete interaction into technical fragments simply because it crosses files or systems. Each player- or operator-facing increment must have a distinct experiential purpose and answer a meaningful evaluation question; feature completion alone is insufficient. Combine complementary capabilities when separate increments would not yield useful independent evidence or progress. Internal proof, diagnostics and implementation subdivisions are useful when they reduce risk, but do not require separate operator approval or releases within authorized scope.
 
 - **High uncertainty, novel mechanics, risky persistence, fragile coupling:** prove a coherent instance or isolated assumption first.
 - **Known, stabilized patterns with clear verification:** combine related work into a larger coherent increment when that makes progress faster and remains diagnosable.
@@ -46,11 +48,14 @@ SMI (proving an uncertain pattern) and SSI (scaling a proven pattern) are descri
 
 Before an increment, re-ground in the approved direction, inspect the actual repository/branch and last verified checkpoint, identify the current weakness or missing experience, consult the Module Library by **problem**, and state the proposed result, affected behavior/data, relevant checks, exclusions, and stop condition. Do not turn this into a new document for every trivial change.
 
+**Conditional roadmaps:** When a broader sequence helps, map a small number of complete purposeful outcomes with acceptance questions, dependencies and conditional later scope. Do not create a roadmap for a simple change or treat a roadmap as a mandatory backlog. Reassess subsequent increments using real feedback; stop when the intended experience is sufficient, combine redundant steps or change direction explicitly when justified.
+
 ## 5. Protect data, proven behavior, and recovery
 - Keep authoritative data separate from transient UI, animation, caches, and renderer objects. Centralize durable save/load/validation; keep data schema version distinct from app release and service-worker cache versions.
 - Read → validate → migrate when needed → validate → activate. Reject unknown or corrupt data safely; never silently erase important user data. Preserve the last good state on failure. Choose localStorage or IndexedDB by real requirements.
 - Provide portable versioned JSON backup/restore when meaningful data warrants it. Validate before replacing; warn and confirm destructive replacement. Verify save/reload and representative old-data compatibility before release changes.
 - Keep static asset/offline updates independent of user data. Never clear private data merely to fix a cache. Protect secrets, handle untrusted input safely, minimize permissions, and avoid silent failure handlers.
+- **Selective evolution:** When real use reveals a weakness, distinguish what works from what does not. Preserve accepted behavior, interface, assets and data; address the underlying friction or missing experience rather than redesigning successful areas by default. Revisit approved directions only when evidence justifies it.
 - Preserve a recoverable checkpoint before consequential changes. Refactor or delete code only with evidence of ownership, references, and regression safety. Do not change durable data formats or canonical approved assets as incidental cleanup.
 
 ## 6. Design for the actual operator or player
