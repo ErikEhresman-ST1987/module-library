@@ -32,3 +32,6 @@ Evidence: [R01](../research/r01/README.md), [R02](../research/r02/README.md), [R
 
 ## Improvement record
 Human-approved consolidation (called R05 in conversation, distinct from roadmap R05 articulated motion). Preserve existing working fixtures rather than duplicate source into an untested module. No new dependencies, game changes or governing changes. Next research: articulated motion only after separate approval.
+
+## Combining independent scene activity
+Use [ambient activity composition](motion-primitives.md#ambient-activity-composition--approved-guidance-target-evidence-pending) for continuous, intermittent, event-driven and environmental motion. Preserve the R03 effect vocabulary and R04 layered composition; vary timing only where useful, keep anchors stable, suspend inactive presentation, and verify actual scene load and state. The combined recipe is approved guidance, not new runtime evidence or a replacement for existing accepted fixtures.

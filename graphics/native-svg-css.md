@@ -141,3 +141,27 @@ Compare matched original/enhanced scenes at actual game size with representative
 - Result: **Verified** visual production value and isolated phone benchmark; **Partially verified** production integration overall.
 - Limits: no separate iPad, battery, GPU or sustained production benchmark; production persistence/offline and full motion checklist not separately confirmed. Exact rendering mechanism not profiled. Verify adaptation locally.
 - Sources: [G01 production snapshot](https://github.com/ErikEhresman-ST1987/idle-world/tree/054f6c34d1e1b6b803b3569727491697fd013e92/games/space-enterprise), [research evidence](AI-ENVIRONMENTAL-GRAPHICS-RESEARCH.md). Research history is evidence, not competing operational instructions.
+
+## Renderer selection and practical complexity — approved guidance
+Select by actual experience, integration effort and representative workload, not a universal SVG node cutoff. CSS is a styling/animation system and SVG is a retained vector scene representation; they work together. Canvas is an immediate-mode pixel surface that normally needs explicit redraw, hit testing and scaling decisions. Retain semantic HTML controls independently of visual rendering.
+
+| Need | First candidate | When to reconsider |
+|---|---|---|
+| Gradients, simple scenery, opacity/position effects | CSS | If geometry or layering needs SVG or cached illustration |
+| Buildings, machinery, characters, maps and interactive objects | SVG + CSS + HTML | If representative active rendering/interaction fails after simplifying local effects |
+| Detailed static illustration | Existing cached raster or SVG | If quality, asset size, resolution or cache cost is unacceptable |
+| Dense, frequently redrawn particles or pixel effects | Existing Canvas capability, conditionally | Only if matched comparison establishes useful benefit over native or cached alternatives |
+| Mixed scene | Static CSS/raster scenery, SVG objects, semantic controls; optional localized Canvas | No renderer migration solely because of object count |
+
+Assess visible and mounted object counts, DOM descendants/path complexity, independently moving groups, repaint area, overlap, alpha blending, filter bounds, pixel density, source/transfer bytes, initialization and state-update work. Prefer stable geometry, local transforms/opacity, reusable/cached assets, bounded filters and removal/suspension of inactive content. Transform/opacity is a first choice, not a guarantee of compositor-only execution. Avoid blanket layer promotion or `will-change`; profile any use. Canvas backing pixels scale with device pixel ratio squared for fixed CSS area; size/cap resolution and caches according to visible quality and measured cost. Preserve touch, accessibility, offline requirements and existing gameplay/save behavior.
+
+### Representative complexity check
+Use the existing G01/R05 methodology as a starting point. Define the expected game workload and acceptance criteria before testing. Candidate screening levels: 5, 20, 50, 100 independent animated objects (small, typical, busy, stress); adjust to the actual project and record static versus active objects and descendants separately. These are not device capacities, required tiers or universal limits. A complex rig is not equivalent to one circle or one portrait.
+
+Compare the strongest existing native baseline with a matched candidate: same seed, art quality, visible area, pixel density, actor count/actions, transparency and state. Warm up, repeat in balanced order (e.g. A/B/B/A), cover complete activity cycles and test sustained representative interaction. Record device, OS/browser/version, viewport, DPR, refresh/power mode, reduced motion, visible/mounted counts, sample count, initialization/update times, median/p95/max rAF intervals and responsiveness. Flag hidden-tab runs; check actual rendered appearance and interaction separately. Compare against static/idle baseline and agreed device-relative cadence and interaction criteria; account for refresh-rate and low-power changes. Test iPhone and iPad Safari, orientation and lifecycle as applicable; desktop or browser-engine results are screening evidence only. Source size, frame callbacks and DOM counts are not memory, GPU, displayed FPS or battery measurements. Use inspector traces or direct resource measurements if making those claims.
+
+If native passes with sufficient headroom and visual quality, stop. If it fails, first simplify motion/filter/overdraw, cache static work or lower excessive effect counts. Consider a small, isolated Canvas effect only if a concrete shortfall remains and a comparable test demonstrates enough gain to offset redraw, interaction, resolution, fallback and maintenance complexity. No mandatory new engine or automatic backend switch.
+
+Evidence: [2026 cross-device study, 2018 tree visualization and MotionMark](AI-GRAPHICS-RESEARCH-PASS-2.md#approved-graphics-documentation-refinements-2026-12-18). Their workload-specific results motivate measurement, not portable thresholds. Existing G01 isolated phone and R05 mixed-asset benchmarks remain unchanged; none establishes a CSS/SVG/Canvas crossover for our games.
+
+Improvement Record (2026-12-18): friction — no concise renderer comparison or workload-selection procedure. Change — decision and screening guidance; no runtime change. Evidence — reopened published research and existing library benchmarks. Result — documentation refinement; new workload limits **Not yet verified**. Limits — no matched renderer experiment or fresh Safari device measurement.
