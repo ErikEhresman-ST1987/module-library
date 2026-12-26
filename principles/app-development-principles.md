@@ -1,5 +1,5 @@
 # App Development Principles and Methods
-VERSION: 3.4
+VERSION: 3.5
 SOURCE: App Development Principles v3.0 (2026-10-23); approved ML02 authority and ML03 lifecycle; [Space Enterprise development lesson](../lessons/purpose-driven-development.md) and operator-approved refinements.
 STATUS: APPROVED — 2026-12-22 (reasoning-efficient execution and escalation; preserves December 16 purpose-driven refinements).
 LIFECYCLE: [AI Project Planning Instructions](../planning/ai-project-planning-instructions.md)
@@ -62,6 +62,8 @@ Apply this decision framework to each approved increment or substantive task. Mo
 6. **Uncompromised quality:** Apply the existing safe-success judgment, approved scope, recovery, persistence, regression, deployment and real-use verification requirements regardless of reasoning level. Never omit a necessary check, accept an unsafe partial state, or proceed on unsupported assumptions to avoid escalation. If a required check cannot be performed, disclose it and preserve its pending status.
 
 Decision flow: approved outcome → assess safe and complete execution at current level → execute if sufficient; otherwise classify the constraint → decompose manageable volume and reassess, or explain the unresolved reasoning/risk/capability blocker and seek the necessary approval or action → complete and verify the original outcome. Notify the user at every meaningful transition. These are judgment criteria, not rigid model thresholds or new project gates.
+
+**Operational evidence:** [Instant execution case study — Crown & County](../lessons/instant-execution-case-study.md). Treat internal checkpoints as execution units, not new approvals. A meaningful step should deliver actual evidence or a changed artifact; do not stop merely after restating a plan when execution remains available. Check tool discovery (including exact case-sensitive names) and alternative execution environments before declaring a capability blocker. For releases, include lifecycle/version checks alongside domain tests; see §7 and the applicable verification recipe. User-reported acceptance does not retroactively prove unrun checks.
 
 ## 5. Protect data, proven behavior, and recovery
 - Keep authoritative data separate from transient UI, animation, caches, and renderer objects. Centralize durable save/load/validation; keep data schema version distinct from app release and service-worker cache versions.

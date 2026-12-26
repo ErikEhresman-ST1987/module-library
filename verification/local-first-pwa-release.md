@@ -12,11 +12,15 @@ Use only the checks relevant to the host project.
 - If an app-shell file changed, advance the cache version according to the project's release policy.
 - Preserve the application's data/storage namespace unless an intentional data migration requires otherwise.
 
+- For version-aware updates, verify the runtime version constant, network release manifest, service-worker build/cache identifier, visible version labels, versioned import/asset URLs and precache keys agree with the intended release. Prefer an automated consistency assertion; include transitive runtime imports, not just visibly changed files.
+- Ensure automatic reload is bounded across page reloads (for example a session-scoped attempt marker per target version), with a usable manual fallback if a mismatch persists. Do not clear durable user data to fix shell updates.
+
 ## Online deployment check
 
 - Open/reload the deployed application while online.
 - Confirm the intended new version is actually being served.
 - Confirm existing saved data loads and normalizes/migrates correctly.
+- Observe startup and update activation long enough to detect repeated reloads, flickering or disappearing controls. Exercise a real navigation/touch action after activation. For version-aware updates, check repeated upgrades and a persistent mismatch/manual fallback where feasible; report pending paths explicitly.
 - Exercise the changed behavior and one or two nearby unaffected behaviors.
 
 ## Persistence check
