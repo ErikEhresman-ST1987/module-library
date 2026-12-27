@@ -1,5 +1,5 @@
 # E01b — Incremental Interface Evolution
-Status: implemented, local model and desktop Chrome checks passed; deployed, device/experiential evaluation pending. Research fixture only, not admitted code or governing principles.
+Status: implemented, local model and desktop Chrome checks passed; deployed; operator comparison completed (exact device/orientation coverage unspecified). Research fixture only, not admitted code or governing principles.
 
 [Open fixture](https://erikehresman-st1987.github.io/module-library/research/ui-lab/e01b/) · [UI research record](../../UI-DESIGN-RESEARCH.md) · [E01 identity experiment](../README.md)
 

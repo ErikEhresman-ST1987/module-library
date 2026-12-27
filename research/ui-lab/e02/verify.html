@@ -1,0 +1,36 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>E02 bounded browser verification</title><style>body{font:16px system-ui;margin:12px;color:#163333}iframe{border:1px solid;display:block;max-width:none}pre{white-space:pre-wrap}button{font:inherit;padding:10px}#frame-wrap{overflow:auto}</style></head><body><a href="./">Back to E02</a><h1>E02 browser verification</h1><p>Runs the actual fixture in same-origin CSS viewports. Synthetic verification storage is separate from the normal trial. These are not real devices.</p><button id="run">Run bounded checks</button><pre id="result" role="status"></pre><div id="frame-wrap"></div><script>
+"use strict";
+const out=document.getElementById("result"),wrap=document.getElementById("frame-wrap"),key="module-library.ui-r08.e02.v1.verification";
+let count=0;
+function check(ok,label){count++;if(!ok)throw Error(label);out.textContent+="PASS "+label+"\n";}
+async function frame(w,h){wrap.replaceChildren();const f=document.createElement("iframe");f.title="E02 "+w+" by "+h;f.width=w;f.height=h;const ready=new Promise(r=>f.onload=r);f.src="index.html?verification=1";wrap.append(f);await ready;return f;}
+function setup(f){const d=f.contentDocument, win=f.contentWindow, q=s=>d.querySelector(s),click=s=>q(s).click(),type=(s,value)=>{q(s).value=value;q(s).dispatchEvent(new win.Event(s==="#priority"?"change":"input",{bubbles:true}));};return {d,win,q,click,type};}
+function noOverflow(d){return d.documentElement.scrollWidth<=d.documentElement.clientWidth+1;}
+document.getElementById("run").onclick=async function(){this.disabled=true;count=0;out.textContent="";try{
+for(const [w,h] of [[1024,768],[768,1024],[375,667],[320,568]]){
+localStorage.removeItem(key);let f=await frame(w,h),{d,win,q,click,type}=setup(f);const tag=w+"×"+h;
+check(win.innerWidth===w&&win.innerHeight===h,tag+" viewport");
+check(noOverflow(d),tag+" conventional overview no horizontal overflow");
+const columns=()=>win.getComputedStyle(q(".composition")).gridTemplateColumns.split(" ").length;
+check(columns()===(w>=850?2:1),tag+" conventional split/stack");
+const mapHeight=q(".map").getBoundingClientRect().height;
+click('[aria-label^="Dock,"]');check(q("#detail-title").textContent==="Dock",tag+" conventional location selection");
+type("#priority","Immediate");type("#notes","Check mooring before departure");check(q("#draft-status").textContent.includes("Unsaved"),tag+" draft shown");
+click('[value="adaptive"]');check(q("#notes").value==="Check mooring before departure"&&q("#priority").value==="Immediate",tag+" mode switch preserves draft");
+check(q("#workspace").dataset.activity==="work"&&noOverflow(d),tag+" adaptive work no horizontal overflow");
+check(w>=850?columns()===2&&q(".inspector").getBoundingClientRect().width>q(".map-region").getBoundingClientRect().width:q(".map").getBoundingClientRect().height<mapHeight,tag+" work space reprioritized");
+for(const b of d.querySelectorAll(".marker"))check(b.getBoundingClientRect().height>=44&&b.getBoundingClientRect().width>=44,tag+" "+b.textContent+" touch target");
+click("#map-action");check(win.getComputedStyle(q(".terrain")).display!=="none",tag+" full spatial map restored");
+click('[aria-label^="Intake,"]');type("#notes","Second location");click('[aria-label^="Dock,"]');check(q("#notes").value==="Check mooring before departure",tag+" per-location draft retained");
+f.width=w===1024?768:1024;f.height=w===1024?1024:768;await new Promise(r=>setTimeout(r,100));check(q("#notes").value==="Check mooring before departure"&&noOverflow(d),tag+" live resize preserves draft and layout");
+f.width=w;f.height=h;await new Promise(r=>setTimeout(r,100));
+const ready=new Promise(r=>f.onload=r);f.contentWindow.location.reload();await ready;({d,win,q,click,type}=setup(f));
+check(q("#notes").value==="Check mooring before departure"&&q("#workspace").dataset.mode==="adaptive",tag+" reload preserves draft and mode");
+click(".primary");check(q("#progress").textContent==="1 / 6",tag+" save plan");type("#notes","Temporary");click("#discard");check(q("#notes").value==="Check mooring before departure",tag+" discard restores saved plan");
+click('[value="conventional"]');check(q("#progress").textContent==="1 / 6"&&q("#notes").value==="Check mooring before departure",tag+" saved plan shared");
+check(q("#select-count").textContent==="3"&&q("#view-count").textContent==="1",tag+" explicit navigation counts");
+}
+out.textContent+="\n"+count+" browser checks passed.";
+}catch(e){out.textContent+="\nFAIL: "+e.message;}finally{localStorage.removeItem(key);this.disabled=false;}
+};
+</script></body></html>
