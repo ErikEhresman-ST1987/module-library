@@ -1,5 +1,5 @@
 # UI Research Laboratory — R08 E01
-Status: Experimental reference; implemented, model tests and live desktop Chrome checks passed, real-device/experiential acceptance pending. Not admitted as a reusable production module.
+Status: Experimental reference; implemented, model tests and live desktop Chrome checks passed, operator functional and experiential feedback recorded (exact device/orientation unspecified). Not admitted as a reusable production module.
 
 [Open E01](https://erikehresman-st1987.github.io/module-library/research/ui-lab/) · [Research Center](https://erikehresman-st1987.github.io/module-library/research/) · [UI research authority](../UI-DESIGN-RESEARCH.md) (working record, not governing standards).
 
@@ -28,5 +28,8 @@ Status: Experimental reference; implemented, model tests and live desktop Chrome
 4. Compare portrait/landscape and iPhone Safari if convenient: labels, scroll, no clipping, comfortable control spacing, state unchanged. Check whether status is clear without relying on color.
 5. Report which identity is most appropriate, which is easiest to operate, whether they feel genuinely distinct, and any frustrating elements. There is no expected preferred answer.
 
+## Operator evaluation
+Operator reports UI and router functions worked correctly; all three identities felt distinct. Historical and precision identities enjoyable and easier to read; minimal initially less intuitive. Exact device/orientation checks not specified; no universal superiority claim. See the [working research record](../UI-DESIGN-RESEARCH.md#e01-operator-evaluation-and-approved-lifecycle-extension-2026-12-27).
+
 ## Continuation
-Retain this fixture intact. E02 adaptive composition; E03 direct graphical versus abstract interaction; E04 lightweight hybrid construction and offline testing; E05 fresh-AI identity continuity. Include existing-app modernization and creative-workbench comparisons before R09 consolidation; no production app alteration without distinct authorization. Change research conclusions based on evidence, not merely implementation.
+Retain this fixture intact. [E01b incremental evolution](e01b/README.md) precedes E02. E02 adaptive composition; E03 direct graphical versus abstract interaction; E04 lightweight hybrid construction and offline testing; E05 fresh-AI identity continuity. Include existing-app modernization and creative-workbench comparisons before R09 consolidation; no production app alteration without distinct authorization. Change research conclusions based on evidence, not merely implementation.
