@@ -118,3 +118,5 @@ Keep documentation proportional to the module. The library should reduce work, n
 ## Navigation
 
 Use [START-HERE](START-HERE.md) for operating instructions, [Module Index](MODULE-INDEX.md) for discovery, and [Project Continuity](PROJECT-CONTINUITY.md) for current library development status.
+
+Browser navigation: [Module Library home](https://erikehresman-st1987.github.io/module-library/) · [Research Center](https://erikehresman-st1987.github.io/module-library/research/) · [Research routing](research/README.md).
