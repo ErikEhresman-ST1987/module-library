@@ -1,6 +1,6 @@
 # UI Design Research — working record
 
-Status: R01 operator accepted 2026-12-27; research, not governing standards or verified production modules. Final documentation structure deferred. No automatic retrofit of existing apps.
+Status: R01–R02 operator accepted 2026-12-27; research, not governing standards or verified production modules. Final documentation structure deferred. No automatic retrofit of existing apps.
 
 ## Purpose
 Develop our own principle-driven UI methodology and reusable foundations, informed but not dictated by external standards. Reuse engineering while individualizing experience. Three levels: universal foundation, application-family foundation, individual application identity. Favor lightweight, adaptable, touch-friendly implementation and real-device evaluation. Avoid rigid command lists and generic AI aesthetics.
@@ -22,4 +22,20 @@ Provisional Purpose-Driven Interface Composition (PDIC): purpose → attention �
 ## Evidence and limits
 Operator accepted all R01 principles and direction. Illustrative chat mockups explored planner hierarchy, six layout patterns, typography, palette switching, SVG materials and density. Not standalone Safari-tested, accessibility-audited or production-verified. References for further research: https://www.nngroup.com/articles/principles-visual-design/ ; https://www.nngroup.com/articles/ten-usability-heuristics/ ; https://developer.apple.com/design/human-interface-guidelines/ ; https://www.w3.org/TR/WCAG22/ . Distinguish external research, our synthesis, isolated experiments and verified project results.
 
-Next: R02 interaction and navigation. Preserve approved findings here as research progresses; decide final specialist documentation and governing changes at R09 with operator approval.
+Next: R03 utilities and productivity. Preserve approved findings here as research progresses; decide final specialist documentation and governing changes at R09 with operator approval.
+
+## R02 — accepted candidate principles
+- Object-Centered Interaction: directly manipulate the subject when practical; separate commands when precision, discoverability or accessibility benefits.
+- Activity-Shaped Navigation: select navigation according to relationships among activities and objects, not code structure. Patterns: parallel tabs, sidebar, hierarchy, hub/spoke, spatial, contextual, sequential.
+- Context Preservation: retain location, selection, surrounding information and unfinished work when acting.
+- Situational Relevance: prioritize available actions according to state; distinguish primary, alternative, conditional, unavailable and consequential actions without removing meaningful choice.
+- Proportional Feedback: intrinsic change, local acknowledgment, attention signal, protective interruption; match intensity to significance.
+- Forgiving Interaction: prefer recoverable routine actions over unnecessary confirmation; protect irreversible actions; distinguish accidental UI errors from intentional gameplay consequences.
+- Relevant Visibility: keep essential and frequent information/actions visible; disclose secondary complexity without concealment or needless navigation.
+- Preserve Meaningful Effort: remove obstruction, not the meaningful work, creativity, discovery or gameplay itself.
+- Physical Interaction Awareness: touch-first where appropriate; consider target spacing, reach, occlusion, orientation, gesture conflicts, discoverability and alternatives to hover.
+
+R02 operator accepted 2026-12-27. Illustrative experiments: direct crop interaction, county context inspector, state-aware flight controls, undo and expandable production details. Not independently device-tested or accessibility-audited. Candidate component families: navigation shells, context inspectors, state-aware actions, feedback, recovery, expandable details, touch controls. No commitment to implement all.
+
+## Consolidation and modernization — approved direction
+The final foundation must serve both new development and selective modernization of existing applications. Consolidate overlapping principles continuously into coherent judgment-oriented guidance, not an accumulating mandatory checklist. Preserve practical examples and implementation recipes separately where useful. For existing apps, understand the approved experience and actual workflow, inspect existing interface and code, identify friction and visual weaknesses, preserve accepted behavior/data and recovery checkpoints, propose bounded changes, verify regressions and real-device experience. Do not automatically retrofit or rewrite apps. Modernization requires project-specific authorization. R08 should include a comparative existing-app modernization experiment as well as new-design experiments; final documentation should support both routes. Distinguish research acceptance from verified production evidence.
