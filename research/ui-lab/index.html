@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>UI Research Laboratory · E01</title><link rel="stylesheet" href="lab.css"><script defer src="model.js"></script><script defer src="lab.js"></script></head>
+<body>
+<header class="lab-header">
+  <nav aria-label="Research navigation"><a href="../index.html">← Research Center</a><a href="https://github.com/ErikEhresman-ST1987/module-library/blob/main/research/UI-DESIGN-RESEARCH.md">Research record</a></nav>
+  <h1>UI Research Laboratory</h1>
+  <p>E01 · Identity independence <span class="version">v0.1</span></p>
+  <fieldset class="identity-picker"><legend>Compare an identity</legend>
+    <div class="choices"><label><input type="radio" name="identity" value="historical" checked>Historical craft</label><label><input type="radio" name="identity" value="precision">Precision instrument</label><label><input type="radio" name="identity" value="minimal">Minimal functional</label></div>
+  </fieldset>
+  <p class="experiment-note">Same task, controls, allocation and undo history in every identity. Try a change, then switch.</p>
+</header>
+<main id="workspace" data-identity="historical">
+  <div class="workspace-inner">
+    <header class="task-header"><div><p class="task-kicker" id="kicker">Supply ledger</p><h2>Resource allocation</h2><p id="subtitle">Divide 100 supply units among four activities.</p></div><div class="total"><span>Total supply</span><strong>100</strong><span>units</span></div></header>
+    <section class="summary" aria-label="Supply summary">
+      <div class="remaining"><span>Unassigned</span><strong id="remaining">30</strong><span>units</span></div>
+      <div class="allocation-overview"><div class="overview-label"><span>Assigned</span><strong><span id="assigned">70</span> / 100</strong></div><div class="meter" aria-hidden="true"><div id="meter-fill"></div></div><p id="availability">30 units available to assign.</p></div>
+    </section>
+    <section class="allocations" aria-labelledby="allocations-title">
+      <h3 id="allocations-title">Allocate supplies</h3>
+      <div id="allocation-list" class="allocation-list"></div>
+    </section>
+    <footer class="task-footer"><div class="actions"><button type="button" id="undo" disabled>Undo last change</button><button type="button" id="reset" disabled>Reset allocation</button></div><p id="feedback" role="status" aria-live="polite" aria-atomic="true">Ready to allocate.</p></footer>
+  </div>
+</main>
+<footer class="lab-footer">
+  <p id="storage-status">Allocation is stored on this device when local storage is available. No shared or production data.</p>
+  <details><summary>What to evaluate</summary><ol><li>Assign 5 units to Water. Switch identities; Water and remaining supply should stay the same.</li><li>Continue until unassigned is zero. Adding is unavailable; removing units makes adding possible again.</li><li>Undo, reset, then undo the reset. Check that the previous allocation returns.</li><li>Rotate your iPad or try iPhone. Check label clarity, controls, scrolling and focus. Reload and check allocation and identity.</li></ol><p>Which identity feels best suited to this activity? Which is easiest to read or operate? What causes hesitation? Visual preference is not functional proof.</p></details>
+  <a href="https://github.com/ErikEhresman-ST1987/module-library/blob/main/research/ui-lab/README.md">Experiment method and evidence</a>
+</footer>
+<noscript><p>This experiment requires JavaScript for the allocation controls.</p></noscript>
+</body></html>

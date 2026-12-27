@@ -2,7 +2,7 @@
 
 The browser [portal](https://erikehresman-st1987.github.io/module-library/) and [research index](https://erikehresman-st1987.github.io/module-library/research/) link retained fixtures without moving them. Canonical AI entry remains [START-HERE](../START-HERE.md); admitted parts remain in [MODULE-INDEX](../MODULE-INDEX.md). Research inclusion does not imply admission.
 
-- [UI design working record](UI-DESIGN-RESEARCH.md): R01–R07 operator-approved candidates; R08 lab construction approved; R09 authoritative consolidation deferred.
+- [UI design working record](UI-DESIGN-RESEARCH.md): R01–R07 operator-approved candidates; R08 E01 implemented, model-tested; browser/device and experience evidence separate; R09 authoritative consolidation deferred.
 - [Graphics research roadmap](../graphics/AI-GRAPHICS-RESEARCH-ROADMAP.md), [native graphics](../graphics/AI-NATIVE-GRAPHICS-RESEARCH.md), [environmental graphics](../graphics/AI-ENVIRONMENTAL-GRAPHICS-RESEARCH.md), [pass 2](../graphics/AI-GRAPHICS-RESEARCH-PASS-2.md): historical and current research evidence; read actual experiment records.
 
 Retained isolated graphics fixtures and evidence:
@@ -17,3 +17,5 @@ Retained isolated graphics fixtures and evidence:
 - [p2-02 evidence](../graphics/research/p2-02/README.md) · [browser fixture](https://erikehresman-st1987.github.io/module-library/graphics/research/p2-02/index.html)
 
 R01–R06 and NG-A/NG-B are accepted within their recorded isolated scopes; P2-02a is experimental with device/operator results pending. Read each record for the distinction between implementation, visual acceptance, bounded measurements and target integration. The HTML index exposes every retained HTML comparison. No research fixture is automatically a proven production module.
+
+- [UI laboratory E01 method and evidence](ui-lab/README.md) · [browser laboratory](https://erikehresman-st1987.github.io/module-library/research/ui-lab/). Future E02–E05, modernization and workbench comparisons remain research, not implemented fixtures.

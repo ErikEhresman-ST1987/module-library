@@ -1,6 +1,6 @@
 # UI Design Research — working record
 
-Status: R01–R04 operator accepted 2026-12-27; research, not governing standards or verified production modules. Final documentation structure deferred. No automatic retrofit of existing apps.
+Status: R01–R07 operator accepted 2026-12-27; R08 S01a portal deployed, S01b E01 implemented and locally model-tested; real-device acceptance pending; research, not governing standards or verified production modules. Final documentation structure deferred. No automatic retrofit of existing apps.
 
 ## Purpose
 Develop our own principle-driven UI methodology and reusable foundations, informed but not dictated by external standards. Reuse engineering while individualizing experience. Three levels: universal foundation, application-family foundation, individual application identity. Favor lightweight, adaptable, touch-friendly implementation and real-device evaluation. Avoid rigid command lists and generic AI aesthetics.
@@ -22,7 +22,7 @@ Provisional Purpose-Driven Interface Composition (PDIC): purpose → attention �
 ## Evidence and limits
 Operator accepted all R01 principles and direction. Illustrative chat mockups explored planner hierarchy, six layout patterns, typography, palette switching, SVG materials and density. Not standalone Safari-tested, accessibility-audited or production-verified. References for further research: https://www.nngroup.com/articles/principles-visual-design/ ; https://www.nngroup.com/articles/ten-usability-heuristics/ ; https://developer.apple.com/design/human-interface-guidelines/ ; https://www.w3.org/TR/WCAG22/ . Distinguish external research, our synthesis, isolated experiments and verified project results.
 
-Next: R04 creative workspaces. Preserve approved findings here as research progresses; decide final specialist documentation and governing changes at R09 with operator approval.
+Historical checkpoint: R04 followed this early research entry. Final specialist documentation and governing changes remain deferred to R09 with operator approval.
 
 ## R02 — accepted candidate principles
 - Object-Centered Interaction: directly manipulate the subject when practical; separate commands when precision, discoverability or accessibility benefits.
@@ -75,3 +75,8 @@ Small standalone research laboratory, not production app redesign. Five experime
 
 ### R08 — Research Center expansion (operator approved)
 Host the UI Research Laboratory within Module Library. Establish a browser-accessible main page organizing research projects, documentation and retained experiments for future testing. Inspect existing repository structure, deployment and research records before implementation. Link canonical documents rather than duplicate them; preserve existing paths and governing documentation. Keep laboratories independent, distinguish proposed/experimental/verified/authoritative evidence, and retain completed experiments for regression and future research. Provide AI-readable routing and concise human navigation. Prefer lightweight static implementation, no unnecessary framework or database. S01 scope: main-page research organization, laboratory foundation and identity independence experiment; later experiments remain separate bounded increments. Deployment must respect existing repository visibility and access constraints. No production application changes authorized.
+
+### R08 S01a / S01b — implementation checkpoint (2026-12-27)
+- [Module Library home](https://erikehresman-st1987.github.io/module-library/) and [Research Center](https://erikehresman-st1987.github.io/module-library/research/) established in existing Pages arrangement; S01a commit 94aaf57d574fdf5b940d721c399c11e8aee7f060 readback verified; matching Pages build/upload/deploy succeeded (run 52144529056). All nine retained graphics families linked with evidence classes; canonical paths maintained, repo visibility unchanged.
+- [E01 lab](https://erikehresman-st1987.github.io/module-library/research/ui-lab/) and [identity record, method, observed checks and limitations](ui-lab/README.md). One synthetic allocation model, three distinct identities; state/history and validation shared. Node model suite passed nine groups covering 10,626 allocations × three identities and 255,024 adjustment transitions. Local browser launch unavailable (missing executable); browser/device/experience verification separate. S01b deployment pending confirmation at this checkpoint. No production systems changed, no offline or formal accessibility/performance claim.
+- Next after E01 device evaluation: E02 adaptive context composition; E03 graphical vs abstract; E04 hybrid/performance/offline; E05 fresh-AI identity continuity. Retain existing-app modernization and creative-workbench comparisons before R09; no production redesign without separate approval.
