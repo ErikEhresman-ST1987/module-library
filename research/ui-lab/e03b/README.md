@@ -1,5 +1,5 @@
 # E03b — Intuitive graphical interaction
-Status: experimental refinement; model verification passed; live Chrome checks passed; operator evaluation pending. No governing admission.
+Status: operator-evaluated isolated refinement; model verification and live Chrome checks passed. No governing admission.
 
 [Three-way trial](https://erikehresman-st1987.github.io/module-library/research/ui-lab/e03b/) · [Browser verification](https://erikehresman-st1987.github.io/module-library/research/ui-lab/e03b/verify.html) · [E03 original](../e03/README.md) · [Working research](../../UI-DESIGN-RESEARCH.md)
 
@@ -16,3 +16,8 @@ Run `node test.cjs`: 67,042 assertions passed across all 1,331 settings and thre
 
 ## Actual deployment and live browser evidence (2026-12-27)
 Implemented commit `10c42cfc23809519243b1e755ce99bfd0e41aebe`; 12 changed files matched GitHub readback; Pages run 52158702248 completed successfully. Live Chrome verification passed 152 checks (38 each at 1024×768, 768×1024, 375×667, 320×568 CSS viewports): C equally sized/styled ≥44px opposing controls, all six direction actions, exact bounds, state switching, certification, live resizing, reload and persisted undo. Ordinary desktop C inspected visually; valve Open/Close changed 3→4→3, readings 54/70/66→58/67/64→54/70/66. No physical Safari or operator evaluation of C; no formal accessibility, timing or offline tests.
+
+## Actual operator evaluation (2026-12-27)
+Operator reported C is now both the most intuitive and the most engaging; A would be selected when simplicity is important, and C for most other applications. This is qualitative preference for the compared designs, not measured speed or proof of universal superiority. Exact device, orientation and functional task coverage for E03b were not enumerated. E03b initial operator comparison is complete.
+
+Research inference: interactive richness and intuitiveness need not conflict. Treat clear graphical equipment assemblies with explicit, proportionate opposing controls as a strong candidate when visual context supports the activity; select abstract controls when simpler representation better serves the purpose. Do not impose C on every application or disqualify A; choose and reassess with operator input. This reinforces Functional Proportionality, Purpose-Adjusted Engagement, Graphical Interaction Legibility and Functional Visual Richness, without promoting governing standards. E04 lightweight hybrid construction (CSS/SVG/semantic controls/motion; startup, weight, responsiveness, offline) is the next research direction.
