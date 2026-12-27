@@ -1,0 +1,4 @@
+/* Finite state-change motion; no perpetual loop or extra information. */
+@media(prefers-reduced-motion:no-preference){.rotor{transition:transform 240ms ease-out}.needle{transition:left 240ms ease-out}}
+@media(prefers-reduced-motion:reduce){.rotor,.needle{transition:none}}
+:root[data-motion=off] .rotor,:root[data-motion=off] .needle{transition:none}.motion-option{display:flex;align-items:center;gap:8px;min-height:44px;font-size:.9rem}.motion-option input{width:20px;height:20px;accent-color:var(--accent)}

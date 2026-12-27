@@ -1,0 +1,11 @@
+const assert=require("node:assert/strict"),vm=require("node:vm"),fs=require("node:fs");let checks=0;const eq=(a,b)=>{assert.deepEqual(a,b);checks++};
+const scope="https://example.test/module-library/research/ui-lab/e04/",handlers={},stored=new Map(),cacheName="module-library-ui-r08-e04-v1",deleted=[],preloaded=[];let networkCalls=0,claimed=false;
+const cache={async addAll(requests){for(const r of requests){preloaded.push(r.url);stored.set(r.url,new Response("cached:"+r.url,{headers:{"content-type":"text/plain"}}));}},async match(url){return stored.get(url)?.clone();}};
+const ctx={URL,Request,Response,Headers,Set, self:{registration:{scope},clients:{async claim(){claimed=true;}},addEventListener:(name,fn)=>handlers[name]=fn},caches:{async open(k){eq(k,cacheName);return cache;},async keys(){return [cacheName,"module-library-ui-r08-e04-old","module-library-other","third-party"]},async delete(k){deleted.push(k);}},fetch:async()=>{networkCalls++;throw Error("network unavailable");}};
+vm.runInNewContext(fs.readFileSync(require("node:path").join(__dirname,"sw.js"),"utf8"),ctx);
+(async()=>{let pending;handlers.install({waitUntil:p=>pending=p});await pending;eq(preloaded.length,10);eq(new Set(preloaded).size,10);eq(preloaded.every(p=>p.startsWith(scope)),true);handlers.activate({waitUntil:p=>pending=p});await pending;eq(deleted,["module-library-ui-r08-e04-old"]);eq(claimed,true);
+function request(url,method="GET"){let promise;handlers.fetch({request:{url,method},respondWith:p=>promise=p});return promise;}
+for(const p of preloaded){const res=await request(p+"?verification=1");eq(res.headers.get("X-E04-Cache"),"v1");eq(await res.text(),"cached:"+p);}
+const root=await request(scope);eq(await root.text(),"cached:"+scope+"index.html");eq(networkCalls,0);
+for(const url of ["https://example.test/module-library/research/ui-lab/e03b/index.html",scope+"verify.html",scope+"sw.js","https://other.test/file"])eq(request(url),undefined);eq(request(scope+"index.html","POST"),undefined);
+stored.delete(scope+"c.html");await assert.rejects(request(scope+"c.html"),/network unavailable/);checks++;eq(networkCalls,1);console.log(checks+" mocked worker assertions passed (network rejected; actual worker code, mocked environment)");})().catch(e=>{console.error(e);process.exit(1);});

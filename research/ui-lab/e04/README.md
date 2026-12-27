@@ -1,0 +1,24 @@
+# E04 — Lightweight hybrid construction
+Status: isolated experimental fixture; model and mocked worker checks passed, live browser and operator evidence pending. No governing admission.
+
+[Trial](https://erikehresman-st1987.github.io/module-library/research/ui-lab/e04/) · [Browser verification and measurements](https://erikehresman-st1987.github.io/module-library/research/ui-lab/e04/verify.html) · [E03b](../e03b/README.md) · [Working research](../../UI-DESIGN-RESEARCH.md)
+
+## Method
+E03b operator preferred C for engagement AND intuitiveness, A for simplicity. E04 isolates construction cost, rather than stacking a new interaction mechanic on top. Three separately loadable entry documents use identical synthetic coolant equations, shared native semantic opposing buttons and exact sliders, readings and target bands, certification, undo/reset and namespaced localStorage. All three preserve visual/numeric hierarchy, predictable controls and state. A uses HTML/CSS; B adds material treatment and three state-linked SVGs; C adds 240 ms finite transitions for rotor position and reading needles. No continuous animation, timers for decoration, extra information or external dependencies. OS reduced-motion media query suppresses motion; C also exposes a manual override. AI chose to use the E03b control arrangement for all modes and separate entry pages so baseline does not download graphics/motion; switching pages reloads the shell, but persistent state is shared. No physical equipment behavior. No app install requirement.
+
+## Source weight
+UTF-8 on disk (uncompressed, initial page HTML plus CSS/JS referenced, including shared offline client, excluding optional worker, tests and docs). A 13,776 B, B 15,932 B (+2,156), C 16,572 B (+640 vs B). Worker 1,329 B separately; ten precached runtime files 20,827 B total. Not transferred byte counts. Browser Resource/Navigation Timing observations are collected separately. No CDN, fonts, image files, third-party scripts or libraries.
+
+## Bounded verification
+`node test.cjs`: 67,042 model assertions across 1,331 configurations, all three modes (six stable). `node test-worker.cjs`: 47 assertions, actual worker in mocked cache/network context: ten exact files, network rejected, root alias and cache fetches, out-of-scope/POST ignored, stale-cache deletion restricted to E04 prefix; missing item correctly fails when network unavailable. JavaScript syntax checks passed. Browser verification page checks CSS viewports, actions, bounds, state, certificate, motion override, and normal browser timing; independent cache probe checks real service worker and cache responses. Source weight is not a performance ranking. Timing sample is a browser-specific observation, not physical touch latency or FPS. Physical disconnected browsing and Safari not yet tested.
+
+## Offline design
+Explicit opt-in Prepare offline test, caches only ten exact E04 runtime resource paths under its own service worker scope. Cache-first for allowlisted GETs only; does not intercept other URLs, research index or other experiments; no caching of arbitrary network responses. Versioned cache, removes only older E04-owned cache names during worker activation. No forced activation of future updates; future releases must change version and verify lifecycle. First preparation needs connectivity; readiness is reported only on cache completeness and controlling worker. Cached E04 pages (all three modes) can be reopened through their known links, not the research index. No first-visit offline claim. User must distinguish loaded/cached page from genuine disconnected relaunch.
+
+## Safari trial
+1. Open A, B, C in turn. Adjust intake/pump/cooling; compare clarity, visual feedback and whether C's timed transitions improve engagement without slowing you down. Same target combination: 7/6/6 gives 64/51/42. Certify; switch mode and confirm the record follows. Try undo and reset.
+2. Inspect portrait and landscape (and iPhone if convenient). Compare fast repeated adjustments; in C, enable Reduce motion and verify graphics update immediately. If desired, compare under system Reduce Motion too.
+3. While connected, tap Prepare offline test and wait for “Offline ready”. Toggle airplane mode and disable Wi-Fi if still connected. Reload this E04 page, navigate A/B/C, adjust and certify, close/reopen from same URL. Reconnect afterward. Report any failures, including whether the offline badge actually appeared.
+4. Optional [browser measurements](https://erikehresman-st1987.github.io/module-library/research/ui-lab/e04/verify.html) while connected before preparing offline (normal/warm browser caching; not controlled cold downloads). Actual device measurements only if you run and report them.
+
+No production or governing standards changes. E05 awaits E04 evaluation.
