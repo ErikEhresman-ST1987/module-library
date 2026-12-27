@@ -1,5 +1,5 @@
 # E04 — Lightweight hybrid construction
-Status: isolated experimental fixture; model and mocked worker checks passed, live Chrome verification passed; operator/Safari evaluation pending. No governing admission.
+Status: isolated experimental fixture; model and mocked worker checks passed, live Chrome verification passed; operator evaluation completed (offline functionality and animated preference reported). No governing admission.
 
 [Trial](https://erikehresman-st1987.github.io/module-library/research/ui-lab/e04/) · [Browser verification and measurements](https://erikehresman-st1987.github.io/module-library/research/ui-lab/e04/verify.html) · [E03b](../e03b/README.md) · [Working research](../../UI-DESIGN-RESEARCH.md)
 
@@ -21,7 +21,7 @@ Explicit opt-in Prepare offline test, caches only ten exact E04 runtime resource
 3. While connected, tap Prepare offline test and wait for “Offline ready”. Toggle airplane mode and disable Wi-Fi if still connected. Reload this E04 page, navigate A/B/C, adjust and certify, close/reopen from same URL. Reconnect afterward. Report any failures, including whether the offline badge actually appeared.
 4. Optional [browser measurements](https://erikehresman-st1987.github.io/module-library/research/ui-lab/e04/verify.html) while connected before preparing offline (normal/warm browser caching; not controlled cold downloads). Actual device measurements only if you run and report them.
 
-No production or governing standards changes. E05 awaits E04 evaluation.
+No production or governing standards changes. E05 is next after the operator evaluation below.
 
 ## Actual deployment and browser evidence (2026-12-27)
 Implementation commit `2010441921c3edc368ab2406aa8254e08cb0a4f1`; all 20 changed contents matched GitHub readback. Pages run [52161866912](https://github.com/ErikEhresman-ST1987/module-library/actions/runs/52161866912) completed successfully. Deployed desktop Chrome fixture: 152 functional checks, 38 per 1024×768, 768×1024, 375×667 and 320×568 CSS viewport. Verified three presentations (no SVG loaded by A), paired controls, shared values across pages, limits, six stable configurations in model / selected 7/6/6 browser target, retained certificate, undo, no horizontal overflow, active OS preference computed style and manual reduce-motion override (no OS preference change performed). 13 separate live service-worker checks passed: scope/controller, exactly ten cache files, all ten exact cache-served HTTP responses and cached navigation reopening with saved configuration. Ordinary C desktop page visually inspected, reported “Offline ready — all three versions cached.” Physical network disconnection was not performed; mocked rejected-network tests are separate. No SLA or mobile performance guarantee.
@@ -56,3 +56,8 @@ Sample-level data (ready/load ms; handler/two-rAF ms; median/max frame gap ms; >
 - B: 16.6/21.5; .5/33.6; 16.7/16.7; 0/40 · 18.6/23; .5/33.2; 16.7/16.8; 0/40 · 16.8/20.4; .3/33.2; 16.7/16.8; 0/40.
 - C: 16.9/19; .4/33.1; 16.7/16.8; 0/40 · 18.1/22.8; .5/2032.7; 1016.5/1016.5; 1/1 · 18.2/22.3; .4/33.5; 16.7/16.7; 0/40.
 All samples per mode: transfer 0; encoded/decoded 13776/15932/16572 bytes; navigation/resource entry count 5/7/8. Worker-generated local responses are not download measurements.
+
+## Actual operator evaluation (2026-12-27)
+Operator reported excellent responsiveness, working portrait and landscape, and everything tested functional in offline mode. C (animated hybrid) was by far preferred; with Reduce motion enabled, C looked exactly like B to the operator. Qualitative real-device operator evidence, not instrumented timing, measured frame rate or a formal accessibility audit. Exact device/browser version, disconnect/reopen sequence and individual offline actions were not separately enumerated. E04 initial operator evaluation is complete.
+
+Research inference: use state-linked finite animation as a lightweight enhancement when it improves the experience; retain an equivalent static presentation, identical semantics and functional outcomes, and respect reduced-motion preference. C's static fallback is visually equivalent to B according to operator judgment. Do not mandate animation universally or infer smoothness across larger scenes; retain the recorded intermittent desktop timing anomalies. This strengthens Functional Visual Richness, Purpose-Adjusted Engagement and lightweight implementation; no new governing rule or production backport. E05 AI continuity (fresh-session reconstruction from approved identity record; fidelity and human intervention) is next.
