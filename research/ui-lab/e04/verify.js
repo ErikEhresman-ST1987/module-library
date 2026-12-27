@@ -7,14 +7,14 @@ async function frame(i,w,h){wrap.replaceChildren();const f=document.createElemen
 function setup(f){const d=f.contentDocument,q=s=>d.querySelector(s),click=s=>q(s).click(),set=(k,v)=>{q("#setting-"+k).value=v;q("#setting-"+k).dispatchEvent(new f.contentWindow.Event("input",{bubbles:true}));};return {d,q,click,set,w:f.contentWindow};}
 function fits(d){return d.documentElement.scrollWidth<=d.documentElement.clientWidth+1;}
 function nums(d){return [...d.querySelectorAll(".readout strong")].map(e=>e.textContent).join(",");}
-const next=w=>new Promise(r=>w.requestAnimationFrame(r));
+const next=w=>new Promise((resolve,reject)=>{const timer=setTimeout(()=>{w.cancelAnimationFrame(id);reject(Error('frame callback interrupted; rerun with visible foreground frame'));},3000);const id=w.requestAnimationFrame(t=>{clearTimeout(timer);resolve(t);});});
 const median=a=>[...a].sort((x,y)=>x-y)[Math.floor(a.length/2)];
 const fmt=n=>Number.isFinite(n)?n.toFixed(2):"unavailable";
 async function sample(i){
 const f=await frame(i,1024,768),{d,q,click,w}=setup(f),p=w.performance,entries=[...p.getEntriesByType("navigation"),...p.getEntriesByType("resource")].filter(e=>new URL(e.name).origin===location.origin);
 const nav=p.getEntriesByType("navigation")[0],mark=p.getEntriesByName("e04-ready")[0];if(!nav||!mark)throw Error("missing navigation/ready timing");
 const transfer=entries.reduce((n,e)=>n+(e.transferSize||0),0),encoded=entries.reduce((n,e)=>n+(e.encodedBodySize||0),0),decoded=entries.reduce((n,e)=>n+(e.decodedBodySize||0),0);
-await next(w);await next(w);
+f.scrollIntoView({block:'start'});await next(w);await next(w);
 const lat=[],gaps=[];let last=await next(w),start=last,change=last,increment=true;
 while(last-start<650){const now=await next(w);gaps.push(now-last);last=now;if(now-change>=100){const t=p.now();click(increment?".plus":".minus");increment=!increment;const elapsed=p.now()-t;lat.push(elapsed);change=now;}}
 const paint=[];for(let j=0;j<5;j++){const t=p.now();click(j%2?".minus":".plus");await next(w);await next(w);paint.push(p.now()-t);}
