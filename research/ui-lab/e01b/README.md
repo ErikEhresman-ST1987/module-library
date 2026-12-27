@@ -1,5 +1,5 @@
 # E01b — Incremental Interface Evolution
-Status: implemented, local model checks passed; deployment and device/experiential evaluation separate. Research fixture only, not admitted code or governing principles.
+Status: implemented, local model and desktop Chrome checks passed; deployed, device/experiential evaluation pending. Research fixture only, not admitted code or governing principles.
 
 [Open fixture](https://erikehresman-st1987.github.io/module-library/research/ui-lab/e01b/) · [UI research record](../../UI-DESIGN-RESEARCH.md) · [E01 identity experiment](../README.md)
 
@@ -40,3 +40,6 @@ Run `node test.cjs` in this folder. Final 353 assertions test exact feature avai
 
 ## Operator trial
 Open on iPad Safari. Stage 1 complete water count. Advance stages, keeping state. Stage 2 find supply requests and deliveries in A/B/C. Stage 3 locate shift readiness, then return to original work order. Stage 4 acknowledge notice, use related delivery/crew shortcuts, verify task states carry across approach/stage changes; reload and verify restoration, reset and retest. Try approaches in alternating order to mitigate familiarity; compare ease of finding tasks, changing importance, familiarity and whether the groups earn their space. Check portrait/landscape and narrow phone if available. No preferred result expected. Record actual experience, not inferred efficiency. E02 follows operator evaluation; retain E01 and E01b.
+
+## Deployment and live browser verification
+Implementation commit `8eb3578017de166347aacbed304b0f9180c69d73`; all 16 changed file contents matched GitHub readback. [Pages run 52150206537](https://github.com/ErikEhresman-ST1987/module-library/actions/runs/52150206537) completed successfully: Jekyll build, artifact upload and deploy. Live desktop Chrome: Research Center → E01b; stage 1 baseline four open, verified water, stage 2/B seven open with Water selected and Reopen, Supply/Operations groups; approved rope. Stage 3/C Team/Supplies/Operations groups, confirmed morning coverage (nine open). Stage 4 acknowledged incident and navigated via related Deliveries; confirmed crate. Switched A (one group), B (three groups) and returned via incident related link: selection and completion retained (nine open). Reload retained incident selection and completed notice; stage 1 restored water complete (three open), advanced to stage 4 and notice was still complete. Reset restored 14 open, stage 1/A selected as baseline. Screenshots inspected at baseline and stage 3/C desktop. No actual Safari device, orientation, offline or formal accessibility/performance check claimed. E01 runtime files unchanged, no governing or production changes.
