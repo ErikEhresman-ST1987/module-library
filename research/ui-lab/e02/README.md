@@ -1,5 +1,5 @@
 # E02 — Adaptive Composition
-Status: implemented experimental reference; local model and live Chrome CSS-viewport checks passed; operator/device evaluation pending. Not admitted as a production module or governing standard.
+Status: implemented experimental reference; local model and live Chrome CSS-viewport checks passed; operator evaluation completed; exact device coverage unspecified. Not admitted as a production module or governing standard.
 
 [Open Safari trial](https://erikehresman-st1987.github.io/module-library/research/ui-lab/e02/) · [Browser verification fixture](https://erikehresman-st1987.github.io/module-library/research/ui-lab/e02/verify.html) · [Research record](../../UI-DESIGN-RESEARCH.md) · [E01b](../e01b/README.md)
 
