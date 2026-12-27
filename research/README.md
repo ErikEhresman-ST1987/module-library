@@ -2,7 +2,7 @@
 
 The browser [portal](https://erikehresman-st1987.github.io/module-library/) and [research index](https://erikehresman-st1987.github.io/module-library/research/) link retained fixtures without moving them. Canonical AI entry remains [START-HERE](../START-HERE.md); admitted parts remain in [MODULE-INDEX](../MODULE-INDEX.md). Research inclusion does not imply admission.
 
-- [UI design working record](UI-DESIGN-RESEARCH.md): R01–R07 operator-approved candidates; R08 E01 implemented, model-tested; browser/device and experience evidence separate; R09 authoritative consolidation deferred.
+- [UI design working record](UI-DESIGN-RESEARCH.md): R01–R07 operator-approved candidates; R08 E01 deployed, model-tested and desktop Chrome-checked; Safari/device and experience evidence pending; R09 authoritative consolidation deferred.
 - [Graphics research roadmap](../graphics/AI-GRAPHICS-RESEARCH-ROADMAP.md), [native graphics](../graphics/AI-NATIVE-GRAPHICS-RESEARCH.md), [environmental graphics](../graphics/AI-ENVIRONMENTAL-GRAPHICS-RESEARCH.md), [pass 2](../graphics/AI-GRAPHICS-RESEARCH-PASS-2.md): historical and current research evidence; read actual experiment records.
 
 Retained isolated graphics fixtures and evidence:
