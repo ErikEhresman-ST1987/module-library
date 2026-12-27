@@ -1,0 +1,38 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>E03b browser verification</title><style>body{font:16px system-ui;margin:12px;color:#163333}iframe{border:1px solid;display:block}pre{white-space:pre-wrap}button{font:inherit;padding:10px}#wrap{overflow:auto}</style></head><body><a href="./">Back to E03b</a><h1>E03b browser verification</h1><p>Live CSS viewport checks in isolated synthetic storage, not physical devices.</p><button id="run">Run bounded checks</button><pre id="result" role="status"></pre><div id="wrap"></div><script>
+const out=document.getElementById("result"),wrap=document.getElementById("wrap"),key="module-library.ui-r08.e03b.v1.verification";let count=0;
+function check(ok,label){if(!ok)throw Error(label);count++;out.textContent+="PASS "+label+"\n";}
+async function frame(w,h){wrap.replaceChildren();const f=document.createElement("iframe");f.width=w;f.height=h;f.title=w+"×"+h;const ready=new Promise(r=>f.onload=r);f.src="index.html?verification=1";wrap.append(f);await ready;return f;}
+function setup(f){const d=f.contentDocument,q=s=>d.querySelector(s),click=s=>q(s).click(),set=(s,v)=>{q(s).value=v;q(s).dispatchEvent(new f.contentWindow.Event("input",{bubbles:true}));};return {d,q,click,set};}
+function fits(d){return d.documentElement.scrollWidth<=d.documentElement.clientWidth+1;}
+document.getElementById("run").onclick=async function(){this.disabled=true;count=0;out.textContent="";try{for(const [w,h] of [[1024,768],[768,1024],[375,667],[320,568]]){
+localStorage.removeItem(key);let f=await frame(w,h),{d,q,click,set}=setup(f),tag=w+"×"+h+" ";
+check(f.contentWindow.innerWidth===w&&f.contentWindow.innerHeight===h,tag+" viewport");
+check(fits(d)&&q("#save").disabled,tag+" abstract bounds and layout");
+set("#abstract-valve",7);set("#abstract-pump",6);set("#abstract-cooler",6);
+check(q("#overall").textContent==="Ready to certify"&&!q("#save").disabled,tag+" abstract stable");
+check([...d.querySelectorAll(".readout strong")].map(e=>e.textContent).join(",")==="64,51,42",tag+" readings");
+click('[value="direct"]');
+check(fits(d)&&q("#workspace").dataset.mode==="direct",tag+" direct layout");
+check(q("#direct-valve").value==="7"&&q("#direct-pump").value==="6"&&q("#direct-cooler").value==="6",tag+" state shared");
+const g=d.querySelectorAll(".machine"),rev=d.querySelectorAll(".reverse");
+g[0].click();check(q("#direct-valve").value==="8",tag+" direct valve step");rev[0].click();check(q("#direct-valve").value==="7",tag+" direct decrement");
+g[1].click();check(q("#direct-pump").value==="7",tag+" direct pump step");click("#undo");check(q("#direct-pump").value==="6",tag+" undo");
+g[2].click();check(q("#direct-cooler").value==="7",tag+" direct fan step");rev[2].click();check(q("#direct-cooler").value==="6",tag+" fan decrement");
+for(const b of [...g,...rev])check(b.getBoundingClientRect().width>=44&&b.getBoundingClientRect().height>=44,tag+" target "+b.getAttribute("aria-label"));
+q("#direct-valve").closest("details").querySelector("summary").click();set("#direct-valve",10);check(g[0].disabled,tag+" exact alternative and upper bound");set("#direct-valve",0);check(rev[0].disabled&&q("#save").disabled,tag+" lower bound and invalid certification");set("#direct-valve",7);
+click('[value="balanced"]');check(fits(d)&&q("#workspace").dataset.mode==="balanced",tag+" balanced layout");
+for(const [i,k] of ["valve","pump","cooler"].entries()){
+const component=d.querySelectorAll(".component")[i],minus=component.querySelector(".balanced .minus"),plus=component.querySelector(".balanced .plus"),input=component.querySelector(".balanced input"),value=Number(input.value);
+const a=minus.getBoundingClientRect(),b=plus.getBoundingClientRect();check(a.width>=44&&a.height>=44&&Math.abs(a.width-b.width)<1&&Math.abs(a.height-b.height)<1&&getComputedStyle(minus).backgroundColor===getComputedStyle(plus).backgroundColor,tag+" equal visible controls "+k);
+minus.click();check(Number(input.value)===value-1,tag+" C decrease "+k);plus.click();check(Number(input.value)===value,tag+" C increase "+k);
+}
+q("#balanced-valve").closest("details").querySelector("summary").click();set("#balanced-valve",10);check(q(".balanced .plus").disabled,tag+" C exact upper bound");set("#balanced-valve",0);check(q(".balanced .minus").disabled&&q("#save").disabled,tag+" C exact lower bound");set("#balanced-valve",7);
+click("#save");check(q("#saved").textContent.includes("Certified configuration active"),tag+" certify");
+click(".balanced .plus");check(q("#saved").textContent.includes("current settings differ"),tag+" retained certificate");
+f.width=w===1024?375:1024;f.height=w===1024?667:768;await new Promise(r=>setTimeout(r,100));check(fits(d)&&q("#balanced-valve").value==="8",tag+" live resizing preserves setting");f.width=w;f.height=h;
+const ready=new Promise(r=>f.onload=r);f.contentWindow.location.reload();await ready;({d,q,click,set}=setup(f));
+check(q("#workspace").dataset.mode==="balanced"&&q("#balanced-valve").value==="8"&&q("#saved").textContent.includes("current settings differ"),tag+" reload");
+click("#undo");check(q("#balanced-valve").value==="7"&&q("#saved").textContent.includes("active"),tag+" persisted undo");
+click('[value="abstract"]');check(q("#abstract-valve").value==="7"&&q("#overall").textContent==="Ready to certify",tag+" return to abstract");
+}out.textContent+="\n"+count+" browser checks passed.";}catch(e){out.textContent+="\nFAIL: "+e.message;}finally{localStorage.removeItem(key);this.disabled=false;}};
+</script></body></html>
