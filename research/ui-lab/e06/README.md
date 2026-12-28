@@ -1,0 +1,19 @@
+# UI-R08 E06 — Existing application modernization
+
+Research fixture; not governing standards or a production redesign. Dec 27, 2026.
+
+[Compare A and B](https://erikehresman-st1987.github.io/module-library/research/ui-lab/e06/) · [Browser verification](https://erikehresman-st1987.github.io/module-library/research/ui-lab/e06/verify.html).
+
+## Source and scope
+
+Frozen Personal Dashboard source: [index.html at d84c7d960355cd2e5ab711a09474b4fa6452df35](https://github.com/ErikEhresman-ST1987/personal-dashboard/blob/d84c7d960355cd2e5ab711a09474b4fa6452df35/index.html). Inspected actual CSS, Today's task list and upcoming attention collector. The current implementation has a narrow 620 px app, flat date-sorted attention queue at the top, daily spiritual/meal awareness panels, Today task editing and Coming Up slots. Selected a bounded sample including Today (10 slots), Coming Up (5), Congregation (4), simple daily and meal awareness. Same synthetic data and shared mechanics in both presentations: fixed Dec 28 2026 10:30 AM sample clock; inclusive 14-day attention horizon; date/time urgency, exclude blank/undated/completed items; source navigation, edit, check, hide completed, confirmed clear/reset, awareness checks; isolated state shared across A/B. No actual operator data imported.
+
+ A is a source-grounded reconstruction, not the complete existing app or pixel-identical clone. B keeps the calm paper/green identity, places current/overdue work first, groups future work by time window and uses available tablet width; narrow widths provide a forward-look jump. Same source controls and mechanics, no direct completion from attention. Omitted production recurrence, source visibility preferences, complete spiritual configuration, congregation subtasks, other tabs, backups, dynamic clock, theme and PWA/offline arrangements. No production source, storage, governing standards, or previous fixtures changed.
+
+## Evidence and evaluation
+
+- Node `node test.cjs`: 255 model assertions passed. `node --check app.js` passed. 
+- Browser harness `verify.html` checks same-origin synthetic state in four CSS viewports (1024×768, 768×1024, 375×667, 320×568), state switching/reload, source focus, edits, completion, cancel/clear/reset, awareness and horizontal overflow. Local Chromium launch failed because its executable is missing. Live browser and operator results pending; no Safari/device pass claimed.
+- Operator trial: compare quick understanding of what requires action, how far ahead you can see, how easily you find and edit the source, whether completed/unfinished work survives switch/reload, and portrait/landscape/narrow comfort. Reset sample only when desired. Report preference and tradeoffs; not a timed usability claim.
+- Potential next proposal, not implemented: allow source-appropriate direct completion in the attention queue; requires separate approval and source semantics review. Evaluate presentation first.
+- Research interpretation remains open pending operator feedback. Existing application modernization should preserve useful existing identity and functionality while questioning organization; consequential functional changes are proposed, not silently applied. No governing promotion.
