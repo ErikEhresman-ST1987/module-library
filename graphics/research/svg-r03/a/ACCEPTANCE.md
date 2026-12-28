@@ -1,0 +1,2 @@
+# R03a visual acceptance — 2026-12-28
+Operator approved corrected detail and next R04 experiment. Three landscape Chrome screenshots show 36 cottages, seeds 731,1456,5978; no obvious opening collisions or crossing bracing. Source bytes 12314,12390,12487 respectively. Window clustering is minor aesthetic limitation. Automated reproducibility passed 12000 cases; physical restore and portrait not explicitly confirmed. Accept collision correction and isolated visual feasibility, not full device functional coverage.
