@@ -16,7 +16,7 @@ Frozen runtime: `research/ui-lab/e04/` at `2010441921c3edc368ab2406aa8254e08cb0a
 ## Verification
 - PASS: `node verify-model.cjs` — numeric baseline and stable readings, range rejection, blank/overlength/component validation, literal finding data, add/resolve/reopen, invariance of configuration/history, save/undo, restore/invalid data, full reset; worker canonicalization, precache manifest and candidate-only cache cleanup in a mocked environment.
 - PASS: `node --check` for runtime JavaScript.
-- Browser automation supplied: `python verify-browser.py`. Attempted in this environment; Chromium launcher existed but actual binary was absent. Browser workflow, real service worker, responsive rendering, offline reload and motion are not claimed from model or mock checks. Physical Safari acceptance not performed.
+- Browser automation supplied: `python verify-browser.py`. Attempted in this environment; Chromium launcher existed but actual binary was absent. The supplied local automation could not run. Separately, the deployed URL was exercised in cloud Chrome using the verification-only storage key: PASS for initial readings, equipment-linked valve/cooling entries, blank/missing component rejection, paired adjustments to 7/6/6 and 64/51/42, resolve/reopen/resolve with counts and component association, certify/alter/undo/reload, native exact setting and undo, reset cancellation and confirmed reset with reload, explicit reduced motion (computed transition 0s), real service worker cache preparation and ready status after reload. Desktop viewport 1363×936: scroll width 1348, side-by-side layout visually inspected. Actual network disconnection, system reduced motion, narrow/portrait/landscape resizing and physical Safari acceptance were not performed. No operator evaluation claimed.
 - Runtime source total: 24,223 UTF-8 bytes (index.html, base.css, graphics.css, motion.css, work.css, model.js, graphics.js, app.js, offline.js, sw.js); excludes documentation/tests and HTTP compression.
 
 ## Operator steps
@@ -28,4 +28,4 @@ Frozen runtime: `research/ui-lab/e04/` at `2010441921c3edc368ab2406aa8254e08cb0a
 
 ## Release
 Entry: https://erikehresman-st1987.github.io/module-library/research/ui-lab/e05/a/
-Commit/deployment status: implementation prepared for commit to main; immutable commit and Pages deployment evidence to be reported after push. No physical Safari result claimed.
+Commit/deployment status: runtime committed to main at `f544787327c06f76a6bf1b8fffec5d21b9868f1f`; GitHub Pages build and deployment run `52199068292` completed successfully and both the verification URL and normal entry were loaded in cloud Chrome. This evidence-only README update does not modify runtime. No physical Safari result claimed.
