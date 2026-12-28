@@ -1,0 +1,16 @@
+"use strict";
+const assert=require("node:assert/strict"),M=require("./model.js");
+let s=M.initial();const original=s;
+assert.deepEqual(s.values,{valve:3,pump:7,cooler:2});assert.equal(M.ready(s.values),false);
+for(const [component,text] of [["valve","  "],["invalid","test"],["pump","x".repeat(201)],["pump",null]])assert.equal(M.transition(s,{type:"add",component,text}),s);
+s=M.transition(s,{type:"add",component:"valve",text:"  Check seal  "});assert.equal(s.findings[0].text,"Check seal");assert.equal(s.values,original.values);assert.equal(s.history,original.history);
+for(const [key,value] of [["valve",7],["pump",6],["cooler",6]])s=M.transition(s,{type:"set",key,value});
+assert.deepEqual(M.readings(s.values),{flow:64,pressure:51,temperature:42});assert.equal(M.ready(s.values),true);
+s=M.transition(s,{type:"save"});const saved=s.saved,history=s.history;
+s=M.transition(s,{type:"add",component:"cooler",text:"x".repeat(200)});
+for(const type of ["resolve","reopen","resolve"])s=M.transition(s,{type,id:1});
+assert.equal(s.findings[0].resolved,true);assert.equal(s.findings[1].component,"cooler");assert.equal(s.saved,saved);assert.equal(s.history,history);
+for(const a of [{type:"set",key:"valve",value:-1},{type:"set",key:"pump",value:11},{type:"set",key:"valve",value:1.5},{type:"resolve",id:100}])assert.equal(M.transition(s,a),s);
+s=M.transition(s,{type:"set",key:"pump",value:7});assert.equal(M.transition(s,{type:"save"}),s);s=M.transition(s,{type:"undo"});assert.deepEqual(s.values,saved);
+assert.deepEqual(M.restore(JSON.stringify(s)),s);assert.throws(()=>M.restore("{"));assert.throws(()=>M.restore(JSON.stringify({...s,findings:[{id:1,text:" ",component:"valve",resolved:false}]})));assert.deepEqual(M.transition(s,{type:"reset"}),M.initial());
+console.log("Model: all assertions passed.");

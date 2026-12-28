@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Coolant commissioning · E05 B</title><link rel="stylesheet" href="base.css"><link rel="stylesheet" href="graphics.css"><link rel="stylesheet" href="motion.css"><script defer src="model.js"></script><script defer src="graphics.js"></script><script defer src="app.js"></script><script defer src="offline.js"></script></head>
+<body><header class="lab"><span>Field station / Simulated loop</span><span>E05 · B · v1</span></header>
+<main><header class="station"><h1>Coolant commissioning</h1><strong id="overall" role="status">Adjustment needed</strong></header>
+<p class="task">Bring all three readings into range, then certify.</p>
+<section aria-label="Live readings" class="readings" id="readings"></section>
+<section aria-labelledby="controls-title"><h2 id="controls-title">Loop controls</h2><div class="controls" id="controls"></div></section>
+<section class="commissioning" aria-label="Commissioning actions"><div class="actions"><button class="primary" id="save">Certify loop</button><button id="undo">Undo adjustment</button></div><p id="saved" class="saved"></p><p id="feedback" role="status"></p></section>
+<section class="work" aria-labelledby="work-title">
+<header class="work-heading"><h2 id="work-title">Follow-up work</h2><span id="open-count" aria-live="polite">0 unresolved</span></header>
+<div class="work-grid">
+<form id="finding-form"><label for="finding-component">Component</label><select id="finding-component" required><option value="">Choose a component</option><option value="valve">Intake valve</option><option value="pump">Pump drive</option><option value="cooler">Cooling fan</option></select>
+<label for="finding-text">Finding <span class="limit">(up to 200 characters)</span></label><textarea id="finding-text" required maxlength="200" rows="2" placeholder="Describe what needs follow-up"></textarea><button type="submit" id="add-finding">Add finding</button></form>
+<div class="work-list"><h3>Unresolved findings</h3><p id="empty" class="muted">No unresolved findings.</p><ul id="unresolved"></ul><details id="resolved-details"><summary id="resolved-summary">Resolved (0)</summary><p id="resolved-empty" class="muted">No resolved findings.</p><ul id="resolved"></ul></details></div></div>
+<p id="finding-feedback" role="status"></p>
+</section>
+<details><summary>How the simulated loop responds</summary><ul><li>Intake increases flow, reduces pressure and reduces temperature.</li><li>Pump increases flow and pressure.</li><li>Cooling reduces temperature.</li></ul><p>Fictional training model, not real equipment instructions. Certification preserves a stable configuration.</p></details>
+<label class="motion-option"><input id="motion-off" type="checkbox"> Reduce motion</label><section class="lab-tools" aria-label="Trial tools"><button id="offline">Prepare offline test</button><span id="offline-status" role="status">Connect first to prepare this trial.</span><button id="reset">Reset trial</button></section></main></body></html>
