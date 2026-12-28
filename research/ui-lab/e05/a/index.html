@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>E05 · Coolant commissioning</title><link rel="stylesheet" href="base.css"><link rel="stylesheet" href="graphics.css"><link rel="stylesheet" href="motion.css"><link rel="stylesheet" href="work.css"><script defer src="model.js"></script><script defer src="graphics.js"></script><script defer src="app.js"></script><script defer src="offline.js"></script></head>
+<body><main><header class="station"><div><p class="eyebrow">FIELD STATION / SIMULATED LOOP · E05 · v1</p><h1>Coolant commissioning</h1></div><strong id="overall" role="status">Adjustment needed</strong></header>
+<p class="task">Bring all three readings into range, then certify. Record follow-up work as you notice it.</p>
+<section aria-label="Live readings" class="readings" id="readings"></section>
+<div class="workspace"><section class="commissioning" aria-labelledby="controls-title"><h2 id="controls-title">Loop controls</h2><div class="controls" id="controls"></div>
+<section class="actions" aria-label="Commissioning actions"><button class="primary" id="save">Certify loop</button><button id="undo">Undo adjustment</button><button id="reset">Reset trial</button><p id="feedback" role="status"></p></section>
+<p id="saved" class="saved"></p></section>
+<section class="work" aria-labelledby="work-title"><div class="work-heading"><h2 id="work-title">Follow-up work</h2><span id="open-count" role="status">0 unresolved</span></div>
+<form id="finding-form" novalidate><label for="finding-component">Equipment</label><select id="finding-component" required><option value="">Choose equipment</option><option value="valve">Intake valve</option><option value="pump">Pump drive</option><option value="cooler">Cooling fan</option></select>
+<label for="finding-text">Finding <span class="limit">200 characters max</span></label><textarea id="finding-text" maxlength="200" rows="3" placeholder="What needs follow-up?" required></textarea><div class="form-actions"><button class="primary" type="submit">Add finding</button><p id="finding-feedback" role="status"></p></div></form>
+<h3 class="list-heading">Unresolved</h3><ul id="unresolved" class="findings"></ul><p class="empty" id="empty-open">No unresolved findings.</p>
+<h3 class="list-heading">Resolved</h3><ul id="resolved" class="findings"></ul><p class="empty" id="empty-resolved">No resolved findings.</p></section></div>
+<details><summary>How the simulated loop responds</summary><ul><li>Intake increases flow, reduces pressure and reduces temperature.</li><li>Pump increases flow and pressure.</li><li>Cooling reduces temperature.</li></ul><p>Fictional training model, not real equipment instructions. Certification preserves a stable configuration.</p></details>
+<label class="motion-option"><input id="motion-off" type="checkbox"> Reduce motion</label><section class="lab-tools" aria-label="Research tools"><button id="offline">Prepare offline test</button><span id="offline-status" role="status">Connect first to prepare this trial.</span></section></main></body></html>

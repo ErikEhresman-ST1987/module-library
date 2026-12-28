@@ -1,0 +1,25 @@
+.workspace{display:grid;grid-template-columns:minmax(0,1fr);gap:18px;align-items:start}
+.work{padding:16px;background:#1a3239;border:1px solid var(--line);border-radius:8px;min-width:0}
+.work-heading{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;margin-bottom:14px}
+.work h2{font-size:1.2rem}
+#open-count{color:#ffdb8e;font-size:.85rem;font-weight:700}
+#open-count[data-empty=true]{color:var(--muted)}
+#finding-form{display:grid;gap:7px;border-bottom:1px solid var(--line);padding-bottom:14px}
+#finding-form label{color:var(--muted);font-size:.88rem;font-weight:600}
+.limit{font-size:.77rem;font-weight:400;float:right}
+select,textarea{font:inherit;font-size:16px;color:inherit;background:#142b32;border:1px solid #78979b;border-radius:6px;width:100%;min-height:44px;padding:10px}
+textarea{resize:vertical}
+select:focus-visible,textarea:focus-visible{outline:3px solid #ffdb8e;outline-offset:3px}
+.form-actions{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+#finding-feedback{color:#ffdb8e;font-size:.85rem;overflow-wrap:anywhere}
+.list-heading{font-size:.9rem;color:var(--muted);margin:14px 0 7px}
+.findings{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.finding{border:1px solid var(--line);border-left:3px solid #d8b476;border-radius:6px;padding:10px;min-width:0;background:#203a42}
+.finding[data-resolved=true]{border-left-color:#83a88d}
+.finding strong{display:block;font-size:.82rem;color:#dbe6c7}
+.finding p{white-space:pre-wrap;overflow-wrap:anywhere;margin:5px 0 8px}
+.finding button{width:100%;font-size:.88rem}
+.empty{color:var(--muted);font-size:.85rem}
+.component .record{width:100%;margin-top:5px;font-size:.85rem;color:#d6e7e2;background:transparent;border-color:var(--line)}
+@media(min-width:1000px){.workspace{grid-template-columns:minmax(0,1fr) minmax(290px,32%)}.work{margin-top:20px}.component{padding:10px}.paired{gap:5px}.paired button{font-size:.88rem}}
+@media(max-width:650px){.work{padding:12px}.limit{float:none;display:block}}
