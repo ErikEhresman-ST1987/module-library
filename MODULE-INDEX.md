@@ -23,6 +23,7 @@ Fast lookup for reusable parts admitted through the Module Library's Proven Valu
 | **“The app shows the wrong day around midnight,” or “daily items reset on the wrong date.”** | [Local Date Key](modules/local-date-key/) |
 | **“GitHub says I pushed an update, but I don't know whether the website actually deployed.”** | [GitHub Actions Deployment Verification](verification/github-actions-deployment-verification.md) |
 | **“My generated sprite has a colored background,” “background removal erases white details,” or “colored outlines remain around leaves and stems.”** | [Selected-Color Sprite Background Removal](lessons/selected-color-sprite-background-removal.md) — sampled HEX color, enclosed-gap removal, tested edge cleanup, and limits |
+| **“My apps all look generic,” “new features keep getting buried,” or “I want to improve an existing interface without losing what works.”** | [UI/UX Design Method](ui/UI-DESIGN-METHOD.md) and [Selectable Foundations](ui/UI-FOUNDATIONS.md) — approved specialist guidance, not production templates; [research evidence](research/README.md) |
 | **“I have an app idea but need to define what it should become and what it should not do.”** | [Goal Box Base](planning/goal-box-base.md) |
 | **“We've agreed on the goal; how do we choose the technical foundation and first useful piece?”** | [Project Foundation Base](planning/project-foundation-base.md) and [AI Project Planning Instructions](planning/ai-project-planning-instructions.md) |
 | **“We're building tiny technical steps that aren't meaningful to test,” or “the project keeps drifting away from the agreed plan.”** | [AI Project Planning Instructions](planning/ai-project-planning-instructions.md) and [Purpose-driven development](lessons/purpose-driven-development.md) |
@@ -109,6 +110,7 @@ Project-specific validation, state shape, UI, naming, and policy stay with the p
 | Real-time game rendering | [Phaser](technology/phaser.md) |
 | Layered animation and audio | [PixiJS](technology/pixijs.md) |
 | Build and deployment | [Vite](technology/vite.md) |
+| UI/UX design, incremental evolution, and modernization | [UI/UX design method](ui/UI-DESIGN-METHOD.md), [selectable foundations](ui/UI-FOUNDATIONS.md) |
 | Graphics production | [Graphics routing](graphics/START-HERE.md) |
 | Creative and technical narrative | [Narrative routing](narrative/START-HERE.md) |
 | Verification | [Verification routing](verification/START-HERE.md) |

@@ -1,7 +1,7 @@
 # App Development Principles and Methods
-VERSION: 3.5
+VERSION: 3.6
 SOURCE: App Development Principles v3.0 (2026-10-23); approved ML02 authority and ML03 lifecycle; [Space Enterprise development lesson](../lessons/purpose-driven-development.md) and operator-approved refinements.
-STATUS: APPROVED — 2026-12-22 (reasoning-efficient execution and escalation; preserves December 16 purpose-driven refinements).
+STATUS: APPROVED — 2026-12-27 (R09 UI/UX specialist integration; preserves December 22 reasoning-efficient execution and December 16 purpose-driven refinements).
 LIFECYCLE: [AI Project Planning Instructions](../planning/ai-project-planning-instructions.md)
 LIBRARY_OPERATIONS: [START-HERE](../START-HERE.md)
 
@@ -79,6 +79,8 @@ Decision flow: approved outcome → assess safe and complete execution at curren
 **Games:** prioritize the intended player experience, satisfying decisions, meaningful consequences, progression, and replayability as appropriate. Prove a **minimum playable loop**, not merely a technical shell. Avoid unnecessary waiting, manipulative rewards, artificial urgency, or generic mechanics that do not strengthen the approved experience. Test fun through actual play, not code completion or numerical simulation alone.
 
 **Graphics/audio:** select the right rendering and production methods for the known experience. Use the specialist guides only when needed. Protect approved canonical artwork and test final assets in their actual scenes/devices. More graphical complexity is not automatically better.
+
+**UI/UX design:** apply [UI/UX Design Principles and Method](../ui/UI-DESIGN-METHOD.md) and select from [UI Design Foundations](../ui/UI-FOUNDATIONS.md) when applicable. Design the experience and individual identity deliberately; collaborate on provisional interface relationships in Foundation, reassess affected UI/UX proportionately at every meaningful increment, and preserve context, established value and operator control. Obtain human guidance for consequential unresolved choices; propose beneficial functional changes rather than silently alter approved behavior. Verify actual experience as well as engineering. The specialist guidance works within this authority and the existing lifecycle; no universal layout, second process, or automatic retrofit.
 
 ## 7. Verify proportionally, then use and evaluate
 Distinguish **implemented → activated/deployed → verified → used/played → evaluated**. Never report a step as complete without evidence for that step. Automated checks support but do not replace real Safari/iPhone/iPad testing when those environments matter. Check touch targets, orientation, small screens, empty/full states, and accessibility where relevant.

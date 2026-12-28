@@ -1,6 +1,6 @@
 # Project Foundation Base — canonical template
-VERSION: 3.1
-SOURCE: uploaded Foundation Base v3.0 (2026-10-23) and previous library base.
+VERSION: 3.2
+SOURCE: uploaded Foundation Base v3.0 (2026-10-23) and previous library base; approved R09 UI/UX specialist integration (2026-12-27).
 OPERATING_INSTRUCTIONS: [Project lifecycle](ai-project-planning-instructions.md)
 
 Complete only applicable durable contracts. Current implementation state, recovery checkpoint, next slice and verification results belong in PROJECT-CONTINUITY.md, not a parallel ledger.
@@ -18,6 +18,9 @@ If applicable: storage owner/type/key/database, schema version, identity/types/r
 
 ## CONDITIONAL_CONTRACTS
 Only justified contracts: graphical world/asset production, audio, PWA/offline, time/turns/simulation, privacy, accessibility, external services, responsive composition, content pipelines. For graphics as applicable: physical world versus informational UI, reconstruction invariants, minimal asset set, production source, real-device performance. Link specialist references rather than duplicate.
+
+## LIVING_INTERFACE_BLUEPRINT (when applicable)
+Follow [UI Design Method](../ui/UI-DESIGN-METHOD.md) and [Selectable Foundations](../ui/UI-FOUNDATIONS.md). Record proportionate durable experience intent, selected activity foundation(s) and identity intent not evident from source; important activities, priorities, visual anchors, relationships/navigation, provisional grouping, known expansion (committed/anticipated/exploratory), target device/context and consequential constraints. Brainstorm with the human where material, leave grouping evolvable, do not imply a commitment to every feature. Preserve actual implementation evidence and slice results in Continuity; no additional required document. Simple understood interfaces may need only a brief statement.
 
 ## DURABLE_ACCEPTANCE_AND_RECOVERY
 Applicable technical and experiential acceptance standards, protected behavior/data/assets, recovery mechanism and regression boundaries. Actual slice-specific checks/results and last safe checkpoint belong in Continuity.

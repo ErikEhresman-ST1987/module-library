@@ -1,6 +1,6 @@
 # UI Design — R09 consolidation and organizational review
 
-STATUS: PROPOSED — operator approved R09 consolidation review, not governing promotion.
+STATUS: APPROVED AND INTEGRATED — operator approved R09 authoritative integration 2026-12-27. Historical review below retains original proposal wording; current governing specialist documents are [UI Design Method](../ui/UI-DESIGN-METHOD.md) and [Selectable Foundations](../ui/UI-FOUNDATIONS.md).
 DATE: 2026-12-27
 SOURCE: [UI design research](UI-DESIGN-RESEARCH.md), [retained experiments](README.md), existing [development principles](../principles/app-development-principles.md) v3.5 and [lifecycle](../planning/ai-project-planning-instructions.md) v2.2.
 SCOPE: AI-facing reusable design knowledge, applicable to new and existing applications. No production changes, governing changes or automatic adoption authorized by this document.
@@ -156,3 +156,20 @@ On explicit approval of promotion:
 - New AI session with strong existing identity: read source; ask only genuine gaps, retain compact intent beyond code; no extensive identity record by default.
 
 **Decision requested:** Approve the proposed two specialist documents, six umbrella principles, eight selectable foundations/identity catalog and minimal integration plan, or identify revisions. No authoritative documents changed yet. After approval, implement integration as separately verifiable increment; then consider applying it to one existing app/new increment with project-specific approval and actual evaluation.
+
+## R09 integration record — 2026-12-27
+
+Operator approved authoritative integration following review. The canonical specialist sources are [UI Design Method v1.0](../ui/UI-DESIGN-METHOD.md) and [UI Foundations v1.0](../ui/UI-FOUNDATIONS.md). The historical proposal above remains preserved for rationale; read the canonical files for current instructions. Core v3.6, lifecycle v2.3 and Foundation Base v3.2 integrate UI through minimal additions; START-HERE, module index and portal route to them. Goal Box Base and Continuity Base unchanged. No production app, runtime, lab fixture, privacy or deployment setting changed.
+
+### Analytical dry-run review (not new app/device tests)
+
+| Scenario | Review outcome |
+|---|---|
+| Simple tally | A digital instrument; small experience statement; primary tap prioritized; no unnecessary framework/record, verify reach and reversal where applicable. Method admits local integration. |
+| Existing planner | B personal command; inspect source and scope, preserve data and source navigation; direct completion is a separate consequential proposal, not silently added. |
+| Strategy map | F strategic command; critical map anchor protected by P1/P2; stable, adaptive or hybrid selected for purpose; preserve gameplay meaning. |
+| Asset editor | D creative workbench; subject/context/precision plus safe history, editable persistence vs export; all-properties alternative remains available. |
+| Mid-development new feature | Foundation provisional grouping and current source reassessment determine local extension, grouping/promotion or approved recomposition; no default append or forced subdivision. |
+| Fresh AI session, established style | Source + approved records first; consult only material uncertainty; no lengthy identity record if intent is already clear. |
+
+Reviewed all six scenarios against current specialist text and lifecycle links. These are document-level decision traces, not independent AI-session trials, implementation or empirical outcomes. R09 static verification checked 45 newly introduced path references (all resolve), six principles, eight activity foundations, eight identities, unchanged lifecycle sequence, Goal Box/Continuity templates untouched, evidence exceptions retained, and doc/portal-only change scope. Target-application adoption still needs project-specific approval and evaluation.

@@ -119,4 +119,6 @@ Keep documentation proportional to the module. The library should reduce work, n
 
 Use [START-HERE](START-HERE.md) for operating instructions, [Module Index](MODULE-INDEX.md) for discovery, and [Project Continuity](PROJECT-CONTINUITY.md) for current library development status.
 
+UI/UX specialist guidance: [Design Principles and Method](ui/UI-DESIGN-METHOD.md) · [Selectable UI Design Foundations](ui/UI-FOUNDATIONS.md). The approved methodology uses the existing lifecycle; research fixtures are not production modules.
+
 Browser navigation: [Module Library home](https://erikehresman-st1987.github.io/module-library/) · [Research Center](https://erikehresman-st1987.github.io/module-library/research/) · [Research routing](research/README.md).

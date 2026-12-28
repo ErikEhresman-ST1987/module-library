@@ -1,6 +1,6 @@
 # UI Design Research — working record
 
-Status: R01–R07 operator-accepted research; all planned R08 laboratory comparisons implemented and operator experiential evaluations concluded (see scoped evidence and limitations below). R09 consolidation review prepared; governing integration awaits explicit approval. Not governing standards or verified production modules; no automatic retrofit of existing apps.
+Status: R01–R07 operator-accepted research; all planned R08 laboratory comparisons implemented and operator experiential evaluations concluded (see scoped evidence and limitations below). R09 consolidation promoted to approved specialist guidance (see [UI Design Method](../ui/UI-DESIGN-METHOD.md) and [Selectable Foundations](../ui/UI-FOUNDATIONS.md)); historical research remains evidence, not the governing text. Not governing standards or verified production modules; no automatic retrofit of existing apps.
 
 ## Purpose
 Develop our own principle-driven UI methodology and reusable foundations, informed but not dictated by external standards. Reuse engineering while individualizing experience. Three levels: universal foundation, application-family foundation, individual application identity. Favor lightweight, adaptable, touch-friendly implementation and real-device evaluation. Avoid rigid command lists and generic AI aesthetics.
@@ -172,3 +172,8 @@ Both layouts worked really well in the operator's experience; B subject-first pr
 ### R09 consolidation review — 2026-12-27
 
 Operator approved beginning comprehensive synthesis and organizational review before authoritative changes. [R09 consolidation proposal](UI-DESIGN-CONSOLIDATION.md) maps all accepted research to six principles, an AI-directed human-guided execution method within the existing lifecycle, eight selectable activity foundations and identity archetypes, and a traceable existing evidence library. Proposes two specialist documents with minimal core/lifecycle/Foundation routing changes, no duplicate project records and no second lifecycle. Explicitly retains E02 anchor tradeoff, E05 no discernible identity-record benefit and all evidence limitations. Proposal only: governing integration and production changes not authorized by review approval. Await operator decision on promotion/integration.
+
+
+### R09 authoritative integration — 2026-12-27
+
+Operator approved the synthesis and authoritative integration. [UI Design Method](../ui/UI-DESIGN-METHOD.md) v1.0 and [Selectable Foundations](../ui/UI-FOUNDATIONS.md) v1.0 are the current specialist references. Core principles v3.6, lifecycle v2.3 and Foundation Base v3.2 route into the existing lifecycle; Goal Box and Continuity Base are unchanged. Research evidence and retained fixtures continue as references, not production-certified modules. Project-specific adoption and actual applied evaluation remain future work; no production changes.
