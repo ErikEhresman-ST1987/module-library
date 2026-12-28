@@ -1,5 +1,5 @@
 # E05 — AI design continuity
-Status: trial protocol prepared; fresh-session implementations and operator comparison pending. No governing admission.
+Status: independent candidate implementations deployed; initial operator screenshot evidence received; comparative operator feedback pending. No governing admission.
 
 [Shared functional brief](BRIEF.md) · [B identity record](IDENTITY.md) · [Frozen E04 C reference](https://erikehresman-st1987.github.io/module-library/research/ui-lab/e04/c.html).
 
@@ -20,3 +20,20 @@ Candidate A: `research/ui-lab/e05/a/`; candidate B: `research/ui-lab/e05/b/`. Ea
 - Operator preference and reasons, any needed revision; no mandatory winner, no universal conclusion.
 
 The supervising session records actual candidate commit links and deployment, reviews source/layout, requests real-device comparison, then records evidence separately from design inference. E05 pending until independent implementations and operator evaluation. Preserve E01–E04, production and governing standards; R09 remains deferred.
+
+## Independent construction and initial operator screenshot evidence (2026-12-27)
+Operator confirmed A and B were run in separate chats and supplied four landscape tablet Chrome screenshots. Two showed A (side panel), two B (full-width equipment and below-controls follow-up, B label visible). Both preserve dark blue-green precision-instrument identity, live readings, SVG equipment, balanced actions and familiar terminology; screenshots show in-range readings and certified configuration (A 7/6/6, B 7/5/6, both valid). Screenshots are not evidence of all follow-up actions, actual disconnection, reduced-motion behavior or portrait testing. All four show empty finding lists/counts where visible. Exact model/reasoning/context exposure not independently established; candidate READMEs report no sibling or historical research inspection and no human design questions. No winner or user preference yet stated.
+
+| Evidence | A: source + brief | B: source + brief + identity |
+|---|---|---|
+| Implementation | [commit f544787](https://github.com/ErikEhresman-ST1987/module-library/commit/f544787327c06f76a6bf1b8fffec5d21b9868f1f), [Pages run 52199068292](https://github.com/ErikEhresman-ST1987/module-library/actions/runs/52199068292) success | [commit 685977e](https://github.com/ErikEhresman-ST1987/module-library/commit/685977ed57a87fea8919e257900d6e68afae1589), [Pages run 52196245101](https://github.com/ErikEhresman-ST1987/module-library/actions/runs/52196245101) success |
+| Trial | [Open A](https://erikehresman-st1987.github.io/module-library/research/ui-lab/e05/a/) / [A evidence](a/README.md) | [Open B](https://erikehresman-st1987.github.io/module-library/research/ui-lab/e05/b/) / [B evidence](b/README.md) |
+| Source weight, uncompressed runtime incl. worker | 24,223 B | 24,719 B (+496 B, about 2%) |
+| Placement & status | At >=1000 CSS px follow-up shares width with loop controls; unresolved and resolved lists shown; Add finding shares green primary styling with Certify | Loop controls full width; follow-up region below commissioning; inline per-equipment open counts; resolved collapsed; Add finding secondary styling; reset moved to trial tools |
+| Human design questions | None reported | None reported |
+| Verification in candidate records | Model/syntax/mock worker passed; partial deployed desktop interaction, storage, explicit reduced motion, cache readiness and reset passed; full local browser blocked | Model/syntax passed; partial deployed desktop interaction, storage, explicit reduced motion, cache readiness and reset passed; full local browser blocked |
+
+Both deployed runtimes and later evidence-only commits verified via Pages runs (A runtime and evidence; B runtime and evidence; current main before supervisor checkpoint 89e5aa43db642f90383411f84839c698f9935746, run 52199316336 success). Candidate testing was self-reported in separate READMEs; supervisor examined current source/markup/CSS and operator screenshots, not independently replayed browser tests. Neither recorded real disconnect, narrow layout, or actual system reduced-motion checks yet.
+
+### Preliminary comparative interpretation (not operator judgment)
+Strong source and an already coherent baseline support visual continuity even without a written identity. B preserves the original primary equipment width and certification prominence, consistent with the handoff's explicit attention priorities; A provides simultaneously visible follow-up while sacrificing equipment width on large screens. Both use contextual Record finding shortcuts; neither is simply an appended menu. Source inspection shows A guards against unintentionally changing the equipment association of a nonempty draft when a different shortcut is pressed; B's shortcut unconditionally selects the clicked equipment. This is a potential contextual safety difference, not an observed operator failure. B's per-equipment counts and collapsed resolved list improve glanceability/de-emphasis in principle; A's always-visible resolved list and side panel may favor continuous follow-up. User preference, actual workflow coverage and any corrections needed pending. Do not infer causal superiority, human effort savings or generality from two non-blinded fresh chats.
