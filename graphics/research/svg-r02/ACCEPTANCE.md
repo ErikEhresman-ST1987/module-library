@@ -1,0 +1,2 @@
+# SVG-R02 v0.1 — operator acceptance 2026-12-28
+All five checks passed: six buildings render; identities distinguishable without labels; palette switch works; portrait and landscape work; graphical quality suitable for games. Accepted isolated component construction and palette variation. No independent render inspection, numerical performance or authoring-time advantage established. Per-card definitions repeated. Next proposed SVG-R03 deterministic procedural variation; approval required.
