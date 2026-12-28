@@ -1,0 +1,7 @@
+# SVG-R01 — visual quality versus resource cost
+Status: approved experiment; fixture v0.1 committed; acceptance pending.
+Extends existing graphics roadmap and R01–R06, NG-A evidence; does not replace them. No workshop feature or dependency.
+Compare A flat geometry, B layered geometry and lighting, C B plus patterns, D same C appearance with shared groups and use instances. Same five houses, seven trees, road, viewBox and placement. Deterministic JS generates all variants; D additionally reuses rendered definitions. This isolates markup reuse from visual improvement but is not a comparison of authoring time.
+Measure generated SVG UTF-8 bytes, optional browser gzip bytes (not network transfer), explicit SVG descendant count (not expanded instance cost), and 120 idle requestAnimationFrame intervals per visible candidate (not paint time or GPU cost). Repeat on target devices; idle cadence may not distinguish candidates. No full-game performance claim.
+Operator: open index.html in Safari, compare appearance at game scale, confirm C/D equivalent, check portrait/landscape, run cadence button and report preference and anomalies. Record actual device and results. Source article: https://uxdesign.cc/8-tricks-for-svg-optimization-c2c519c10c1e ; technical references: https://developer.mozilla.org/en-US/docs/Web/SVG/Element/use and https://github.com/svg/svgo .
+Next: record verified results here and incorporate validated guidance into graphics/native-svg-css.md and graphics/START-HERE.md as appropriate. No findings promoted yet.
