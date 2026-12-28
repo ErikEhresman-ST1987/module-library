@@ -157,3 +157,8 @@ E05 therefore demonstrates strong identity continuity from existing construction
 ### E06 operator conclusion (2026-12-27)
 
 The operator preferred B in every way and reported comparing portrait and landscape on both phone and iPad. This is strong single-operator experiential evidence for the combined modernization of the bounded utility workflow, not independently measured productivity or a full production functional regression. The comparison supports source-grounded evolutionary reassessment, context-sensitive prioritization and Organizational Economy, while preserving the useful identity and mechanics. Do not assume each individual visual change caused the preference, or that the same arrangement works for every utility. Propose consequential functional changes separately when they could improve the experience. E06 experiential comparison complete; creative-workbench experiment remains proposed before R09. No production or governing changes.
+
+
+### E07 creative workbench design (2026-12-27)
+
+[Comparison](https://erikehresman-st1987.github.io/module-library/research/ui-lab/e07/) · [method and evidence](ui-lab/e07/README.md). Compare conventional all-properties layout vs subject-first contextual inspector, using original three-component editable SVG signal beacon. Same shared native controls, exact settings, preview, local editable state, bounded undo/redo, saved variation, side-by-side comparison, restore and SVG export. Retain explicit selection, no speculative framework or external services. 1,129 model assertions passed; browser/operator evaluation pending. No changes to Game Asset Workshop, previous research fixtures or governing standards. R09 remains subject to operator evaluation and approval.
