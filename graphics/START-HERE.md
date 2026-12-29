@@ -30,3 +30,5 @@ For connected terrain, seeded outdoor maps, buildings, spacecraft/station interi
 For detailed native machinery, vehicles, buildings and spacecraft, consult [reference-informed SVG construction](components/reference-informed-svg.md). Accepted NG-A01 research; use actual render inspection and verify target integration.
 
 For arms that look fused, elbows that bend backward, or hands that must follow tools, see the Gold & Fortune production extension in [articulated motion](components/articulated-motion.md). For NPCs blending into rooms and flat side-view scenes, see [characters](modular-characters.md) and [modular environments](components/modular-environments.md). Accepted project evidence; adapt and verify target.
+
+For high-detail lightweight native graphics, read [SVG-R08 rich native construction](components/rich-native-svg.md) before constructing architecture, organic scenery or animated actors. Quality first, optimize after acceptance; target performance verification required.
