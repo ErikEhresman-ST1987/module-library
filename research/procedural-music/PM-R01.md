@@ -1,0 +1,15 @@
+# Procedural music development — PM-R01
+Status: experimental, operator-authorized 2026-12-29; listening acceptance pending. Not a proven module.
+## Procedure
+1. Operator describes instruments, style, feeling, use and exclusions in ordinary language. No reference file, terminology, extra app or engine required.
+2. AI translates to original score: mode, tempo, meter, harmony, melody, rests, phrasing and dynamics. State assumptions; do not reproduce existing soundtrack.
+3. Construct instrument sounds procedurally with native browser audio for target integration. Start with modest fidelity, not arcade chiptune by default. Distinguish 8-bit PCM from synthesis method. Prefer quality before optimization.
+4. Render a bounded listening sample when possible; verify format, duration, peak and boundaries. Report actual tests and limitations; do not claim audible quality from numeric checks.
+5. Operator evaluates feel, instrument character, repetition and distraction. Refine only what needs improvement. Integrate directly in target game after acceptance or as authorized, with user-initiated playback, volume/mute, clean stop and no save-state coupling. Verify Safari and actual gameplay; record transfer size and performance before claiming lightweight runtime.
+6. Preserve evidence and refine this procedure; do not create a standalone engine or app.
+## First experiment: Medieval Countryside
+80 BPM, 4/4, D Dorian, 16 bars, 48 seconds. Lute-like decaying additive harmonics and recorder-like sustained fundamental with two harmonics and slight phase modulation. No percussion or vocals. Chords MIDI tuples: (50,57,62,65),(48,55,60,64),(55,62,67,71),(50,57,62,65),(53,60,65,69),(48,55,60,64),(55,62,67,71),(50,57,62,65), repeated twice total. Lute eighth-note indices 0,1,2,1,0,1,3,1; duration .62 seconds. Recorder quarter-note pitches by bar (dash rest):
+69 72 74 - / 76 74 72 - / 71 74 76 74 / 69 - 65 - / 69 72 77 76 / 72 69 67 - / 71 69 67 64 / 62 - - - / 74 76 77 - / 76 72 69 - / 71 74 79 76 / 74 - 69 - / 77 76 72 69 / 67 69 72 - / 71 69 64 67 / 62 - - -.
+Recorder duration .66 seconds. Lute harmonics 1–5 amplitudes 1,.42,.23,.1,.06 with exponential decay exp(-t*(3+.9*k)), gain .105; recorder harmonics 1,.19,.10, phase modulation .045 rad at 4.8 Hz, gain .09. Both attack .018s; release lute .045s, recorder .10s. MIDI frequency 440*2^((p-69)/12). Mix modulo loop length; quantize round(128+127*mix) to unsigned 8-bit PCM.
+## Evidence
+Executed Python/NumPy offline synthesis and WAV readback in ChatGPT container: mono, 11025 Hz, 8-bit PCM, 529200 frames, 48 seconds, prequantization peak 0.2370004963, first/last samples both 128. No clipping. Audio sample delivered in conversation, not stored in repo. No browser playback, listening, perceptual seamlessness or game integration verified. This is a rendered preview of the procedure, not an extra application or production engine. Target Crown & County unchanged. Next: operator listening feedback, then native game integration and device verification.
