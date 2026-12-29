@@ -63,6 +63,9 @@ If repository access is unavailable, say so and request access or the relevant f
 Read [Narrative development routing](narrative/START-HERE.md) to distinguish creative, technical and continuity assignments.
 For narrative creation or refinement, retrieve and read [OmniQuest Game Story Foundry](narrative/OMNIQUEST-GAME-STORY-FOUNDRY.md) in full from current main. This is the canonical shared creative execution specification. Use project-local canon, story register, approved direction and resource references as instructed; do not maintain competing project copies. Technical implementation remains separate. Record reusable observed refinements; changes to governing Foundry methodology require human approval. Routine verified non-destructive lesson contributions follow the existing contribution rule. Report unavailable references rather than inventing context.
 
+## Game design and Goal Box direction
+When beginning a game or materially revisiting its goals, enjoyment or creative direction, automatically read [Purposeful Game Design guidance](planning/game-design-guidance.md) alongside the existing Goal Box and project records. The operator need not name the guide. Use it as adaptable starting guidance, not a checklist; refine through normal increments and actual play. No automatic retrofit or separate experiment.
+
 ## UI/UX design and modernization
 For new UI, incremental interface evolution or existing-app modernization, read [UI/UX Design Principles and Method](ui/UI-DESIGN-METHOD.md) and the relevant [Selectable UI Design Foundations](ui/UI-FOUNDATIONS.md). These approved specialist references guide AI-directed, human-guided UI choices within the existing lifecycle. Reassess affected UI at each meaningful increment; consult on consequential unresolved choices and use actual source/evidence. The [research index](research/README.md) preserves bounded examples and limitations, not a catalog of proven production UI modules.
 
