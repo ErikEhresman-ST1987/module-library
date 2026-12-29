@@ -1,0 +1,11 @@
+# SVG-R06d — consolidated acceptance
+2026-12-28: operator screenshot of deployed v0.7 in Chrome and explicit verdict: 'B is the winner'. Accept B as preferred architectural reference, not photorealistic or performance-certified. A 39373 bytes/316 elements; B 44269/358. Reference: materials/index.html and materials/README.md.
+## AI construction instructions
+1. Define physical dimensions and shared anchors before decoration. Use a single projection p(x,y,z)=[80+x+.55y,188-.32y-z] for this reference; adapt camera and dimensions to asset. Derive roof height from ridge and slope, not independent screen coordinates.
+2. Construct visible planes in occlusion order. Derive openings, trim, chimney base, masonry and tiles from surface coordinates. Check junctions visually.
+3. Add meaningful dimensional features, projected sills, cap thickness, step faces, material gradients and restrained weathering. Avoid dense arbitrary marks: operator saw only grass difference between earlier C/D despite doubled source size.
+4. Use deterministic variation, reusable patterns and gradients where appropriate. Soft radial ground shadows improved perceived depth without blur filters.
+5. Round projected coordinates to two decimals for this viewBox; v0.5 reduced source 51774 to 38594 bytes with no obvious detail loss in screenshot. Recheck at target scale.
+6. Verify generated SVG, references, visible alignment, normal/game size and runtime under representative scene load. Count all opening tags consistently. Source bytes are not transfer size or runtime cost.
+## Evidence and limits
+v0.4 operator reported much richer but alignment off. v0.6 unified geometry improved visible alignment but simplified materials. v0.7 restores materials and wins operator comparison. Screenshot confirms normal-size deployment/rendering, not physical Safari, compressed size, runtime performance or pixel equivalence. Preserve fixtures. Next proposed R06e natural landscapes, vegetation and water; defer R07 optimization until high-fidelity series complete.
