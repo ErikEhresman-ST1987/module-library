@@ -44,3 +44,6 @@ Future categories: materials, lighting, effects, articulated motion, geometry, t
 
 ## Gold & Fortune production evidence (2026-12-08)
 [Independent object-constrained arms](articulated-motion.md), [readable NPCs](../modular-characters.md), and [side-view interiors/work scenes](modular-environments.md) extend existing protocols with operator-accepted G02a–d evidence and failed-approach lessons. 392 sampled chain checks passed during consolidation; no standalone browser verification or replacement of R05/R06.
+
+## SVG-R08 rich native construction (2026-12-28)
+[Rich native SVG/CSS construction](rich-native-svg.md) — quality-first architectural and organic geometry, coordinated motion, modular variation and measured optimization. Accepted isolated visual and iPad Chrome cadence evidence; target production and Safari verification required. See [research roadmap](../AI-GRAPHICS-RESEARCH-ROADMAP.md) for closure.
