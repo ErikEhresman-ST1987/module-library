@@ -126,3 +126,6 @@ Human accepted NG-A01a–e and approved consolidation. [Reference-informed SVG p
 
 ## Graphics research pass 2 — 2026-12-09
 Human approved source analysis and directed low-hanging fruit first, lightweight throughout. [Pass 2 research roadmap](AI-GRAPHICS-RESEARCH-PASS-2.md) records revised order and resource gates. P2-02a materials first, separate implementation approval required. Existing accepted protocols remain authoritative; no production changes or new dependencies authorized.
+
+## SVG-R01–R08 consolidation — 2026-12-28
+User revised quality objective: pursue greater detail and realism while retaining lightweight construction, rather than treating minimum bytes as the goal. R08 approved and consolidated in [rich native SVG construction](components/rich-native-svg.md), linked from START-HERE. Accepted isolated visual and iPad Chrome cadence evidence; target production and Safari verification remain required. No new workshop feature authorized. Preserve research fixtures and earlier historical goals as provenance.
