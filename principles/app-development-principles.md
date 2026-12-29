@@ -1,7 +1,7 @@
 # App Development Principles and Methods
-VERSION: 3.6
+VERSION: 3.7
 SOURCE: App Development Principles v3.0 (2026-10-23); approved ML02 authority and ML03 lifecycle; [Space Enterprise development lesson](../lessons/purpose-driven-development.md) and operator-approved refinements.
-STATUS: APPROVED — 2026-12-27 (R09 UI/UX specialist integration; preserves December 22 reasoning-efficient execution and December 16 purpose-driven refinements).
+STATUS: APPROVED — 2026-12-29 (purposeful game design Goal Box refinement; preserves prior UI/UX, reasoning-efficient execution and purpose-driven refinements).
 LIFECYCLE: [AI Project Planning Instructions](../planning/ai-project-planning-instructions.md)
 LIBRARY_OPERATIONS: [START-HERE](../START-HERE.md)
 
@@ -76,7 +76,7 @@ Decision flow: approved outcome → assess safe and complete execution at curren
 ## 6. Design for the actual operator or player
 **Productivity:** prioritize reliability → ease → speed → clarity → appearance. Reduce friction in the primary workflow (often under 30 seconds where appropriate), keep relevant information visible, and avoid surprise hiding, deletion, reordering, or automation. Use calm, touch-friendly interfaces; validate on the intended devices.
 
-**Games:** prioritize the intended player experience, satisfying decisions, meaningful consequences, progression, and replayability as appropriate. Prove a **minimum playable loop**, not merely a technical shell. Avoid unnecessary waiting, manipulative rewards, artificial urgency, or generic mechanics that do not strengthen the approved experience. Test fun through actual play, not code completion or numerical simulation alone.
+**Games:** prioritize the intended player experience, satisfying decisions, meaningful consequences, progression, and replayability as appropriate. Prove a **minimum playable loop**, not merely a technical shell. Avoid unnecessary waiting, manipulative rewards, artificial urgency, or generic mechanics that do not strengthen the approved experience. Test fun through actual play, not code completion or numerical simulation alone. Automatically consult [Purposeful Game Design guidance](../planning/game-design-guidance.md) when establishing or materially revisiting a game Goal Box. Establish anticipated enjoyment, player purpose and worthwhile outcomes without over-designing; treat direction as provisional and refine through meaningful increments and actual play. Guidance is adaptable, not a mandatory formula or separate process.
 
 **Graphics/audio:** select the right rendering and production methods for the known experience. Use the specialist guides only when needed. Protect approved canonical artwork and test final assets in their actual scenes/devices. More graphical complexity is not automatically better.
 
