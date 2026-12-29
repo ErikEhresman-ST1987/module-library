@@ -24,3 +24,5 @@ R01–R06 and NG-A/NG-B are accepted within their recorded isolated scopes; P2-0
 ### R09 UI design consolidation
 
 [Consolidation and organizational review](UI-DESIGN-CONSOLIDATION.md) — proposed specialist principles, AI-guided method, selectable foundations/identity and governing integration plan, grounded in completed R08 operator evaluations. Operator-approved integration completed; current specialist authority: [UI Design Method](../ui/UI-DESIGN-METHOD.md) and [Selectable Foundations](../ui/UI-FOUNDATIONS.md). The review is retained for traceability, not a competing governing standard or production module.
+
+- [GD-R01 Purposeful Game Design research](game-design/GD-R01.md): bounded literature and six-project comparison; operator-approved consolidation into [Purposeful Game Design guidance](../planning/game-design-guidance.md). Living guidance, not controlled causal validation; ordinary development and play drive refinement.
