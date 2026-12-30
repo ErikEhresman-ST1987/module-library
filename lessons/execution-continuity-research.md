@@ -1,5 +1,5 @@
 # Execution continuity: premature termination and recovery
-VERSION: 1.0
+VERSION: 1.1
 APPROVED: 2026-12-30 (E04)
 AUTHORITY: [Development Principles §4](../principles/app-development-principles.md).
 
@@ -20,3 +20,24 @@ E03b: established Crown & County development conversation, existing procedure an
 
 ## Limits and ongoing observation
 Four successful runs did not reproduce the original failure. Neither notification suppression nor explicit continuation demonstrated superiority; normal notifications and integrated development are compatible with success. Retain Instant default, notifications, native verification and proven CI fallback. During ordinary development record actual failed operation/error, last checkpoint, additional operator prompts, recovery, test/commit/deployment evidence and unresolved uncertainty when relevant. Avoid mandatory extra logging for successful routine work. Reassess only when new evidence warrants it.
+
+## E05 — operator-paced recovery trial (2026-12-30)
+Operator-approved fallback following repeated premature stops during Crown & County R05a-1. The operator hypothesized a limit on hidden execution iterations in Instant; this remains unverified. The practical intervention was to deliberately end turns after one or two meaningful operations, report verified progress and the exact next action, and await a simple continuation prompt. This is a recovery mode, not a replacement for autonomous execution when that works, nor a new design approval gate.
+
+### Procedure
+1. Preserve the approved outcome, branch, release boundary and safety constraints. Identify the last verified checkpoint.
+2. Execute one or two coherent operations in Instant, including readback where practical. Do not substitute planning for an operation.
+3. Report actual results, pending checks, concrete errors and the next action. Await operator continuation deliberately; distinguish this from unexplained premature termination.
+4. On continuation resume the pending operation, not discovery or approval. For asynchronous CI/deployment, check the exact revision and report pending status rather than claiming completion.
+5. Keep full regression, publication and real-device acceptance standards. Return to autonomous execution when reliable; escalate only for a concrete unresolved need. Do not fragment releases merely to fit checkpoints.
+
+### Observed evidence and error recovery
+- R05a-1 directed diplomacy, accepted/refused proposals and persistent per-house correspondence implemented on verify/crown-county-r05a-1. Repeated operator-paced turns progressed through implementation, regression, recovery and publication without reasoning escalation. This is observational evidence, not a controlled causal comparison.
+- No branch CI runs and a workflow-directory lookup returned 404. Added branch-only native CI, then Chromium/Playwright browser CI; excluded temporary workflow from publication.
+- Browser run 52824283742 timed out after 120 seconds: logs showed double-escaped completion regex. Replaced it with literal completion detection, added timeout output, independently verified correction f58ce465da3d63824f04a37f3fc9fac2b93fbec0. Run 52825503799 passed both suites.
+- Version bump exposed one native regression failure (65/66); browser passed. Inspection showed the test correctly read release.json, which still held the old version. Updated metadata, not the test. Final candidate 4822ee71003e7962563d1bd3a88a143e5a25f20f passed both jobs in [run 52828413274](https://github.com/ErikEhresman-ST1987/idle-world/actions/runs/52828413274): 66 native and 11 browser tests. Preserve release consistency assertions.
+- Promoted exactly ten preview files, excluding diagnostic workflow, with expected-parent guarded main update. All 54 preview file hashes matched the tested candidate. Publication commit 306f97ffece506ce2927da6c12fdcf76c916d761; [Pages run 52828697274](https://github.com/ErikEhresman-ST1987/idle-world/actions/runs/52828697274) build/report/deploy jobs succeeded. Standard game and storage namespace unchanged.
+- GitHub connector rejected direct hosted release.json retrieval because the Pages host was outside its supported instance. This is a capability boundary, not a deployment failure. Hosted version readback and physical-device acceptance remained pending at this record.
+
+### Conclusion
+Operator-paced checkpoints were an effective practical fallback in this development session, including recovery from genuine test and tooling errors. They impose additional operator interaction, so use when repeated unexplained termination makes ordinary autonomous work unreliable. No evidence establishes the operator's proposed platform cause, an iteration limit, or superiority across all tasks. Retain the E04 autonomous default and distinguish intentional checkpoints from failures. Record actual outcomes rather than attributing success to a speculative cause.
