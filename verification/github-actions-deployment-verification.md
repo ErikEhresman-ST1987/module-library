@@ -105,3 +105,7 @@ The job details confirmed success for `npm install`, `npm test`, `npm run build`
 - For multiple workflows, explicitly match the deployment workflow and intended SHA.
 - GitHub Actions completion does not guarantee immediate CDN propagation, installed PWA activation, or real-device functionality.
 - Never ask the user to inspect GitHub manually before trying the connected workflow-runs collection.
+
+## Troubleshooting: recursive tree lookup rejects slash-containing branch refs
+
+Observed during Crown & County R05a-2 (2026-12-30): generic fetch of /git/trees/verify%2Fcrown-county-r05a-2?recursive=1 returned HTTP 400, "GitHub Fetch URL contains an invalid repository path." The branch itself remained accessible through fetch_file. Resolve the intended branch to its exact commit SHA using a supported ref lookup or verified commit result, then request /git/trees/<commit-sha>?recursive=1. The same lookup using commit 66349ea9c6c517eef2d6eaf18c343ffa94548e4e succeeded and returned the test-file inventory. Verify the SHA is the intended revision; do not silently substitute main. A guessed test filename subsequently returned 404; use the returned inventory rather than guessing filenames. These are bounded lookup errors, not evidence of lost repository access or a platform-wide execution failure.
