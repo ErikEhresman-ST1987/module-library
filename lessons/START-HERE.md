@@ -1,6 +1,6 @@
 # Troubleshooting and reusable lessons
-VERSION: 1.1
-APPROVED: 2026-12-16
+VERSION: 1.2
+APPROVED: 2026-12-30
 AUTHORITY: [root START-HERE](../START-HERE.md), approved project Foundation and [Development Principles](../principles/app-development-principles.md).
 ## DIAGNOSE
 1. Translate user's symptom into candidate causes internally. Search [Problems We've Solved](../MODULE-INDEX.md#problems-weve-solved) and relevant specialist references before repeating attempts.
@@ -8,9 +8,11 @@ AUTHORITY: [root START-HERE](../START-HERE.md), approved project Foundation and 
 3. Inspect actual relevant source/configuration/evidence. Separate confirmed cause from hypothesis; a plausible prior fix is not proof of current cause.
 4. Choose smallest coherent correction that can be verified and recovered. Avoid unrelated refactors, data clearing, reinstalling or replacing proven architecture as first response. If confidence is inadequate, isolate uncertainty under the approved safe-success rule.
 5. Verify original symptom, relevant regressions and protected state. If a correction fails, retain evidence and reassess the cause. Do not make another speculative correction without new diagnostic evidence. If the cause cannot be established, isolate the failure, introduce appropriate diagnostics, or disclose the blocker. Report blockers and untested paths.
+6. Distinguish an actual failed operation from premature execution termination (approved work remains and no evidenced blocker explains the stop). Resume from the last verified checkpoint; do not invent a cause or request routine reapproval. See the execution continuity route below.
 ## KNOWN_ROUTES
 | Symptom | Retrieve |
 |---|---|
+| Approved execution stops after planning/inspection, or repeatedly needs continuation prompts | [Execution continuity research and recovery](execution-continuity-research.md), [Instant execution case study](instant-execution-case-study.md) |
 | Commit exists but live site is old or blank | [Deployment verification](../verification/github-actions-deployment-verification.md), [Vite](../technology/vite.md) |
 | Installed app detects update but stays old, or static shell loads without dynamic UI | [Stale asset recovery](pwa-stale-asset-recovery.md), [versioned build](../modules/versioned-offline-build/) |
 | New worker expects missing files | [Shell release order](pwa-release-order.md) |
