@@ -1,7 +1,7 @@
 # App Development Principles and Methods
-VERSION: 3.8
+VERSION: 3.9
 SOURCE: App Development Principles v3.0 (2026-10-23); approved ML02 authority and ML03 lifecycle; [Space Enterprise development lesson](../lessons/purpose-driven-development.md) and operator-approved refinements.
-STATUS: APPROVED — 2026-12-30 (E04 execution continuity refinement; preserves prior Goal Box, UI/UX and reasoning-efficient execution standards).
+STATUS: APPROVED — 2026-12-31 (fragmentation prevention and change completeness; preserves prior standards).
 LIFECYCLE: [AI Project Planning Instructions](../planning/ai-project-planning-instructions.md)
 LIBRARY_OPERATIONS: [START-HERE](../START-HERE.md)
 
@@ -36,6 +36,8 @@ Then state the purpose, intended mature experience, core workflow/gameplay loop,
 Choose technology for the intended mature experience, target devices, likely scale, and development needs; do not force an inadequate tool to fail first. Identify the actual owners of state, transitions, persistence, lifecycle, rendering, interaction, assets, and delivery **only where applicable**. Keep one authoritative source of truth for consequential state. Typical flow: user intent → owner validates → state changes → persistence as needed → presentation.
 
 Use separate concerns where that makes the system easier to understand and change; avoid giant mixed-purpose files, needless tiny wrappers, speculative managers, and framework-by-default thinking. Define seams for **known** future pressure. Inspect current code and recovery points before modifying an existing project. Stop architecture planning when a meaningful next result can be built, checked, and recovered safely.
+
+**Fragmentation prevention:** Before development, identify the authoritative repository, branch and project directory using existing continuity and actual files. Keep related new files in reasonably logical established locations; isolate research without creating unnecessary competing implementations. Apply to new and existing projects going forward. Accept harmless historical imperfections; do not move files or restructure functioning software merely for consistency, precision or appearance. Correct structure only for a demonstrated practical problem, within approved scope and with recovery and verification. No universal hierarchy or new documentation requirement.
 
 ## 4. Choose meaningful increments, sized by uncertainty
 Select the **smallest complete, useful, evaluable result** that advances the intended experience or proves an important assumption. First define what makes the result meaningful; then bound it enough to diagnose and verify. Do not split a complete interaction into technical fragments simply because it crosses files or systems. Each player- or operator-facing increment must have a distinct experiential purpose and answer a meaningful evaluation question; feature completion alone is insufficient. Combine complementary capabilities when separate increments would not yield useful independent evidence or progress. Internal proof, diagnostics and implementation subdivisions are useful when they reduce risk, but do not require separate operator approval or releases within authorized scope.
@@ -86,6 +88,8 @@ Decision flow: approved outcome → assess safe and complete execution at curren
 
 ## 7. Verify proportionally, then use and evaluate
 Distinguish **implemented → activated/deployed → verified → used/played → evaluated**. Never report a step as complete without evidence for that step. Automated checks support but do not replace real Safari/iPhone/iPad testing when those environments matter. Check touch targets, orientation, small screens, empty/full states, and accessibility where relevant.
+
+**Change completeness:** Before implementation, identify the potentially affected files and dependencies proportionately to the change (including entry points, imports, assets, persistence, previews, offline/cache and release references where applicable). During implementation, update the affected dependencies. Before regression testing, compare actual changed paths against the expected affected files, inspect relevant references and account for omissions or unexpected changes; verify committed paths where applicable. Do not assume every candidate file needs modification. Retain existing regression and release checks as independent safeguards. Use existing continuity when a material location or dependency changes; no separate mandatory inventory, tooling or operator intervention. Evaluate effectiveness through normal development, especially recurring omissions; do not claim guaranteed AI compliance.
 
 For each change, test its behavior, affected regression baseline, meaningful failure/conditional paths, and relevant persistence, device, deployment, or offline behavior. Use repeatable automated checks when they reduce recurring work; no universal framework or coverage quota. Report tests actually run, failures, untested cases, and limitations. A passing build is not proof of a successful experience.
 
