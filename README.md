@@ -78,27 +78,9 @@ These are practical judgment questions, **not a bureaucratic checklist**. Small 
 
 Clear responsibility, low coupling, adaptability, and repeated use are helpful qualities, **not admission prerequisites**. Preserve only what has evidence and a plausible future use; do not fill the library with hypothetical or trivial material.
 
-## Extraction Rules
+## Operating and contribution procedure
 
-- Build for the current project first.
-- Extract when real value is demonstrated and future reuse is plausible; a second project is not necessary.
-- Extract the smallest coherent capability that provides useful reuse.
-- Prefer one clear responsibility and a small documented interface.
-- Preserve project-specific behavior in the project.
-- Do not create chains of tiny wrappers merely to call code "modular."
-- Do not force an existing project to adopt a library module simply because the module exists.
-- A future project may copy, import, or adapt a module according to what produces the lowest-maintenance result.
-- When a module evolves, protect proven behavior and avoid adding options for imagined consumers.
-
-## Contribution approval rule
-
-Follow the canonical contribution and approval procedure in [START-HERE](START-HERE.md). Routine verified non-destructive learning does not require separate approval.
-
-## Candidate Workflow
-
-**Project need → demonstrated value and evidence → Proven Value and Reuse Test → preserve/extract → document verification and limits → make available for future projects**
-
-When beginning a future project, inspect this library for useful proven starting points. Library presence is evidence that a capability has been useful before; it is not evidence that the current project needs it.
+[START-HERE.md](START-HERE.md) is the authoritative procedure for retrieval, extraction, integration, verification, contributions and approval. Build for the current project first; preserve demonstrated value rather than speculative abstractions. Existing working projects are not automatically back-ported.
 
 ## Module Documentation
 
