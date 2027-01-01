@@ -18,6 +18,7 @@ Fast lookup for reusable parts admitted through the Module Library's Proven Valu
 | **“I added another game story and don't want my old stories or saved game to disappear,” or “I want to test a story without setting up another website.”** | [Story Addition, Save Compatibility and Branch Testing](lessons/story-addition-save-compatibility-and-branch-testing.md) |
 | **“I need to back up my app's information to a file and restore it later.”** | [JSON Backup File](modules/json-backup-file/) |
 | **“My app forgets what I entered after I close or reopen it.”** | [Local JSON State](modules/local-json-state/) — assess whether persistence is the actual cause before applying |
+| **“I need connected regions, reliable recovery from interrupted saves, legal moves, or a forecast that matches actual rules.”** | [Crown & County implementation references](lessons/crown-county-implementation-references.md) — source-extracted patterns, verified in source; adapt and test locally |
 | **“An update should not erase my saved information,” or “I don't want app versions confused with saved-data versions.”** | [Storage Key Is Not the Release Version](lessons/storage-key-is-not-release-version.md) and [Local JSON State](modules/local-json-state/) |
 | **“A name or note containing special characters displays incorrectly in generated page content.”** | [HTML Escape](modules/html-escape/) — applies to text inserted into generated HTML strings |
 | **“The app shows the wrong day around midnight,” or “daily items reset on the wrong date.”** | [Local Date Key](modules/local-date-key/) |
