@@ -3,18 +3,27 @@
 **Audience:** Any ChatGPT development chat or project using this repository.
 **Purpose:** Use proven parts and contribute verified learning without imposing a framework on projects.
 
-## First-read sequence
-Resolve the designated target repository and branch. Retrieve only task-relevant specialist material; do not recursively load the entire library.
-1. Read this file for library operations. For development and project planning, read [App Development Principles and Methods](principles/app-development-principles.md), the canonical cross-project standards. [README.md](README.md) provides repository orientation and the Proven Value and Reuse Test.
-2. Consult [MODULE-INDEX.md](MODULE-INDEX.md) to find relevant code, templates, verification recipes, lessons, and planning guidance.
-3. Read the actual item's contract, source, verification and limits before deciding to use it.
-4. For new or continuing sustained projects, follow [AI Project Planning Instructions](planning/ai-project-planning-instructions.md), the canonical lifecycle. Retrieve [Goal Box Base](planning/goal-box-base.md), [Project Foundation Base](planning/project-foundation-base.md), and [Project Continuity Base](planning/project-continuity-base.md) as applicable. Existing projects resume from their local PROJECT-CONTINUITY.md and governing documents, checking actual code and verification evidence.
+## First-read sequence and task routing
+Resolve the designated target repository and branch. Read this entry, then retrieve only task-relevant material; do not recursively load the library. For development and project planning read [App Development Principles and Methods](principles/app-development-principles.md), the canonical cross-project standards. Consult [Module Index](MODULE-INDEX.md) for discovery and read the selected item's actual contract, source, verification and limits. [README](README.md) owns orientation and the Proven Value and Reuse Test.
+
+| Assignment | Additional retrieval |
+|---|---|
+| New sustained project | [Canonical lifecycle](planning/ai-project-planning-instructions.md), [Goal Box](planning/goal-box-base.md), [Foundation](planning/project-foundation-base.md), [Continuity Base](planning/project-continuity-base.md) as applicable; follow existing approval sequence. |
+| Resume sustained project | Local PROJECT-CONTINUITY.md, governing Goal Box/Foundation, [canonical lifecycle](planning/ai-project-planning-instructions.md), relevant actual code and verification evidence. |
+| New game or material change to game goals/enjoyment | [Purposeful Game Design](planning/game-design-guidance.md) alongside Goal Box and project records. Adapt through actual play; no extra checklist, experiment or automatic retrofit. |
+| Brainstorming or technology choice | [Capability Discovery](technology/CAPABILITY-DISCOVERY.md); compare candidates and evidence, retrieve relevant specialist guides. Apply canonical OFFLINE_SELECTION_RULE; connected and partial-offline models permitted when justified. |
+| New UI, interface evolution or modernization | [UI Design Method](ui/UI-DESIGN-METHOD.md) and relevant [Selectable Foundations](ui/UI-FOUNDATIONS.md). Reassess affected UI each meaningful increment; consult on consequential unresolved choices. [Research index](research/README.md) is bounded evidence, not production modules. |
+| Graphics selection, creation or integration | [Graphics routing](graphics/START-HERE.md), relevant canonical protocols and centralized workshop contracts when applicable. |
+| Narrative creation or refinement | [Narrative routing](narrative/START-HERE.md), then read [OmniQuest Game Story Foundry](narrative/OMNIQUEST-GAME-STORY-FOUNDRY.md) in full from current main. Use project-local canon, story register, approved direction and resources; no competing copies. Technical implementation separate. |
+| Technical narrative or continuity assignment | [Narrative routing](narrative/START-HERE.md) distinguishes creative, technical and continuity work; retrieve applicable local records. |
+| Implementation acceptance or release | [Verification](verification/START-HERE.md) and applicable recipes. |
+| Failure or recurring friction | Problem-first discovery below, then [Troubleshooting](lessons/START-HERE.md); preserve evidence, protected data and recovery checkpoints. |
+| Reusable knowledge harvest | Contribution and evidence rules below; use README's Proven Value and Reuse Test. |
+
+Routes are cumulative only when relevant. The operator need not name specialist guides. Report unavailable references rather than inventing context. Governing specialist methodology changes require human approval; routine verified non-destructive contributions follow the existing rules.
 
 ## Problem-first discovery — required
 The user describes a problem, symptom, frustration, or desired outcome in ordinary language. **Do not require the user to know or supply technical terminology, module names, file paths, or implementation details.** Translate their description into possible technical causes and search terms internally; search the [Problems We've Solved](MODULE-INDEX.md#problems-weve-solved) section first, then scan the rest of the index and linked lessons/modules for related symptoms and goals. Check plausible matches, including alternatives and known failures, before recommending reuse. Explain the result in the user's language, with technical names only when they help implementation. If no match exists, say so; do not invent a prior solution.
-
-## Capability discovery
-For brainstorming, technology selection or an unfamiliar desired experience, consult [Capability Discovery](technology/CAPABILITY-DISCOVERY.md). Compare relevant candidates and evidence; read actual specialist guides only when applicable. Apply the canonical OFFLINE_SELECTION_RULE; connected and partial-offline models are permitted when justified.
 
 ## Retrieve and apply (library → project)
 - At project startup, before a relevant capability is built, and when debugging recurring friction, check the library for a proven starting point.
@@ -58,22 +67,6 @@ This library is a **toolbox and development touchstone, not a framework**. The p
 
 If repository access is unavailable, say so and request access or the relevant files rather than claiming the library was consulted.
 
-
-## Narrative development — OmniQuest
-Read [Narrative development routing](narrative/START-HERE.md) to distinguish creative, technical and continuity assignments.
-For narrative creation or refinement, retrieve and read [OmniQuest Game Story Foundry](narrative/OMNIQUEST-GAME-STORY-FOUNDRY.md) in full from current main. This is the canonical shared creative execution specification. Use project-local canon, story register, approved direction and resource references as instructed; do not maintain competing project copies. Technical implementation remains separate. Record reusable observed refinements; changes to governing Foundry methodology require human approval. Routine verified non-destructive lesson contributions follow the existing contribution rule. Report unavailable references rather than inventing context.
-
-## Game design and Goal Box direction
-When beginning a game or materially revisiting its goals, enjoyment or creative direction, automatically read [Purposeful Game Design guidance](planning/game-design-guidance.md) alongside the existing Goal Box and project records. The operator need not name the guide. Use it as adaptable starting guidance, not a checklist; refine through normal increments and actual play. No automatic retrofit or separate experiment.
-
-## UI/UX design and modernization
-For new UI, incremental interface evolution or existing-app modernization, read [UI/UX Design Principles and Method](ui/UI-DESIGN-METHOD.md) and the relevant [Selectable UI Design Foundations](ui/UI-FOUNDATIONS.md). These approved specialist references guide AI-directed, human-guided UI choices within the existing lifecycle. Reassess affected UI at each meaningful increment; consult on consequential unresolved choices and use actual source/evidence. The [research index](research/README.md) preserves bounded examples and limitations, not a catalog of proven production UI modules.
-
-## Graphics development
-For graphics selection, construction, preparation or integration, read [Graphics selection and production](graphics/START-HERE.md) and relevant canonical protocols. Retrieve the centralized workshop contracts when using the workshop.
-
-## Verification and troubleshooting
-For implementation acceptance, retrieve [Verification](verification/START-HERE.md) and applicable recipes. For failures or recurring friction, follow [Troubleshooting](lessons/START-HERE.md) after problem-first discovery. Preserve actual evidence, protected data and recovery checkpoints; contribute useful lessons under the existing contribution procedure.
 
 ## Universal knowledge ownership
 Apply [UNIVERSAL_KNOWLEDGE_OWNERSHIP](PROJECT-FOUNDATION.md#universal_knowledge_ownership). Store reusable knowledge directly in this library; external project references are provenance or implementation evidence, not substitutes for shared instructions. Keep project-specific records and actual implementation local.
