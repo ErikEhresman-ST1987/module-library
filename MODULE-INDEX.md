@@ -21,6 +21,7 @@ Fast lookup for reusable parts admitted through the Module Library's Proven Valu
 | **“An update should not erase my saved information,” or “I don't want app versions confused with saved-data versions.”** | [Storage Key Is Not the Release Version](lessons/storage-key-is-not-release-version.md) and [Local JSON State](modules/local-json-state/) |
 | **“A name or note containing special characters displays incorrectly in generated page content.”** | [HTML Escape](modules/html-escape/) — applies to text inserted into generated HTML strings |
 | **“The app shows the wrong day around midnight,” or “daily items reset on the wrong date.”** | [Local Date Key](modules/local-date-key/) |
+| **“My tests pass but the game fails to open or buttons do not work in the browser.”** | [Browser regression CI reference](templates/browser-regression-ci/) — early syntax checks, native tests, actual Chromium interactions and isolated persistence checks; adapt and verify |
 | **“GitHub says I pushed an update, but I don't know whether the website actually deployed.”** | [GitHub Actions Deployment Verification](verification/github-actions-deployment-verification.md) |
 | **“My generated sprite has a colored background,” “background removal erases white details,” or “colored outlines remain around leaves and stems.”** | [Selected-Color Sprite Background Removal](lessons/selected-color-sprite-background-removal.md) — sampled HEX color, enclosed-gap removal, tested edge cleanup, and limits |
 | **“My apps all look generic,” “new features keep getting buried,” or “I want to improve an existing interface without losing what works.”** | [UI/UX Design Method](ui/UI-DESIGN-METHOD.md) and [Selectable Foundations](ui/UI-FOUNDATIONS.md) — approved specialist guidance, not production templates; [research evidence](research/README.md) |
@@ -72,6 +73,7 @@ Project-specific validation, state shape, UI, naming, and policy stay with the p
 
 | Item | Function | Proven in |
 |---|---|---|
+| [Browser regression CI reference](templates/browser-regression-ci/) | Exact source workflow for native and Chromium verification, with adaptation guidance; not a drop-in generic template. | Crown & County P03a (exact revision CI verified) |
 | [PWA Manifest Template](templates/pwa-manifest/) | Baseline installable-PWA manifest using relative GitHub-Pages-safe routing and project-owned appearance/icon metadata. | Personal Dashboard; Follow-Up Tracker; Simple Notebook; Hall Cleaning List; Stranded Colony |
 
 ## Verification Recipes
