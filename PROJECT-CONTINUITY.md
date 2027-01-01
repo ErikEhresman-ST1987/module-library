@@ -18,7 +18,7 @@ Shared development principles, reference information and proven parts bin, not a
 - Crown & County harvest ML-C&C-01–03 completed and readback verified: [UI improvement record](ui/UI-DESIGN-METHOD.md), [exact CI reference](templates/browser-regression-ci/README.md), [source implementation references](lessons/crown-county-implementation-references.md), indexed in [Module Index](MODULE-INDEX.md). Source-verified examples are not independently tested generic modules. No game changes.
 
 ## ACTIVE_INCREMENT
-ML-O01 — operator-approved authority and continuity audit. Current governing headers, Foundation ownership, R09 integration status, game-design guidance, execution research and P2-02a outstanding record retrieved. Four stale version labels in the former current-state summary and superseded UI research narrative reconciled here. No governing rules, code, paths or research evidence changed. Scope is targeted, not exhaustive repository conflict or link audit. Completion requires independent readback of this document.
+ML-O01 completed and independently readback verified: four stale version labels reconciled and continuity compacted (commit 6f2e734dbdd6ad90dd468f7f613afb4e3a0c3edc). ML-O02 operator-approved routing refinement implemented and readback verified: START-HERE task table consolidates existing conditional routes (c05499ba5787db14fb1a825eb89bec11220e9f78); README delegates duplicated operating procedure to canonical entry (bb14cda4895d6c6e06ef2ba2174da2ca9e74dac6). No new governing rules, runtime code or directory changes. Practical retrieval benefit not yet tested.
 
 ## PROTECTED_BEHAVIOR_AND_LIMITS
 - Preserve existing proven modules, canonical contracts, accepted research fixtures and project-specific data/behavior. No automatic backports.
@@ -35,4 +35,4 @@ ML-O01 — operator-approved authority and continuity audit. Current governing h
 - [Earlier pre-compaction history](https://github.com/ErikEhresman-ST1987/module-library/blob/1df109ee8055fa1ab8c6273ceea39db0a01f244a/PROJECT-CONTINUITY.md): ML01 audit, ML09–ML11 evidence and historical graphics checkpoints. Historical proposals are not current authorization.
 
 ## CONTINUATION_CHECKPOINT
-After ML-O01 readback and operator acceptance, proposed next increment ML-O02: consolidate task routing and unnecessary duplication in existing entry/orientation documents while preserving authority and constraints. ML-O03 index classification and ML-O04 practical retrieval comparison follow subject to operator direction. Do not claim retrieval efficiency improvements until evaluated. Continue routine verified contributions and project migrations as needed.
+ML-O01 and ML-O02 document changes verified. Proposed next increment ML-O03: refine index classification and discoverability where needed, then ML-O04 practical retrieval comparison subject to operator direction. Continue routine verified contributions and project migrations as needed.
