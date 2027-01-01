@@ -2,7 +2,9 @@
 
 For the complete retrieval, contribution, and Improvement Record procedure, begin with [START HERE](START-HERE.md).
 
-Fast lookup for reusable parts admitted through the Module Library's Proven Value and Reuse Test.
+Fast lookup for approved guidance, reusable parts and bounded evidence. Use the item's own current contract and evidence as authority.
+
+**Interpret the sections:** Shared standards and planning are approved guidance; reusable modules are admitted implementations; templates/configurations may require adaptation; source references preserve tested project code without claiming standalone compatibility; verification recipes describe checks; lessons and research preserve observed results and limits. Proposed or pending work is not proven. A source project passing tests does not establish target-project compatibility.
 
 ## Problems We've Solved
 
@@ -18,7 +20,10 @@ Fast lookup for reusable parts admitted through the Module Library's Proven Valu
 | **“I added another game story and don't want my old stories or saved game to disappear,” or “I want to test a story without setting up another website.”** | [Story Addition, Save Compatibility and Branch Testing](lessons/story-addition-save-compatibility-and-branch-testing.md) |
 | **“I need to back up my app's information to a file and restore it later.”** | [JSON Backup File](modules/json-backup-file/) |
 | **“My app forgets what I entered after I close or reopen it.”** | [Local JSON State](modules/local-json-state/) — assess whether persistence is the actual cause before applying |
-| **“I need connected regions, reliable recovery from interrupted saves, legal moves, or a forecast that matches actual rules.”** | [Crown & County implementation references](lessons/crown-county-implementation-references.md) — source-extracted patterns, verified in source; adapt and test locally |
+| **“I need connected regions or to identify territory cut off from its capital.”** | [Connected maps](lessons/crown-county-implementation-references.md#connected-maps) — source reference; adapt and test |
+| **“I need reliable recovery from interrupted saves or protection against stale writes.”** | [Transactional IndexedDB snapshots](lessons/crown-county-implementation-references.md#transactional-indexeddb-snapshots) — source reference; adapt and test |
+| **“The game should show legal moves and reject invalid commands.”** | [Legal actions](lessons/crown-county-implementation-references.md#legal-actions) — source reference; adapt and test |
+| **“I need a forecast that matches the actual simulation rules.”** | [Forecasts](lessons/crown-county-implementation-references.md#forecasts) — source reference; adapt and test |
 | **“An update should not erase my saved information,” or “I don't want app versions confused with saved-data versions.”** | [Storage Key Is Not the Release Version](lessons/storage-key-is-not-release-version.md) and [Local JSON State](modules/local-json-state/) |
 | **“A name or note containing special characters displays incorrectly in generated page content.”** | [HTML Escape](modules/html-escape/) — applies to text inserted into generated HTML strings |
 | **“The app shows the wrong day around midnight,” or “daily items reset on the wrong date.”** | [Local Date Key](modules/local-date-key/) |
@@ -30,7 +35,7 @@ Fast lookup for reusable parts admitted through the Module Library's Proven Valu
 | **“I have an app idea but need to define what it should become and what it should not do.”** | [Goal Box Base](planning/goal-box-base.md) |
 | **“We've agreed on the goal; how do we choose the technical foundation and first useful piece?”** | [Project Foundation Base](planning/project-foundation-base.md) and [AI Project Planning Instructions](planning/ai-project-planning-instructions.md) |
 | **“We're building tiny technical steps that aren't meaningful to test,” or “the project keeps drifting away from the agreed plan.”** | [AI Project Planning Instructions](planning/ai-project-planning-instructions.md) and [Purpose-driven development](lessons/purpose-driven-development.md) |
-| **“The game looks good but I run out of things to do,” or “we keep adding features without improving the experience.”** | [Purpose-driven development](lessons/purpose-driven-development.md) — selective evolution, research-informed direction and conditional increments |
+| **“The game looks good but I run out of things to do,” or “we keep adding features without improving the experience.”** | [Purposeful Game Design](planning/game-design-guidance.md) — approved starting guidance; [Purpose-driven development](lessons/purpose-driven-development.md) — observed lessons and conditional increments |
 | **“I want attractive lightweight game graphics without drawing every asset,” or “I want clickable rooms, characters and animated vehicles.”** | [Graphics selection](graphics/START-HERE.md) — native modular SVG/CSS and integrated scenes, accepted feasibility; target verification required |
 | **“I want richer backgrounds without large images,” or “animated water slows the game.”** | [Native SVG/CSS environmental production recipe](graphics/native-svg-css.md#environmental-graphics--production-recipe-g01) — layered terrain, static textures, material lighting and separated filtered/moving layers; G01 visual acceptance and isolated phone evidence |
 | **“I want to add branching adventures that affect gameplay without breaking existing saves.”** | [Ink adventure integration](lessons/ink-adventure-package-integration.md) — accepted Farpoint Rift feasibility; bounded dispatcher and atomic effects |
@@ -41,7 +46,6 @@ Fast lookup for reusable parts admitted through the Module Library's Proven Valu
 | “Random puzzles are unsolvable or repetitive.” | [Verified procedural puzzle generation](lessons/verified-procedural-puzzle-generation.md) |
 | “Hard puzzles are too easy.” | [Puzzle difficulty calibration](lessons/puzzle-difficulty-calibration.md) |
 | “I want to verify a puzzle collection after an update.” | [Browser puzzle release](verification/browser-puzzle-game-release.md) |
-
 | “The character's arms look glued together, elbows bend backward, or hands don't follow the tool.” | [Independent object-constrained arms](graphics/components/articulated-motion.md) — Gold & Fortune G02d operator accepted |
 | “NPCs blend into the room, or work scenes look flat and unfinished.” | [Readable NPCs](graphics/modular-characters.md) and [side-view scene recipes](graphics/components/modular-environments.md) — Gold & Fortune production evidence |
 
@@ -65,17 +69,23 @@ For “I need a surface texture, material lighting, or local animation without r
 
 Start with the **Problems We've Solved** section using the user's symptoms or goal in everyday language; then consult the technical index below for other plausible matches. Open the module folder, read its short contract, and decide whether it fits the current project's actual requirements.
 
-Presence in this index means the item has demonstrated value, potentially in just one real project. It does **not** mean every future project should use it.
+Presence in this index does not establish that an item is a proven implementation. Read its classification and actual evidence; use fitting admitted parts only, and verify target integration.
 
 Project-specific validation, state shape, UI, naming, and policy stay with the project unless they independently earn reuse.
 
 
-## Proven Templates and Configurations
+## Templates and Configurations
 
 | Item | Function | Proven in |
 |---|---|---|
-| [Browser regression CI reference](templates/browser-regression-ci/) | Exact source workflow for native and Chromium verification, with adaptation guidance; not a drop-in generic template. | Crown & County P03a (exact revision CI verified) |
 | [PWA Manifest Template](templates/pwa-manifest/) | Baseline installable-PWA manifest using relative GitHub-Pages-safe routing and project-owned appearance/icon metadata. | Personal Dashboard; Follow-Up Tracker; Simple Notebook; Hall Cleaning List; Stranded Colony |
+
+## Source-extracted implementation references
+
+| Item | Responsibility | Evidence and limits |
+|---|---|---|
+| [Browser regression CI reference](templates/browser-regression-ci/) | Exact source workflow for native and Chromium verification, with adaptation guidance; not a drop-in generic template. | Crown & County P03a (exact revision CI verified) |
+| [Crown & County implementation references](lessons/crown-county-implementation-references.md) | Connected maps, transactional snapshots, legal actions and forecasts. | Exact source excerpts and tests; source CI verified, not standalone or independently adapted. |
 
 ## Verification Recipes
 
@@ -108,6 +118,7 @@ Project-specific validation, state shape, UI, naming, and policy stay with the p
 
 | Assignment | Canonical reference |
 |---|---|
+| Game goals and enjoyment | [Purposeful Game Design](planning/game-design-guidance.md) — approved starting guidance, future effectiveness to be evaluated |
 | Development standards | [Principles](principles/app-development-principles.md) |
 | Resume and handoff | [Continuity Base](planning/project-continuity-base.md) |
 | Discover capabilities | [Capability Discovery](technology/CAPABILITY-DISCOVERY.md) |
