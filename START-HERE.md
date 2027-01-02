@@ -16,7 +16,7 @@ Resolve the designated target repository and branch. Read this entry, then retri
 | Graphics selection, creation or integration | [Graphics routing](graphics/START-HERE.md), relevant canonical protocols and centralized workshop contracts when applicable. |
 | Narrative creation or refinement | [Narrative routing](narrative/START-HERE.md), then read [OmniQuest Game Story Foundry](narrative/OMNIQUEST-GAME-STORY-FOUNDRY.md) in full from current main. Use project-local canon, story register, approved direction and resources; no competing copies. Technical implementation separate. |
 | Technical narrative or continuity assignment | [Narrative routing](narrative/START-HERE.md) distinguishes creative, technical and continuity work; retrieve applicable local records. |
-| Operator requests a fragmentation check | [Experimental F01 procedure](research/fragmentation-check.md); read-only diagnosis, no automatic consolidation. |
+| Operator requests a fragmentation check | [Approved fragmentation check](research/fragmentation-check.md); read-only diagnosis, no automatic consolidation. |
 | Implementation acceptance or release | [Verification](verification/START-HERE.md) and applicable recipes. |
 | Failure or recurring friction | Problem-first discovery below, then [Troubleshooting](lessons/START-HERE.md); preserve evidence, protected data and recovery checkpoints. |
 | Reusable knowledge harvest | Contribution and evidence rules below; use README's Proven Value and Reuse Test. |
