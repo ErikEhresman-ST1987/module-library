@@ -1,5 +1,5 @@
 # MODULE LIBRARY — PROJECT CONTINUITY
-UPDATED: 2026-12-31
+UPDATED: 2027-01-02
 REPOSITORY: ErikEhresman-ST1987/module-library
 BRANCH: main
 STATUS: CONSTRUCTION_ACCEPTED_ONGOING_MAINTENANCE
@@ -37,6 +37,9 @@ ML-O01 completed and independently readback verified: four stale version labels 
 ## ML-O04 — Bounded retrieval verification (2026-12-31)
 Compared exact baseline 73e0b9584d4479965f9ad633a16983cc610a71e5 with optimized snapshot bc4c66275f58928598b14f376cf69683047932e2. Retrieved START-HERE, README, MODULE-INDEX and continuity from both. Deterministic row/target checks for seven selected problems: installed update, interrupted saves, legal moves, forecast, game purpose, browser failure, articulated arms. All seven matching rows present in both; direct target links 3/7 before and 7/7 after (four improvements: three section anchors and dedicated game design guidance). Arms row now within continuous Markdown table. CI example moved from Proven Templates and Configurations to Source-extracted implementation references. Stale v3.5 current-state summary removed; conditional task table present; full-current-main OmniQuest read requirement retained. Earlier ML-O03 readback confirmed three section headings plus forecast heading and game guidance approval status.
 Combined four-document character count: 51,351 before; 44,781 after (6,570 fewer, 12.8% reduction), measured at comparison snapshots, excluding this record. No token/usage or latency measurements. Scenarios selected by same editing conversation and target-aware; not blinded, independent fresh-chat or actual implementation tests. Irrelevant retrieval and operator questions not measured. No claim of improved AI reliability or cost. Retain changes for demonstrated document-level corrections and more precise links; evaluate actual retrieval during normal development. No additional framework, tooling or compulsory test process.
+
+## F01 — Fragmentation check trial
+Operator approved experimental [human-triggered procedure](research/fragmentation-check.md), committed 562bed7b18370307665d7db0aa5f42e22a5ae189 and exact source readback matched. Existing principles unchanged; no game edits or tooling. F02 next: read-only Crown & County trial; F03 simpler game; F04 evidence-based refinement. Procedure effectiveness not yet verified.
 
 ## CONTINUATION_CHECKPOINT
 ML-O01–04 completed within bounded documentation scope. Await operator acceptance of optimization; routine verified contributions and project migrations continue as needed. No further optimization increment proposed without concrete friction or new evidence.
