@@ -30,3 +30,5 @@ Read-only game investigation. Operator-accepted CRG08a is actual HTML bundle and
 
 ## Change-completeness example — Little Field Farm, 2027-01-02
 During R08a baseline verification on `verify/farm-r08a`, a workflow hardcoded `redesign/model.test.mjs`. Native CI run 53326176770 passed 6/6 with syntax checks, but the prior R07a checkpoint reported 86 tests. Comparing actual coverage against the expected baseline exposed an omission despite green CI. Workflow correction 013121ed705d6675aa68084cfc6f6b57acff95b2 discovers all `*.test.mjs` under redesign and runs them. Expanded run results pending at this record; do not infer that the remaining 80 tests exist or passed until verified. Lesson: compare actual test discovery/count and scope against historical evidence, not merely success status; investigate discrepancies before claiming full regression. No production or save changes.
+
+Follow-up: expanded CI run 53326287250 discovered 12 test files, executed 86 tests, passed 85 and failed one offline-shell assertion in opportunities.test.mjs. This confirms the initial green six-test run omitted a real failing assertion; root cause not yet established.
