@@ -12,6 +12,7 @@ Fast lookup for approved guidance, reusable parts and bounded evidence. Use the 
 
 | Problem or goal in everyday language | Where to look |
 |---|---|
+| **“We've done a lot of work; check whether the game is scattered across files or test folders.”** | [Human-triggered fragmentation check](research/fragmentation-check.md) — approved bounded diagnostic, no automatic consolidation |
 | **“My installed app is stuck on an old version,” “updates aren't showing up,” or “an older installed game won't refresh.”** | [Versioned Offline Build](modules/versioned-offline-build/) and [Stale-Asset Recovery](lessons/pwa-stale-asset-recovery.md); [Release Verification](verification/local-first-pwa-release.md) |
 | **“The updated app flickers or reloads constantly and I cannot tap anything.”** | [PWA release verification](verification/local-first-pwa-release.md) and [Crown & County case study](lessons/instant-execution-case-study.md) — runtime version mismatch and bounded reload recovery |
 | **“Can we finish complex work in Instant without repeatedly asking me to continue?”** | [Execution continuity research and recovery](lessons/execution-continuity-research.md), [Reasoning-efficient execution case study](lessons/instant-execution-case-study.md) and [Development Principles §4](principles/app-development-principles.md) |
